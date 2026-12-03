@@ -1,6 +1,6 @@
 # MechaRAMS / Cheshire YMCA — session preparation tracker
 
-Updated: November 28, 2026
+Updated: December 3, 2026
 
 Repository: [FRC999/YMCA-SPIKE-education](https://github.com/FRC999/YMCA-SPIKE-education) (public for reading as requested October 25). Initial upload completed October 25, 2026 using `atsekhan`. Updates can be committed in the GitHub editor; changes made in a local checkout require a commit and push.
 
@@ -22,6 +22,7 @@ This Markdown file is the preparation record. Follow the [browser editing and cl
 
 ## Week 4 and 5 preparation
 
+- [x] Alex reported that Week 5 is complete. Per-kit calibration and individual team results were not reported.
 - [x] Prepare the [Week 4 cone rematch](01_Instructor/Class_Preparation/W04_cone_rematch_Guide.md) and [Week 5 sensor mission](01_Instructor/Class_Preparation/W05_sensor_mission_Guide.md) with linked student printouts and tested source syntax.
 - [x] Prepared and checked the [full-size rematch field](02_Student/Printouts/W04_Cone_Rematch_Full_Size_Field.pdf). Print and assemble nine Letter tiles per lane if using the printed field.
 - [x] Prepared and checked the [full-size Week 5 delivery lane](02_Student/Printouts/W05_Delivery_Strip_Full_Size_Field.pdf). Each lane uses three Letter tiles and one separate dark strip page.
@@ -32,6 +33,11 @@ This Markdown file is the preparation record. Follow the [browser editing and cl
 - [ ] Rehearse the loaded tray and tipping action on both kits. Mark each bay from the cube’s actual landing point. If offering the stretch, verify the side ramp triggers only the lever and leaves the full route and runout clear.
 - [ ] Mark two rematch fields. Fit the centered rounded tip and rehearse one cone, the diagonal second approach, and then the third cone on both actual bases. Record the usable field marks and starting values for each kit.
 - [ ] Rehearse the distance demo at 150 and 200 mm. Fit the downward sensors, verify light/dark separation and marker stops on both kits, and record a threshold for each kit to carry forward to Week 6.
+
+## Week 6 geared-lift prototype preparation
+
+- [x] Wrote the [removable gear lift instructions](01_Instructor/Class_Preparation/W06_Geared_Lift_Instructions.pdf), including mentor preassembly and a 15-minute student build card.
+- [ ] On both kits, count the input gear teeth, check mounting and gear clearance, and rehearse the two axle positions on the stand. Record the lift port and safe motor angles. Rehearse driving forward while lifting a light cube and check that the gear swap fits the station time.
 
 ## Week 6 rescue preparation
 

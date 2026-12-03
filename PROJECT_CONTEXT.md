@@ -1,6 +1,6 @@
 # Project context for continuing this work
 
-Last reviewed: November 28, 2026. This is a curated handoff of the project’s decisions and known state, not a full chat transcript. Read the current [preparation tracker](SESSION_PREP.md) for subsequent results and corrections.
+Last reviewed: December 3, 2026. This is a curated handoff of the project’s decisions and known state, not a full chat transcript. Read the current [preparation tracker](SESSION_PREP.md) for subsequent results and corrections.
 
 ## Week 4 rematch and Week 5 sensors
 
@@ -9,6 +9,10 @@ Alex reported that the students enjoyed trying the Week 3 cone exercise and did 
 Week 4 has one lesson package, the cone rematch. The short wall demonstration is part of Week 5 and uses [W05_distance_demo.py](04_Python/W05_distance_demo.py). Use the Week 5 packet and mission card for team work.
 
 Week 5 build teams make a removable tipping tray and test it on the robot after the station swap. The strip tells the robot when to stop. The core delivery tips the cube by hand after a full stop. Fast teams can add a side lever and a shallow ramp beside the strip for automatic unloading, with a hand test and mentor approval before a powered attempt.
+
+## Week 6 geared-lift prototype
+
+Alex reported that Week 5 is complete and wants the next build and programming exercises to work together. The [Week 6 prototype instructions](01_Instructor/Class_Preparation/W06_Geared_Lift_Instructions.pdf) use the front attachment motor to lift a cube while the robot drives forward. Mentors prebuild a pin-on winch and tray plus a hand-cranked practice stand for each kit. Teams have 15 minutes to compare 20T and 36T driven gears with a fixed 12T input. The program starts the bounded drive and lift moves together. Rehearse on both robots and record the usable settings before preparing the corresponding class materials.
 
 ## Week 8 timed showcase
 

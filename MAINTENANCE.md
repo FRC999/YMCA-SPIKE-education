@@ -1,6 +1,6 @@
 # Maintenance rules and backlog
 
-Updated November 28, 2026. This file tracks repository maintenance and reusable update rules. Equipment results, session delivery, kit shortages, and personal-part loans belong in [SESSION_PREP.md](SESSION_PREP.md); do not maintain competing copies of those checklists here.
+Updated December 3, 2026. This file tracks repository maintenance and reusable update rules. Equipment results, session delivery, kit shortages, and personal-part loans belong in [SESSION_PREP.md](SESSION_PREP.md); do not maintain competing copies of those checklists here.
 
 ## Week 4 and 5 class sequence
 
@@ -23,6 +23,10 @@ Week 5 uses the preassembled fields for both groups. Keep the tipping tray and o
 Run `python scripts/build_w06_rescue_prints.py` with ReportLab and pypdf to build the field, the one-page checklist and the 22-page packet. The field includes the unchanged Week 5 lane tiles and dark strip. Check the six-page field set, the movable start and bay tabs, the one-page checklist and the packet's two complete fields before recording the hashes.
 
 The six-slide `W06_rescue` deck shows cube-start and bay-tab placement on slide 2. Keep the deck and embedded notes aligned with the current packet order, the standalone field and the existing marker code. Edit the notes DOCX first and synchronize its Markdown copy.
+
+## Week 6 geared-lift prototype
+
+Run `python scripts/build_w06_geared_lift_instructions.py` with ReportLab to generate the three Letter pages. Check that the diagrams, gear ratios and axle positions agree with the student swap instructions. Review all pages and record the PDF hash after export. Use the per-kit bench results in the preparation tracker when drafting the drive-and-lift program and lesson revisions.
 
 ## Week 7 timed delivery course and packet
 
