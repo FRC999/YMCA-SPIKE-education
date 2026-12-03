@@ -4,7 +4,7 @@ For Sessions 4 and 5, print one [Week 4 class packet](../../02_Student/Printouts
 
 For Session 6, print one [22-page rescue packet](../../02_Student/Printouts/W06_Class_Print_Packet.pdf) with the same settings. It contains two rescue fields with movable tabs, five team sheets, four build cards and attendance.
 
-For the Week 6 geared-lift prototype, use the [removable lift instructions and 15-minute student card](W06_Geared_Lift_Instructions.pdf) to prebuild and bench-test both gear settings. Print pages 1–2 for mentors and five copies of page 3 for four teams and a spare.
+For the Week 6 geared-lift prototype, use the [parts list, removable lift assembly plan and 15-minute student card](W06_Geared_Lift_Instructions.pdf) to prebuild and bench-test both gear settings. Print pages 1–5 for mentors and five copies of page 6 for four teams and a spare.
 
 For Session 2, use the [complete teaching-file and packing checklist](W02_delivery_Checklist.md). Print one [14-page class packet](../../02_Student/Printouts/W02_Class_Print_Packet.pdf), single-sided, plus the optional [two-page checklist](W02_delivery_Checklist.pdf). Reuse role cards and hub guides.
 

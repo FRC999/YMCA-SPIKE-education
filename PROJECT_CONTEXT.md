@@ -12,7 +12,7 @@ Week 5 build teams make a removable tipping tray and test it on the robot after 
 
 ## Week 6 geared-lift prototype
 
-Alex reported that Week 5 is complete and wants the next build and programming exercises to work together. The [Week 6 prototype instructions](01_Instructor/Class_Preparation/W06_Geared_Lift_Instructions.pdf) use the front attachment motor to lift a cube while the robot drives forward. Mentors prebuild a pin-on winch and tray plus a hand-cranked practice stand for each kit. Teams have 15 minutes to compare 20T and 36T driven gears with a fixed 12T input. The program starts the bounded drive and lift moves together. Rehearse on both robots and record the usable settings before preparing the corresponding class materials.
+Alex reported that Week 5 is complete and wants the next build and programming exercises to work together. The [Week 6 prototype instructions](01_Instructor/Class_Preparation/W06_Geared_Lift_Instructions.pdf) use the front attachment motor to lift a cube while the robot drives forward. The dimensioned plan covers the pin-on gear frame, vertically guided 40 × 40 mm tray, cord path and hand stand. The two gears and drum turn on vertical axles. A horizontal guide-pulley axle redirects the cord so the tray rises. Mentors supply cord and extra bushes. Teams have 15 minutes to compare 20T and 36T driven gears with a fixed 12T input. The program starts the bounded drive and lift moves together. Rehearse on both robots and record the usable settings before preparing the corresponding class materials.
 
 ## Week 8 timed showcase
 

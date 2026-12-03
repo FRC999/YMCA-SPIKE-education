@@ -26,7 +26,7 @@ The six-slide `W06_rescue` deck shows cube-start and bay-tab placement on slide 
 
 ## Week 6 geared-lift prototype
 
-Run `python scripts/build_w06_geared_lift_instructions.py` with ReportLab to generate the three Letter pages. Check that the diagrams, gear ratios and axle positions agree with the student swap instructions. Review all pages and record the PDF hash after export. Use the per-kit bench results in the preparation tracker when drafting the drive-and-lift program and lesson revisions.
+Run `python scripts/build_w06_geared_lift_instructions.py` with ReportLab to generate the six Letter pages. Check the bill of materials against the frame, guide, tray, pulley and practice stand assembly steps. Confirm the gear positions and upward travel agree with the student swap instructions. Review all pages and record the PDF hash after export. Use the per-kit bench results in the preparation tracker when drafting the drive-and-lift program and lesson revisions.
 
 ## Week 7 timed delivery course and packet
 

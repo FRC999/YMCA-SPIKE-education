@@ -3,9 +3,9 @@
   "copies": [
     {
       "output": "01_Instructor/Class_Preparation/W06_Geared_Lift_Instructions.pdf",
-      "sha256": "32ab53f53d1fafe113070296a03a472c8f14e56fc5e3f238ede1fef03252b080",
+      "sha256": "0d9afb8be30de310ec423ae3f87892125af668d800f44fcdb2fd546cf76a8dda",
       "sources": {
-        "scripts/build_w06_geared_lift_instructions.py": "159103a9ea0ea0ba662f37dab1122e8e4fc79a78cf1eae45524c7fa11a658072",
+        "scripts/build_w06_geared_lift_instructions.py": "d7a0f2c6971cc0a3b23e1c516d048e3adf5c32b6d4a6db4120f2394cde92a3ef",
         "scripts/build_w04_w05_mission_prints.py": "3e1765bdda98366ed0c3206bf8f81657fedec65628900a26221e324fff2373cf",
         "06_References/LEGO_Practice_Driving_Base.pdf": "ad48cc95cc0a73fc4f16c14d0aca66e229f9de46ba8bf56509710b5c0bb851ab"
       }

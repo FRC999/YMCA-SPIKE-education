@@ -36,8 +36,8 @@ This Markdown file is the preparation record. Follow the [browser editing and cl
 
 ## Week 6 geared-lift prototype preparation
 
-- [x] Wrote the [removable gear lift instructions](01_Instructor/Class_Preparation/W06_Geared_Lift_Instructions.pdf), including mentor preassembly and a 15-minute student build card.
-- [ ] On both kits, count the input gear teeth, check mounting and gear clearance, and rehearse the two axle positions on the stand. Record the lift port and safe motor angles. Rehearse driving forward while lifting a light cube and check that the gear swap fits the station time.
+- [x] Wrote the [removable gear lift instructions](01_Instructor/Class_Preparation/W06_Geared_Lift_Instructions.pdf) with named parts and quantities, beam-hole placement, the tray and guide build, cord routing, the matching practice stand and a 15-minute student build card.
+- [ ] Inventory the pulley wheels and obtain cord and enough full bushes. On both kits, count the input gear teeth, check rail spacing, fit the frame and verify both gear meshes. Rehearse the two axle positions on the stand. Record the lift port, winding direction and safe motor angles. Rehearse driving forward while lifting a light cube and check that the gear swap fits the station time.
 
 ## Week 6 rescue preparation
 
