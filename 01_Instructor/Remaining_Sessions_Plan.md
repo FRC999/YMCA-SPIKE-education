@@ -2,7 +2,7 @@
 
 Alex reported that the October 27 first session went very well, the children stayed engaged, the group seemed more advanced than expected, and the activities fitted the hour. Keep the eight-session sequence and successful rotation schedule. Offer more reasoning and code ownership as teams become ready; do not make longer programs the measure of progress.
 
-After Week 3, teach the cone rematch in Week 4, combine the distance demonstration and floor-marker activity in Week 5, then use the measured threshold in the Week 6 rescue. Teach timed delivery in Week 7 and showcase the saved projects in Week 8.
+After Week 3, teach the cone rematch in Week 4 and the wall demonstration and floor-marker activity in Week 5. In Week 6, use gear ratios and a Python function to lift a cube while driving. Teach timed delivery in Week 7 and showcase the saved projects in Week 8.
 
 ## The remaining sequence
 
@@ -14,7 +14,7 @@ Each linked notes document supplies the teaching script, questions, expected rea
 | [3 Dance](Speaker_Notes/W03_dance_Speaker_Notes.md) | Trace a counted loop and change its repeated actions | Attach a cone pusher to the base; guide the upright cone during the dance moves and turns, improve one feature and retest | Write a short routine with two or three commands inside the loop. Add a signal outside it and explain why it appears once. Keep 2–3 repeats. |
 | [4 Cone rematch](Speaker_Notes/W04_cone_rematch_Speaker_Notes.md) | Diagnose a miss and tune one drive or turn value in the Week 3 loop | Test a low centered pusher and get one cone home | Add the diagonal second approach, then the third cone |
 | [5 Delivery strip](Speaker_Notes/W05_marker_Speaker_Notes.md) | Watch a distance demo, measure reflection and run a 25 cm baseline | Build a tipping tray, fit it during the retest and unload a cube after the robot stops | Add a side lever and shallow ramp to unload the cube automatically at the strip |
-| [6 Rescue](Speaker_Notes/W06_rescue_Speaker_Notes.md) | Call `deliver()` and distinguish sensor success from payload success | Passive scoop/guide; compare a flat edge with side guides | Sketch the function's sequence, then explain what each action contributes. Compare three trials per design if time permits. |
+| [6 Geared lift](Speaker_Notes/W06_lift_Speaker_Notes.md) | Calculate motor degrees from three parameters and return the answer | Compare 20T and 36T on a prebuilt pin-on lift | Print both predictions, compare actual rise, then drive forward while lifting the cube. |
 | [7 Timed delivery](Speaker_Notes/W07_speed_trial_Speaker_Notes.md) | Pass a speed into `sprint(speed)`; compare repeated runs over a fixed distance | Removable cargo cradle; compare its delivery reliability with a mentor tray | Compare 200 and a rehearsed 300 wheel degrees/s. Try 400 only if already approved and time remains. Optional average speed is distance/time. |
 | [8 Showcase](Speaker_Notes/W08_showcase_Speaker_Notes.md) | Reopen the saved Week 7 project; each child explains one choice and one result | Repair the exhibit and add a sign showing the job and evidence | Explain a limitation and a next experiment. For timed delivery, show successful trials and mean time; do not introduce a new speed on showcase day. |
 
@@ -26,7 +26,7 @@ The existing progression already grows from a named value to loops, conditions, 
 
 ## Preserve the hour
 
-For sessions 2–7: 0–5 welcome and retrieval; 5–10 demonstration; 10–14 code and prediction; 14–26 T1/T3 at robots and T2/T4 building; 26–38 switch; 38–44 T1/T3 retest; 44–50 T2/T4 retest; 50–54 reflection; 54–60 save and reset. The transitions are inside those blocks. Rotate three jobs every four minutes in the first turns and every two minutes in retests. Every team has 18 robot minutes. Every build uses a footprint/mounting proxy so it works while the shared robot is occupied.
+For sessions 2–5 and 7, use the standard rotations at minutes 14, 26, 38 and 44. In Week 6, use two 15-minute station turns at 14–29 and 29–44. The final paired runs are 44–47 for T1/T3 and 47–50 for T2/T4. Reflect at 50–54 and save and reset at 54–60.
 
 Week 8 keeps its separate schedule: 0–7 individual final check; 7–12 briefing; 12–24 two rehearsal turns; 24–28 setup; 28–44 four four-minute demonstrations; 44–50 celebration; 50–54 reflection; 54–60 packing. Retain the final check on concepts taught in Weeks 1–6. There was no opening concept baseline, so it cannot establish pre/post learning gains.
 

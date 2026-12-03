@@ -2,9 +2,7 @@
 
 For Sessions 4 and 5, print one [Week 4 class packet](../../02_Student/Printouts/W04_Class_Print_Packet.pdf) or [Week 5 class packet](../../02_Student/Printouts/W05_Class_Print_Packet.pdf) for the corresponding class. Use US Letter, Actual Size, single-sided and automatic page orientation. Each starts with the mentor checklist and contains two field sets and one team sheet for each of four teams plus a spare.
 
-For Session 6, print one [22-page rescue packet](../../02_Student/Printouts/W06_Class_Print_Packet.pdf) with the same settings. It contains two rescue fields with movable tabs, five team sheets, four build cards and attendance.
-
-For the Week 6 geared-lift prototype, use the [parts list, removable lift assembly plan and 15-minute student card](W06_Geared_Lift_Instructions.pdf) to prebuild and bench-test both gear settings. Print pages 1–5 for mentors and five copies of page 6 for four teams and a spare.
+For Session 6, print one [23-page geared-lift packet](../../02_Student/Printouts/W06_Class_Print_Packet.pdf) with the same settings. It contains the checklist, two full-size lanes, the mentor assembly guide, five team sheets, four gear-swap cards and attendance. Use the [standalone assembly plan](W06_Geared_Lift_Instructions.pdf) for per-kit fitting and bench rehearsal.
 
 For Session 2, use the [complete teaching-file and packing checklist](W02_delivery_Checklist.md). Print one [14-page class packet](../../02_Student/Printouts/W02_Class_Print_Packet.pdf), single-sided, plus the optional [two-page checklist](W02_delivery_Checklist.pdf). Reuse role cards and hub guides.
 
@@ -25,6 +23,6 @@ Print worksheets single-sided at actual size on US Letter. PDF files open on Git
 | 3 | [Robot dance studio](W03_dance_Checklist.md) | [PDF](W03_dance_Checklist.pdf) | A removable cone pusher |
 | 4 | [Cone challenge rematch](W04_cone_rematch_Guide.md) | [Setup checklist](W04_cone_rematch_Setup_Checklist.pdf) · [Class packet](../../02_Student/Printouts/W04_Class_Print_Packet.pdf) | A pusher that delivers and releases cones |
 | 5 | [Stop at the delivery strip](W05_sensor_mission_Guide.md) | [Setup checklist](W05_sensor_mission_Setup_Checklist.pdf) · [Class packet](../../02_Student/Printouts/W05_Class_Print_Packet.pdf) | A tipping tray with an optional automatic release |
-| 6 | [A rescue attachment](W06_rescue_Checklist.md) | [Setup checklist](W06_rescue_Checklist.pdf) · [Class packet](../../02_Student/Printouts/W06_Class_Print_Packet.pdf) | A rescue scoop or guide |
+| 6 | [Geared lift](W06_lift_Checklist.md) | [Setup checklist](W06_lift_Checklist.pdf) · [Class packet](../../02_Student/Printouts/W06_Class_Print_Packet.pdf) | A removable lift with two gear settings |
 | 7 | [Timed delivery](W07_speed_trial_Checklist.md) | [Checklist](W07_speed_trial_Checklist.pdf) · [Class packet](../../02_Student/Printouts/W07_speed_trial_Class_Print_Packet.pdf) | A removable cargo cradle |
 | 8 | [Robot showcase](W08_showcase_Checklist.md) | [Checklist](W08_showcase_Checklist.pdf) · [Timed showcase packet](../../02_Student/Printouts/W08_Class_Print_Packet.pdf) | A working exhibit for the showcase |

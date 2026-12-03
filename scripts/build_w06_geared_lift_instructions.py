@@ -320,24 +320,22 @@ def mentor_test(canvas):
 
     y = step(canvas, 503, '1  Test the gears with the wheels stopped',
              'Leave the wheel motors in A and B. Trace the front motor cable and connect it to a checked free '
-             'port. Start with the empty tray at the bottom. Start with a slow 45-degree motor command. '
-             'Reverse the lift command if the drum feeds out cord. Repeat at the same angle and speed '
-             'for both gears. For a swap on the robot, the mentor switches off power and supports the '
-             'tray, then the student refits the axle.')
+             'port. Use W06_lift.py in jog mode with the empty tray at the bottom. It turns the motor '
+             '15 degrees. If the cord feeds out, reset and reverse JOG_SIGN. Record the winding sign '
+             'as UP_SIGN. Switch off power and support the tray before every gear swap.')
     y = step(canvas, y, '2  Mark the lift height and check the stop',
-             'Set the target 8 mm above the low stop. Increase motor travel in small steps '
-             'while rehearsing, then record a safe command for each gear. Keep the cord and tray clear of '
-             'wheels and gears. If the gear skips, the guide binds or the tray sinks after stopping, fix the '
-             'fit or hold before testing with cargo.')
+             'Set the target 8 mm above low. Measure how much cord one free drum turn winds and enter the '
+             'millimeters as DRUM_MM_PER_TURN. Refit the tray cord, then use short jogs to establish a safe '
+             'total angle from low for each gear. Record limits with room to spare below the upper stop. '
+             'Check for binding, gear skips and tray drift.')
     y = step(canvas, y, '3  Drive forward and raise the loaded tray together',
-             'Try one lightweight cube. In the mentor-tested project, start the bounded forward move and '
-             'bounded lift move together. Observe both endpoints and confirm Stop and the reset routine. '
-             'Use the same short route and same start height for the two ratios. Let students try concurrent '
-             'motion only after both gear setups pass separately and the chosen loaded run passes.')
+             'Test lift and drive modes separately. Calibrate WHEEL_DEGREES for the 25 cm lane, then use '
+             'together mode with a light cube. Observe both endpoints and confirm Stop and a supported reset. '
+             'Use the same route and low mark for both gears.')
     y = step(canvas, y, 'Connect the calculation to the program',
-             'Predict drum degrees = motor degrees x 12 / driven teeth. To move the drum a chosen angle, '
-             'compute motor degrees = drum degrees x driven teeth / 12. Students select the tested gear '
-             'setting and check whether the tray reaches the height mark before the wheels stop.')
+             'Divide target millimeters by drum millimeters per turn, multiply by driven teeth / 12, then '
+             'multiply by 360 to get motor degrees. Have teams try an 8 mm target in predict mode and '
+             'compare the returned angle to the actual rise after an approved lift run.')
     y = step(canvas, y, 'Run the station swap',
              'Start with the lifts on the practice stands. While build teams compare gears, programming '
              'teams can test the forward route with the lift motor disconnected. Once both groups have had '
@@ -378,9 +376,9 @@ def student_card(canvas):
         canvas.line(355, row - 4, 548, row - 4)
 
     y = step(canvas, table_top - 107, 'At the robot station   Drive forward while the tray rises',
-             'Start both trials from the same tray height. Ask the mentor to use the same short lift command '
-             'to compare the gears. For the final run, use your chosen gear and its approved setting. '
-             'Success means the tray reaches the height mark by the finish and the cube stays aboard.')
+             'Use the angle your program returns for the mounted gear and target. Start at the same low '
+             'mark each time. For the final run, drive and lift together. Measure the actual rise at the '
+             'finish and check whether the cube stayed aboard.')
     y = para(canvas, 36, y, 'Chosen gear ____    Lift reached the mark? ____    Cube stayed aboard? ____', size=10.5)
     assert y >= 66
     footer(canvas, 'WEEK 6 / STUDENT BUILD CARD / 6 OF 6')

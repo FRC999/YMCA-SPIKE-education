@@ -10,9 +10,9 @@ Week 4 has one lesson package, the cone rematch. The short wall demonstration is
 
 Week 5 build teams make a removable tipping tray and test it on the robot after the station swap. The strip tells the robot when to stop. The core delivery tips the cube by hand after a full stop. Fast teams can add a side lever and a shallow ramp beside the strip for automatic unloading, with a hand test and mentor approval before a powered attempt.
 
-## Week 6 geared-lift prototype
+## Week 6 geared lift and Python calculation
 
-Alex reported that Week 5 is complete and wants the next build and programming exercises to work together. The [Week 6 prototype instructions](01_Instructor/Class_Preparation/W06_Geared_Lift_Instructions.pdf) use the front attachment motor to lift a cube while the robot drives forward. The dimensioned plan covers the pin-on gear frame, vertically guided 40 × 40 mm tray, cord path and hand stand. The two gears and drum turn on vertical axles. A horizontal guide-pulley axle redirects the cord so the tray rises. Mentors supply cord and extra bushes. Teams have 15 minutes to compare 20T and 36T driven gears with a fixed 12T input. The program starts the bounded drive and lift moves together. Rehearse on both robots and record the usable settings before preparing the corresponding class materials.
+Alex reported that Week 5 is complete and wants the next build and programming exercises to work together. The [Week 6 assembly instructions](01_Instructor/Class_Preparation/W06_Geared_Lift_Instructions.pdf) cover the pin-on gear frame, vertically guided 40 × 40 mm tray, cord path and hand stand. Teams have 15 minutes to compare 20T and 36T driven gears with a fixed 12T input. In [W06_lift.py](04_Python/W06_lift.py), students pass a target height, driven teeth and measured drum travel to a function that returns motor degrees. They compare predicted and measured rise and then run the bounded drive and lift together. The target is 8 mm above low and the nominal lane distance is 25 cm. Rehearse and record the settings on both robots before class.
 
 ## Week 8 timed showcase
 
@@ -50,7 +50,7 @@ The curriculum was originally prepared as a proposal and Alex reported it accept
 - Confirmed October 25: 12 children in four teams of three, two teams per kit, 4–6 student instructors and an adult lead. Four laptops are available; bring two for robot control and two for build references. Dates and local assignments remain open.
 - Alex confirmed the first class is October 27, 2026 ("today"). The original proposal's October 21 start is superseded; later dates remain unconfirmed. Use the [complete readiness guide](01_Instructor/Class_Preparation/W01_Readiness_Guide.md) and its four-page PDF; the linked 16-page class packet contains exact copy quantities.
 - Start with scaffolded real Python in SPIKE App 3. Students edit a small `student_recipe` in a complete supplied program. This is not drag-and-drop Python, desktop Python, Pybricks, or the older `from spike import PrimeHub` API. A mentor-tested Word Blocks fallback can preserve the learning goal.
-- Weeks: signals and sequence; delivery and calibration; dance and loops; cone rematch; distance demonstration and dark-marker sensing; rescue attachment and functions; timed delivery; showcase and reflection.
+- Weeks cover signals and sequence, delivery and calibration, dance and loops, the cone rematch, distance and dark-marker sensing, the geared lift and function return values, timed delivery, and the showcase.
 - Offer extensions when teams are ready. Week 7 uses a fixed 60 cm timed section, removable cradle and repeated trials. Use the [remaining-sessions plan](01_Instructor/Remaining_Sessions_Plan.md) and save each team's tested timed delivery project for Week 8. If a live demo cannot run, teams can present the saved program, cradle and recorded trials.
 - Keep both official practice driving bases assembled. Use the same base throughout the course; students build removable attachments or course models every week.
 
@@ -96,7 +96,7 @@ Current files: `01_Instructor/Trainer_Session_Plan.md` and `01_Instructor/Traine
 
 ## October 25 instructional revision
 
-Confirmed: 12 children in grades 5–6, 4–6 student instructors, two SPIKE kits and four available laptops. Use four triads, two robot stations and two build tables. See Grouping_and_Roles.md for the explicit driver, navigator/handler and observer jobs, build roles and timings. Bring four laptops; two only display build references. Students build a mascot, tray, dancer, garage, marker road, rescue guide, mission scene and final exhibit. Prepare two mentor samples for teams that use robots before building. Keep predictions and brief results at the robot.
+Confirmed: 12 children in grades 5–6, 4–6 student instructors, two SPIKE kits and four available laptops. Use four triads, two robot stations and two build tables. See Grouping_and_Roles.md for the explicit driver, navigator/handler and observer jobs, build roles and timings. Bring four laptops, including two for build references. Prepare two mentor samples for teams that use robots before building. Keep predictions and brief results at the robot.
 
 All eight decks combine the old slides 3/4 and use new learning/observation prompts on the final slide. Markdown and PDF copies enable GitHub reading. Per-session checklists give exact print and bring quantities for 12 children. Hardware and inventory checks remain open until observed or reported. The repository is now public at Alex’s explicit request; blank forms are public but completed student records must stay private.
 

@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
 A = '{http://schemas.openxmlformats.org/drawingml/2006/main}'
 LESSONS = ['W01_signal', 'W02_delivery', 'W03_dance', 'W04_cone_rematch',
-           'W05_marker', 'W06_rescue', 'W07_speed_trial', 'W08_showcase']
+           'W05_marker', 'W06_lift', 'W07_speed_trial', 'W08_showcase']
 
 
 def norm(text):
@@ -48,6 +48,10 @@ def check():
                           '02_Student/Printouts/W08_Class_Print_Packet.pdf']
             else:
                 files.append(f'02_Student/Printouts/{name}_Team_Sheet.pdf')
+            if name == 'W06_lift':
+                files += ['02_Student/Printouts/W06_Lift_Full_Size_Field.pdf',
+                          '02_Student/Printouts/W06_Class_Print_Packet.pdf',
+                          '01_Instructor/Class_Preparation/W06_Geared_Lift_Instructions.pdf']
         missing = [f for f in files if not (ROOT/f).is_file()]
         if missing:
             errors.extend('Missing: '+f for f in missing)

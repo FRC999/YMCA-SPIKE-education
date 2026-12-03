@@ -32,18 +32,13 @@ This Markdown file is the preparation record. Follow the [browser editing and cl
 - [x] Updated Week 5 so both starting groups get a prepared 25 cm baseline, a tipping-tray build turn and a loaded retest with their own tray. The automatic side-ramp release is a stretch after the core delivery.
 - [ ] Rehearse the loaded tray and tipping action on both kits. Mark each bay from the cube’s actual landing point. If offering the stretch, verify the side ramp triggers only the lever and leaves the full route and runout clear.
 - [ ] Mark two rematch fields. Fit the centered rounded tip and rehearse one cone, the diagonal second approach, and then the third cone on both actual bases. Record the usable field marks and starting values for each kit.
-- [ ] Rehearse the distance demo at 150 and 200 mm. Fit the downward sensors, verify light/dark separation and marker stops on both kits, and record a threshold for each kit to carry forward to Week 6.
+- [ ] Rehearse the distance demo at 150 and 200 mm. Fit the downward sensors, verify light/dark separation and marker stops on both kits, and record a threshold for each kit.
 
-## Week 6 geared-lift prototype preparation
+## Week 6 geared-lift preparation
 
 - [x] Wrote the [removable gear lift instructions](01_Instructor/Class_Preparation/W06_Geared_Lift_Instructions.pdf) with named parts and quantities, beam-hole placement, the tray and guide build, cord routing, the matching practice stand and a 15-minute student build card.
-- [ ] Inventory the pulley wheels and obtain cord and enough full bushes. On both kits, count the input gear teeth, check rail spacing, fit the frame and verify both gear meshes. Rehearse the two axle positions on the stand. Record the lift port, winding direction and safe motor angles. Rehearse driving forward while lifting a light cube and check that the gear swap fits the station time.
-
-## Week 6 rescue preparation
-
-- [x] Prepared the [full-size rescue field](02_Student/Printouts/W06_Rescue_Full_Size_Field.pdf) and [22-page print packet](02_Student/Printouts/W06_Class_Print_Packet.pdf). The Week 5 lane and strip are reused. The rescue tabs locate the cube start and bay.
-- [x] Updated the [Week 6 slides](03_Presentations/W06_rescue.pptx) and [speaker notes](01_Instructor/Speaker_Notes/W06_rescue_Speaker_Notes.md) with a setup diagram and the pre-class checks for the printed field.
-- [ ] On both kits, fit the plow, recheck the Week 5 threshold, verify a clear run to L with no strip or cube, and confirm a successful M stop with the cube. Mark each bay from a controlled trial and record the kit settings.
+- [x] Aligned the [SPIKE program](04_Python/W06_lift.py), [deck](03_Presentations/W06_lift.pptx), [speaker notes](01_Instructor/Speaker_Notes/W06_lift_Speaker_Notes.md) and [23-page class packet](02_Student/Printouts/W06_Class_Print_Packet.pdf) around calculating an 8 mm rise. The packet includes two full-size lanes, mentor instructions and five team sheets.
+- [ ] Inventory cord, wheels and bushes. On each kit, fit both gear ratios and rehearse the swap. Measure drum travel and record lift port, winding sign, safe angles and calibrated wheel travel. Rehearse lift-only, drive-only and concurrent loaded movement. Check holding and supported reset.
 
 ## Week 7 timed delivery preparation
 

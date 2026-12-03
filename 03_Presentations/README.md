@@ -13,7 +13,7 @@ Open a PDF to read the slides directly on GitHub. Download the PPTX for an edita
 | Week 3 Robot dance studio | [PDF](W03_dance.pdf) | [PowerPoint](W03_dance.pptx) |
 | Week 4 Cone challenge rematch | [PDF](W04_cone_rematch.pdf) | [PowerPoint](W04_cone_rematch.pptx) |
 | Week 5 Stop at the delivery strip | [PDF](W05_marker.pdf) | [PowerPoint](W05_marker.pptx) |
-| Week 6 Rescue the supply cube | [PDF](W06_rescue.pdf) | [PowerPoint](W06_rescue.pptx) |
+| Week 6 Lift a cube to a target height | [PDF](W06_lift.pdf) | [PowerPoint](W06_lift.pptx) |
 | Week 7 Timed delivery | [PDF](W07_speed_trial.pdf) | [PowerPoint](W07_speed_trial.pptx) |
 | Week 8 Robot showcase | [PDF](W08_showcase.pdf) | [PowerPoint](W08_showcase.pptx) |
 
@@ -21,7 +21,7 @@ For Week 7 timed delivery, use the [class print packet](../02_Student/Printouts/
 
 Week 5 slides 4–5 show the station swap, tipping tray and optional automatic unload. The [Week 5 class packet](../02_Student/Printouts/W05_Class_Print_Packet.pdf) includes the illustrated build and trial card.
 
-Week 6 slide 2 shows the cube start and the rescue bay before and after a trial. Print the [Week 6 class packet](../02_Student/Printouts/W06_Class_Print_Packet.pdf) to assemble and mark the fields.
+Week 6 slides 2 and 3 teach the gear calculation and Python return value. Slide 5 shows the combined forward-and-lift run. The [Week 6 class packet](../02_Student/Printouts/W06_Class_Print_Packet.pdf) includes both lanes.
 
 Week 8 slide 2 shows how to reuse the Week 7 courses and saved projects. Slide 3 gives the stopwatch cues. Slide 4 gives the four-minute demo schedule. Use the [Week 8 packet](../02_Student/Printouts/W08_Class_Print_Packet.pdf) and [speaker notes](../01_Instructor/Speaker_Notes/W08_showcase_Speaker_Notes.md).
 

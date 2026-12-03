@@ -36,10 +36,10 @@ After a successful manual delivery, use the same tray hinge and add a side lever
 | 14–26 | T1/T3 calibrate and run the 25 cm baseline. T2/T4 build and hand-test their tipping trays. |
 | 26–38 | Swap. T2/T4 get the same 25 cm baseline. T1/T3 build and hand-test their trays. Label each tray and stage it for the retest. |
 | 38–44 / 44–50 | T1/T3 retest, then T2/T4. A mentor checks the team tray and fits it to the stopped robot. Run loaded at the same 25 cm setting. With M showing and the robot fully stopped, lift the handle and check where the cube lands. A team that finishes early may try the side-ramp trigger after a hand test and mentor approval. |
-| 50–54 / 54–60 | Ask each child what the sensor read and what made the motors stop. Record the result and measured threshold for Week 6. Save and reset. |
+| 50–54 / 54–60 | Ask each child what the sensor read and what made the motors stop. Record the result and measured threshold. Save and reset. |
 
 Rotate all three jobs every four minutes in the first turn and every two minutes in retests. At the robot, the driver runs the trial, the navigator checks the start and tips the tray after the full stop, and the observer records both results. At build, rotate builder, parts manager and tester. If a tray needs more work, let the team explain the fault, use the mentor tray to practice unloading, and record which tray ran.
 
 ## What counts
 
-Score two results separately. The robot finds the strip when it shows `M` with the sensor over the dark strip. The delivery succeeds when the cube stayed aboard during travel and ends fully inside the bay after tipping. `L` reports the movement limit. If the reading equals the threshold, the robot takes another step if any remain. In Week 6, reuse the measured marker threshold as a starting point and recheck it after fitting the rescue attachment.
+Score two results separately. The robot finds the strip when it shows `M` with the sensor over the dark strip. The delivery succeeds when the cube stayed aboard during travel and ends fully inside the bay after tipping. `L` reports the movement limit. If the reading equals the threshold, the robot takes another step if any remain.

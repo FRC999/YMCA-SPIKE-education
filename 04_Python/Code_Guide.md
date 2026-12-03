@@ -4,7 +4,7 @@ Use SPIKE App 3 Python on a SPIKE Prime hub. Paste the entire weekly source file
 
 Port map: A left wheel motor, B right wheel motor, C distance sensor, D color sensor. Trace cables physically. Any auxiliary attachment motor in the LEGO base remains unplugged for this program. Use the mentor smoke test before movement.
 
-Students edit the `student_recipe` function. Week 6 also has a named `deliver` function and its threshold. The support layer is supplied so beginners can focus on a few readable commands. Show its loops and conditions during the corresponding lesson.
+Students edit the marked recipe. In Week 6 they call a function that returns a motor angle. The supplied support layer handles the robot’s motion.
 
 ## Teaching commands
 
@@ -96,19 +96,21 @@ If dark reads 12 and light reads 76, is 44 a useful threshold? What happens if t
 
 Use the same marker program for the baseline and the loaded tipping-tray trial. It stops the drive at the strip. For the core delivery, tip the tray by hand after a full stop. For the stretch, a side lever and ramp tip the tray as the robot reaches the bay.
 
-### Week 6: Rescue the supply cube
+### Week 6 geared lift
 
 ```python
-async def deliver():
-    await signal("R")
-    result = await seek_marker(threshold)
-    print(result)
+def lift_degrees(height_mm, driven_teeth, drum_mm_per_turn):
+    drum_turns = height_mm / drum_mm_per_turn
+    motor_turns = drum_turns * driven_teeth / 12
+    return round(motor_turns * 360)
 
-# inside student_recipe
-await deliver()
+print(lift_degrees(8, 20, 60))  # 80 degrees at the motor
+print(lift_degrees(8, 36, 60))  # 144 degrees at the motor
 ```
 
-Reuse the measured Week 5 threshold and recheck it with the guide attached. The marker result tells you what the sensor found. Observe separately whether the whole cube base reached the rescue bay.
+Divide the requested rise by the measured millimeters of cord wound per drum turn. Multiply the resulting drum turns by the driven gear teeth divided by the 12-tooth motor gear. Multiply motor turns by 360 and round. The 60 mm example gives 48 drum degrees for both gears. The 36T gear requires more motor rotation to turn the same drum that far.
+
+Run [W06_lift.py](W06_lift.py) in predict mode. Add another function call with the other gear. Try a second height before testing on the robot. Mentors trace the lift port, verify winding with the empty-tray jog, and record limits and measured drum travel for each kit. Estimate the wheel angle as `360 * 250 / wheel_mm_per_turn` and verify the actual travel on the lane. Lift mode checks the tray, drive mode checks the wheels, and together mode starts the two bounded moves side by side. Use the same low starting height each time and measure actual rise with a ruler.
 
 ### Week 7: Timed delivery
 
