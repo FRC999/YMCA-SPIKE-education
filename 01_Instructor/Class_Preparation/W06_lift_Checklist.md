@@ -5,10 +5,11 @@ Print the [20-page class packet](../../02_Student/Printouts/W06_Class_Print_Pack
 - [ ] Prepare the assembled 12T/36T crane, two lanes and four platform blanks with foam cubes. With one powered crane, use the other lane for hand-lowering trials.
 - [ ] Check both boom arms and yellow rail supports. Trace ports A and B to the left and right wheels, E to the large winch motor, and F to the downward color sensor.
 - [ ] Open [W06_crane.py](../../04_Python/W06_crane.py). On the tested crane, −1 winds in/up and +1 pays out/down. The bench lift was stable at 800 motor degrees per second. The project uses 120 wheel degrees per second for drive.
-- [ ] Set a repeatable low mark with the sewing thread taut and the platform just clear of the floor. Confirm the winding rate, lift and payout limits on the actual kit.
+- [ ] Set `LIFT_MM` and `DROP_MM` separately. Start with a short bench move. Confirm the winding rate, lift and payout limits on the actual kit.
 - [ ] Check reflection readings on the lane and strip. Verify a bounded route with the strip present, then with it removed. On a miss the robot should stop with the tray up.
 - [ ] Rehearse `deliver` empty before adding the cube. Mark the bay at the platform’s exit. Confirm touchdown and practice supporting and resetting the platform.
 - [ ] Leave the team projects in `predict`. Have teams sketch two ways to unload before they build one. Use the [slides](../../03_Presentations/W06_lift.pptx) and [speaker notes](../Speaker_Notes/W06_lift_Speaker_Notes.md) for the rotation.
+- [ ] For the tabletop extension, mark the black line before a fixed wheel stop. Measure the platform-to-floor drop and rehearse it empty within the verified thread travel.
 
 | Kit | Thread mm/turn | Reflection threshold | Step limit | Raise limit | Payout limit | Extra payout |
 | --- | --- | --- | --- | --- | --- | --- |

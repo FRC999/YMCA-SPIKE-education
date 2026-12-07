@@ -40,6 +40,7 @@ This Markdown file is the preparation record. Follow the [browser editing and cl
 - [x] Prepared the [crane guide](01_Instructor/Class_Preparation/W06_Crane_Guide.md), [SPIKE project](04_Python/W06_crane.py), [slides](03_Presentations/W06_lift.pptx), [notes](01_Instructor/Speaker_Notes/W06_lift_Speaker_Notes.md) and [20-page packet](02_Student/Printouts/W06_Class_Print_Packet.pdf).
 - [ ] Document the remaining hidden joints and axle lengths listed in the crane guide. Verify the winding rate, drive direction, reflection threshold and safe travel limits per kit.
 - [ ] Rehearse `deliver` with and without the strip on the actual lane. Confirm a loaded touchdown release and supported reset before class.
+- [ ] For the tabletop extension, set a wheel stop before the edge. Measure the actual platform-to-floor drop and rehearse the full empty and foam-cube drops. Check thread capacity and record the tested raise and payout limits before increasing travel.
 
 ## Week 7 timed delivery preparation
 

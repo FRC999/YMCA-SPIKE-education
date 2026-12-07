@@ -92,7 +92,7 @@ endobj
 endobj
 12 0 obj
 <<
-/Length 3986
+/Length 3888
 >>
 stream
 q
@@ -153,43 +153,40 @@ BT 1 0 0 1 54 476 Tm (is set to 120 wheel degrees per second.) Tj T* ET
 n 36 452 8 8 re S
 .078431 .160784 .223529 rg
 BT /F1 10.4 Tf 12.48 TL ET
-BT 1 0 0 1 54 453 Tm (Mark a low start with taut thread and the platform clear of the floor. Verify winding rate and raise and payout limits) Tj T* ET
-.078431 .160784 .223529 rg
-BT /F1 10.4 Tf 12.48 TL ET
-BT 1 0 0 1 54 438 Tm (with an empty platform.) Tj T* ET
+BT 1 0 0 1 54 453 Tm (Use LIFT_MM and DROP_MM separately. Verify winding rate and raise and payout limits with an empty platform.) Tj T* ET
 .294118 .384314 .431373 RG
 .8 w
-n 36 414 8 8 re S
+n 36 429 8 8 re S
 .078431 .160784 .223529 rg
 BT /F1 10.4 Tf 12.48 TL ET
-BT 1 0 0 1 54 415 Tm (Check light/dark readings, a confirmed stop on the strip and a bounded stop with it removed. The platform must) Tj T* ET
+BT 1 0 0 1 54 430 Tm (Check light/dark readings, a confirmed stop on the strip and a bounded stop with it removed. The platform must) Tj T* ET
 .078431 .160784 .223529 rg
 BT /F1 10.4 Tf 12.48 TL ET
-BT 1 0 0 1 54 400 Tm (stay up on a miss.) Tj T* ET
+BT 1 0 0 1 54 415 Tm (stay up on a miss.) Tj T* ET
 .294118 .384314 .431373 RG
 .8 w
-n 36 376 8 8 re S
+n 36 391 8 8 re S
 .078431 .160784 .223529 rg
 BT /F1 10.4 Tf 12.48 TL ET
-BT 1 0 0 1 54 377 Tm (Run deliver empty first. Place the bay at the actual landing point on the exit side. Test with the foam cube, then) Tj T* ET
+BT 1 0 0 1 54 392 Tm (Run deliver empty first. Place the bay at the actual landing point on the exit side. Test with the foam cube, then) Tj T* ET
 .078431 .160784 .223529 rg
 BT /F1 10.4 Tf 12.48 TL ET
-BT 1 0 0 1 54 362 Tm (rehearse the supported reset.) Tj T* ET
+BT 1 0 0 1 54 377 Tm (rehearse the supported reset.) Tj T* ET
 .082353 .4 .372549 rg
 BT /F2 13 Tf 15.6 TL ET
-BT 1 0 0 1 36 329 Tm (Kit settings) Tj T* ET
+BT 1 0 0 1 36 344 Tm (Kit settings) Tj T* ET
 .078431 .160784 .223529 rg
 BT /F1 9.3 Tf 11.16 TL ET
-BT 1 0 0 1 36 308 Tm (A   Thread ____ mm/turn    Threshold ____    Steps ____    Raise limit ____    Payout limit ____    Extra ____) Tj T* ET
+BT 1 0 0 1 36 323 Tm (A   Thread ____ mm/turn    Threshold ____    Steps ____    Raise limit ____    Payout limit ____    Extra ____) Tj T* ET
 .078431 .160784 .223529 rg
 BT /F1 9.3 Tf 11.16 TL ET
-BT 1 0 0 1 36 287 Tm (B   Thread ____ mm/turn    Threshold ____    Steps ____    Raise limit ____    Payout limit ____    Extra ____) Tj T* ET
+BT 1 0 0 1 36 302 Tm (B   Thread ____ mm/turn    Threshold ____    Steps ____    Raise limit ____    Payout limit ____    Extra ____) Tj T* ET
 .078431 .160784 .223529 rg
 BT /F1 10.4 Tf 12.48 TL ET
-BT 1 0 0 1 36 263 Tm (Open W06_crane.py in predict mode. With one powered crane, share it and use the second lane for a hand-lowering) Tj T* ET
+BT 1 0 0 1 36 278 Tm (Open W06_crane.py in predict mode. For a tabletop extension, place a fixed wheel stop before the edge and) Tj T* ET
 .078431 .160784 .223529 rg
 BT /F1 10.4 Tf 12.48 TL ET
-BT 1 0 0 1 36 249 Tm (trial.) Tj T* ET
+BT 1 0 0 1 36 264 Tm (measure the platform-to-floor drop.) Tj T* ET
 .772549 .819608 .843137 RG
 1 w
 n 36 44 m 576 44 l S
@@ -709,10 +706,10 @@ endobj
 51 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ]
-/Length 1395
+/Length 1406
 >>
 stream
-Gau0CgMZ%0&:N/3biA,#TbU"QU)nn/%GYQXVHq,D"9ei@Z:*G^F9<h+i4n^h.47aQk-g-VfL(LcF*K[7+W5P"A`bqP!.IMtbHD>A&'5_li!,;@%ZA8F4mDR""$U[LjG-#0HK1CL5/a>)kK:%c5%^Qs/g/#>8Hg1g(8kdmQR<SBp]@@+MriXDb6@fdEI*6(X2X'<`(*AtJ`N$6Me'U@\4htfY)i)O'U3rtMZ+,qZI!!.djd#Vr\KeX\qdZ<@Aq?rc)4*]*&&^Z=p0XPpran2LP0+j1I(=(#I-\`)luH((&Vo4!,u9:pPhDc8p+Y8ct>ruZKf#a`POuGddVh2h])j0:2LOe!>U9M[7XOb]f_5mrh4[@.l"1;"1W+<%5^E_rDoUqRo7(;#@#^F'he/2@'k#$(kOG+JZ@rR%3(RIaE@"TPp1H*'(a<Nl:9p9$<F.WWeB-$c9"Qu7$U47<O9\R>,=6d8jbi,g4f!d,%%[>+![g<i(!+,WF=Be)R?`oL,,T^:mC3V^u*WKWTr90;M\I$JdC-k'N3kX`Bi_,OsngTi'Z^T:cVtF)66/`]:91AR^D:Pn%1o,Ir#D3*+MQXHBTYp&U-TR%)sOkB*JKudc#4gKIoA*a/uhpi>/)n`X$oM$MfX.1M?$T5<T[7:C)k!6Xb\^0[W/Of9qoJoh_&'*"fAi/g<n`8+>E<o2BEt'EW2>+]fVb0GrDT98]qu]<'U+Uh+O?6#b*ILnaM;UG_lB-TlcsOQ>/?C*9A3k6%5l<H\JRgG-X\mJ8Dhid.Q0^-G%9,N,)C+,I^_?Oes#2Q]l-)eCGY"#O9X]!hL0;Di0u9fk2\DSQ:-..,fahLJ@JobdthT9puti=n><2<\]FNO*S:V2mqVrH"f=_kb2?$tXJf?(^CFLUO`nL8sP8H/\!NL"9RhW=\qnJP&+^pfA^MmdW#GO>TTJe>/VM^$n4"E%`8r#+,=V1q3r9,n2K'8K.5>Op2fu8V:2o16,RW->=#VBoVUjdNC^uhj5UJfStimbS@t14j/P``?`tQe\?4$4meR#mG@<L>]?V[^);Yng;Ajg\CF%(GOr<T_VfkYqlnO<2d\Qjq#c!=TenHm?_dYbq!]HkkI.-%^ScFRq]kiVW^EdBS'6K;<?E6rQg4&&hPgFprF:!,??ps-.k_/&F4D`<_ji5#CT:B3e$^1[3NIiUfH^4VYYnGmFpNYsh,NRXpQpbKhm=uL^pMM^\nEIp^7.b*^+3q\1@L7d4t@46cPEl<3eHE%k!j^[J.8+.&JS"gI:GZ[FgKJ0FUY-_9?"=W:C4SsMG4NpEj^5AHqTb(:rfcL&lG3.@Xf[JbEO'fmiHIp[!^9W.L=$[BUG:>Ze%Q93lV+830@4_gi)_WRk.;e@!T1_,a/Odo.N;pYc7~>
+Gau0CD/\/e&H8h>E?CYo;+4Bd++bX,]VT;T"gPXHJ:U%QBLe%-)O0$ms*f/;lStB#[lQDi*@[/tnKI?]P!OVJAtEQAn4O65IUg/Qj9o@h+%#rE`jt7;.2S*HXRJZqUG)e`oLs$1R;!Z9WG@ICb`+,^8?c=T_Rmp7FE)bP5+07m(gW)u(E]j#nFpI8NofTsp_1S9OFMo\]u<Xm:b_BA9G[CCiV>+)#RD0chi#T#K6aG-<L:TX2"b=.U8q\X26*TuOa%WsQK#7W&<ZH2'!Xkl174K%nG-Cl39(2nQUM9hbmse<e\cgoO.qoQ/+3<%\s$6>rKLl5J8V4'+1V1'@rUUR"u1t.Kda3,"4P;WLC*!jjR;7]G3d$GY*H^)[2r_cOiZ+ZOYG\.%J'4EV0SL`=umi95o@qA<J/`(P_FiafAD]>JerEEl?o7JjF#_!][0h?E*%6`&&k&DAVpA](>)@)U4SZ[0W]E[_j=]X=9j!*mAs:s[rMSNK8j&M.#Xs-2[)p/G*uBHHkr#=fiA$S$Q2Us0EFCri\\Y4bJG[K;KAK&64OS<T_5$)0NNgln-+_K;kujC3;;H4E*%jhoSf%Be!dAjp"4F^1GC'5]/1XD1nI7o5ZeX\rIc2noRmB]XPmQr^!IkaDs?)&Mt^"`_afO%L/DcDSXA4uldqVkXRs(]75uU.Ag0u@Ske7ZU%;2u9.kn6NXM+WC5JF"JMo=LG\YiQp5T<-F_!u=?m^+b)g$76:#TDuJ2M]PI!r5RBkgo6!1-l;P9m4I;P[>I.'qSBNDfV7)a93JK/c18=A$*9)ZTYRP^f5t#SDnQ-J/g\E=`7:9OuPS27fJ]C]'S:(kX.n,mK4WS%;h@$6o^gD'(_H#F:bhGr:_!ErZ8M4B?Sh'O?R$TTjq&1hO(E,G<c9nRPHDG(*Y3QP\BL"f`[HiDbB0*EAaV"hb29HW:VCk#=X65W;``s.p&HMi9.4gSb/kpSpJ)Z-uM$d>TOd5\#f;Tdl-gcJRf`6KTYM=6@Q^hOkSH3YD7Ue3f3N$\L(GbN?A*o_A2DN4&]sUOHS,Hi5e>4j<#"\A>8OdWIM@LK#qs,EEeGZ6Ii-Z_N.](pY.&rj0eo9gQGZnAp^Lm\F@f+iSa0L)e9=1%^4<,=D)D8,j6`1etD3[iC\U#Otjm4?i]/1G=f+jqRm,m-Vo4hA#)=8Q0gGFec&8>'5VE.6Oub0NudK@.)ZT>/<RETrYNs]>\kgWtg(K:$DmgYBE*X0m=Z9<d0pd2eRn016IKGV>H^ECT4nF*bt9,7]dVO[V=6^@>_M@)44Im)qD*u>&(]-<=8!pi/O_<qqdnDM:JpK>`:'KZ1uAYLb+a^R+PFGWgZ-;L)#HG',p"^p#IDR-(;.>gH16<akUq,\snc,-SW4NO7SnKK(fep0Wh&~>
 endstream
 endobj
 52 0 obj
@@ -1486,86 +1483,86 @@ xref
 0000000988 00000 n 
 0000001096 00000 n 
 0000001209 00000 n 
-0000005248 00000 n 
-0000006832 00000 n 
-0000006881 00000 n 
-0000006976 00000 n 
-0000007034 00000 n 
-0000007226 00000 n 
-0000008441 00000 n 
-0000008485 00000 n 
-0000008593 00000 n 
-0000008706 00000 n 
-0000008756 00000 n 
-0000008864 00000 n 
-0000009056 00000 n 
-0000009787 00000 n 
-0000009831 00000 n 
-0000009939 00000 n 
-0000010052 00000 n 
-0000010244 00000 n 
-0000011071 00000 n 
-0000011263 00000 n 
-0000011932 00000 n 
-0000012124 00000 n 
-0000013022 00000 n 
-0000013072 00000 n 
-0000013190 00000 n 
-0000013382 00000 n 
-0000014113 00000 n 
-0000014157 00000 n 
-0000014265 00000 n 
-0000014378 00000 n 
-0000014570 00000 n 
-0000015397 00000 n 
-0000015589 00000 n 
-0000016258 00000 n 
-0000016450 00000 n 
-0000017348 00000 n 
-0000017398 00000 n 
-0000017516 00000 n 
-0000017708 00000 n 
-0000019196 00000 n 
-0000019240 00000 n 
-0000019348 00000 n 
-0000019461 00000 n 
-0000019653 00000 n 
-0000019845 00000 n 
-0000020037 00000 n 
-0000020229 00000 n 
-0000020279 00000 n 
-0000020403 00000 n 
-0000020595 00000 n 
-0000021845 00000 n 
-0000021889 00000 n 
-0000021997 00000 n 
-0000022110 00000 n 
-0000022302 00000 n 
-0000022494 00000 n 
-0000022686 00000 n 
-0000022736 00000 n 
-0000022849 00000 n 
-0000022967 00000 n 
-0000023026 00000 n 
-0000023092 00000 n 
-0000023540 00000 n 
-0000023738 00000 n 
-0000055658 00000 n 
-0000056264 00000 n 
-0000056496 00000 n 
-0000056694 00000 n 
-0000071286 00000 n 
-0000071664 00000 n 
-0000071989 00000 n 
-0000072192 00000 n 
-0000088016 00000 n 
-0000088493 00000 n 
-0000088814 00000 n 
-0000089017 00000 n 
-0000107838 00000 n 
-0000108303 00000 n 
-0000110564 00000 n 
-0000110614 00000 n 
+0000005150 00000 n 
+0000006734 00000 n 
+0000006783 00000 n 
+0000006878 00000 n 
+0000006936 00000 n 
+0000007128 00000 n 
+0000008343 00000 n 
+0000008387 00000 n 
+0000008495 00000 n 
+0000008608 00000 n 
+0000008658 00000 n 
+0000008766 00000 n 
+0000008958 00000 n 
+0000009689 00000 n 
+0000009733 00000 n 
+0000009841 00000 n 
+0000009954 00000 n 
+0000010146 00000 n 
+0000010973 00000 n 
+0000011165 00000 n 
+0000011834 00000 n 
+0000012026 00000 n 
+0000012924 00000 n 
+0000012974 00000 n 
+0000013092 00000 n 
+0000013284 00000 n 
+0000014015 00000 n 
+0000014059 00000 n 
+0000014167 00000 n 
+0000014280 00000 n 
+0000014472 00000 n 
+0000015299 00000 n 
+0000015491 00000 n 
+0000016160 00000 n 
+0000016352 00000 n 
+0000017250 00000 n 
+0000017300 00000 n 
+0000017418 00000 n 
+0000017610 00000 n 
+0000019109 00000 n 
+0000019153 00000 n 
+0000019261 00000 n 
+0000019374 00000 n 
+0000019566 00000 n 
+0000019758 00000 n 
+0000019950 00000 n 
+0000020142 00000 n 
+0000020192 00000 n 
+0000020316 00000 n 
+0000020508 00000 n 
+0000021758 00000 n 
+0000021802 00000 n 
+0000021910 00000 n 
+0000022023 00000 n 
+0000022215 00000 n 
+0000022407 00000 n 
+0000022599 00000 n 
+0000022649 00000 n 
+0000022762 00000 n 
+0000022880 00000 n 
+0000022939 00000 n 
+0000023005 00000 n 
+0000023453 00000 n 
+0000023651 00000 n 
+0000055571 00000 n 
+0000056177 00000 n 
+0000056409 00000 n 
+0000056607 00000 n 
+0000071199 00000 n 
+0000071577 00000 n 
+0000071902 00000 n 
+0000072105 00000 n 
+0000087929 00000 n 
+0000088406 00000 n 
+0000088727 00000 n 
+0000088930 00000 n 
+0000107751 00000 n 
+0000108216 00000 n 
+0000110477 00000 n 
+0000110527 00000 n 
 trailer
 <<
 /Size 93
@@ -1573,5 +1570,5 @@ trailer
 /Info 1 0 R
 >>
 startxref
-110703
+110616
 %%EOF

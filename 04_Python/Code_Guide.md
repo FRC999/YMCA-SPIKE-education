@@ -98,9 +98,9 @@ Use the same marker program for the baseline and the loaded tipping-tray trial. 
 
 ### Week 6 classroom crane
 
-Use [W06_crane.py](W06_crane.py) on the assembled 12T-to-36T winch. The geared drum turns once per three motor turns. The 5.6 mm winding barrel gives about 17.6 mm per turn with thin thread. Call `lift_degrees(8, NOMINAL_MM_PER_TURN)` to predict about 491 motor degrees. In `predict` mode, try another height and explain the return value. Mentors follow the [crane guide](../01_Instructor/Class_Preparation/W06_Crane_Guide.md) to set up the real robot, test its motion and connect the program to the touchdown release.
+Use [W06_crane.py](W06_crane.py) on the assembled 12T-to-36T winch. The geared drum turns once per three motor turns. The 5.6 mm winding barrel gives about 17.6 mm per turn with thin thread. In `predict`, set `PREDICT_MM` to 100 and 1,000 to get nominal angles of 6,139 and 61,388 motor degrees. Try the measured floor drop next. The student settings also include independent `LIFT_MM`, `DROP_MM` and a `MARKER_THRESHOLD` for powered runs.
 
-The assembled crane uses A/B for drive, E for the winch and F for the marker sensor. The bench-tested lift uses negative velocity to wind in and positive velocity to pay out, at a magnitude of 800 motor degrees per second. In `deliver` mode the marker controls the stop and the floor contact releases the cube through the team's build. `route` checks the sensor approach and travel limit with the winch idle.
+The assembled crane uses A/B for drive, E for the winch and F for the marker sensor. The bench-tested lift uses negative velocity to wind in and positive velocity to pay out, at a magnitude of 800 motor degrees per second. Ask students to write the condition in `student_delivery`: when `seek_marker` reports `"marker"`, wait for the lift and lower to the landing surface. `route` tests the marker with the winch idle. Follow the [crane guide](../01_Instructor/Class_Preparation/W06_Crane_Guide.md) for measured travel limits and tabletop setup.
 
 ### Week 7: Timed delivery
 

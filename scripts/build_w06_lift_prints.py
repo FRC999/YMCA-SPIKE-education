@@ -55,7 +55,7 @@ def checklist():
         ('Rehearse on each available crane', (
             'Confirm A left wheel, B right wheel, E large winch motor and F color sensor. Check the 12T/36T mesh, thread path and the boom mounts.',
             'Confirm -1 winds in/up and +1 pays out/down. The bench lift was stable at 800 motor degrees per second. Drive is set to 120 wheel degrees per second.',
-            'Mark a low start with taut thread and the platform clear of the floor. Verify winding rate and raise and payout limits with an empty platform.',
+            'Use LIFT_MM and DROP_MM separately. Verify winding rate and raise and payout limits with an empty platform.',
             'Check light/dark readings, a confirmed stop on the strip and a bounded stop with it removed. The platform must stay up on a miss.',
             'Run deliver empty first. Place the bay at the actual landing point on the exit side. Test with the foam cube, then rehearse the supported reset.',
         )),
@@ -71,7 +71,7 @@ def checklist():
     for kit in ('A', 'B'):
         y -= 21
         text(c, 36, y, f'{kit}   Thread ____ mm/turn    Threshold ____    Steps ____    Raise limit ____    Payout limit ____    Extra ____', 9.3)
-    y = para(c, 36, y - 24, 'Open W06_crane.py in predict mode. With one powered crane, share it and use the second lane for a hand-lowering trial.', 540, 10.4, 14)
+    y = para(c, 36, y - 24, 'Open W06_crane.py in predict mode. For a tabletop extension, place a fixed wheel stop before the edge and measure the platform-to-floor drop.', 540, 10.4, 14)
     assert y > 158, y
     footer(c, 'WEEK 6 / MENTOR CHECKLIST')
     c.save()
@@ -84,21 +84,20 @@ def team_sheet():
     para(c, 36, 630, 'The 12T motor gear drives the 36T gear. The 5.6 mm barrel winds about 17.6 mm of thread per turn. Use the pi key on your calculator and round at the end.', 540, 11, 15)
     area(c, 36, 520, 540, 69)
     text(c, 49, 565, 'Motor turns per drum turn = 36 ÷ 12 = ______', 11, TEAL, True)
-    text(c, 49, 540, 'Motor degrees for 8 mm = round(8 ÷ (pi × 5.6) × 3 × 360) = ______', 11)
-    text(c, 36, 488, '2  Check what the Python function returns', 13, TEAL, True)
-    para(c, 36, 464, 'Run predict at 8 mm and 4 mm. If your mentor has measured the winding rate, use it for a second prediction. Keep the same low start for a powered test.', 540, 11, 15)
-    text(c, 36, 411, 'Measured winding rate ______ mm per drum turn', 11)
-    area(c, 36, 303, 540, 85)
-    for x, title in ((49, 'Target'), (137, 'Motor degrees by hand'), (309, 'Python prints'), (454, 'Measured rise')):
-        text(c, x, 366, title, 9.7, TEAL, True)
-    for y, height in ((342, 8), (319, 4)):
-        text(c, 49, y, f'{height} mm')
-        text(c, 137, y, '__________')
-        text(c, 309, y, '__________')
-        text(c, 454, y, '________ mm')
-    text(c, 36, 268, '3  Observe the combined run', 13, TEAL, True)
+    text(c, 49, 540, 'Motor degrees for 10 cm = round(100 ÷ (pi × 5.6) × 3 × 360) = ______', 11)
+    text(c, 36, 488, '2  Project a drop to the floor', 13, TEAL, True)
+    para(c, 36, 464, 'Change PREDICT_MM to 100, then 1,000. Measure from the base of the carrying platform to the floor and predict that distance too.', 540, 11, 15)
+    text(c, 36, 412, 'Measured platform-to-floor distance ______ mm', 11)
+    area(c, 36, 303, 540, 92)
+    for x, title in ((49, 'Vertical travel'), (245, 'Motor degrees by hand'), (435, 'Python prints')):
+        text(c, x, 376, title, 9.7, TEAL, True)
+    for y, travel in ((353, '10 cm (100 mm)'), (332, '1 m (1,000 mm)'), (311, 'Our floor drop')):
+        text(c, 49, y, travel)
+        text(c, 245, y, '__________')
+        text(c, 435, y, '__________')
+    text(c, 36, 268, '3  Test the black-line decision', 13, TEAL, True)
     text(c, 36, 243, 'Cube stayed aboard? ______   Stopped on strip? ______   Unloaded in bay? ______')
-    para(c, 36, 201, 'What does return give back to the program? What part of your design made the cube leave?', 540)
+    para(c, 36, 201, 'What condition should allow the drop? What should the program do if it misses the line?', 540)
     stroke(c, LINE)
     c.lines([(36, 166, 576, 166), (36, 136, 576, 136)])
     footer(c, 'WEEK 6 / TEAM SHEET')

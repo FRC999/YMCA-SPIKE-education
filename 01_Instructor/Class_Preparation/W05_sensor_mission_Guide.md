@@ -4,7 +4,7 @@ Can the robot carry a supply cube to a marked bay and unload it? Start with the 
 
 ## Print and prepare
 
-- Print the [16-page class packet](../../02_Student/Printouts/W05_Class_Print_Packet.pdf) once on US Letter, Actual Size, single-sided. It includes both lanes with movable strips, all five mission cards and attendance.
+- Print the [16-page class packet](../../02_Student/Printouts/W05_Class_Print_Packet.pdf) once on US Letter, Actual Size, single-sided. Page 1 is the [mentor checklist](W05_sensor_mission_Setup_Checklist.pdf), page 2 is the assembly guide, pages 3–6 and 7–10 are the two lane and strip sets, pages 11–15 are mission cards, and page 16 is attendance.
 - [Sensor mission slides](../../03_Presentations/W05_marker.pptx) · [Slide PDF](../../03_Presentations/W05_marker.pdf) · [Speaker notes](../Speaker_Notes/W05_marker_Speaker_Notes.md). Slide 4 shows the swap and baseline. Slide 5 shows the tray and delivery retest.
 - [Team mission card](../../02_Student/Printouts/W05_Sensor_Mission.pdf), four copies plus one spare when printing individually. Use it for prediction, build and trials. Bring the [reusable supplies](Reusable_Kit.md).
 - [Full-size delivery lane and movable strip](../../02_Student/Printouts/W05_Delivery_Strip_Full_Size_Field.pdf). Print pages 2–5 at Actual Size on landscape US Letter for each lane. Assemble the three tiles, tape the seams from behind and align the strip's near edge with the 25 cm marks. Use that position for the baseline and cargo trials. The lane has 52 cm ahead of the sensor start. Rehearse the full run with the strip removed and leave clear floor beyond the lane.

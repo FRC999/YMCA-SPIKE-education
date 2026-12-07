@@ -14,7 +14,7 @@ Week 5 build teams make a removable tipping tray and test it on the robot after 
 
 December 6: Alex assembled the classroom crane with a 12T motor gear, black 36T driven gear, sewing thread on a cross-axle bush and an unpowered guide rim. A and B are the wheel motors, E is the large winch motor and F is the downward color sensor. Alex reported stable lift motion at 800 motor degrees per second and confirmed −1 in/up and +1 out/down. The full marker-and-unload sequence needs a physical rehearsal. The [classroom crane guide](01_Instructor/Class_Preparation/W06_Crane_Guide.md) documents the tan boom and yellow rail-support connectors and remaining measurements.
 
-The [Week 6 packet](02_Student/Printouts/W06_Class_Print_Packet.pdf) and [slides](03_Presentations/W06_lift.pptx) use `W06_crane.py`. At 3:1, the nominal 5.6 mm winding barrel predicts 491 motor degrees for an 8 mm rise. Build teams sketch two touchdown releases, then choose one to assemble and hand-test before the supervised combined run.
+The [Week 6 packet](02_Student/Printouts/W06_Class_Print_Packet.pdf) and [slides](03_Presentations/W06_lift.pptx) use `W06_crane.py`. At 3:1, the nominal 5.6 mm barrel predicts 6,139 motor degrees for 10 cm and 61,388 for 1 m. Powered lift and drop distances are adjustable independently and use tested limits. Build teams sketch two touchdown releases, build and hand-test one, then write the black-line decision for a supervised tabletop-to-floor extension. Full-length motion remains to be checked on the actual crane.
 
 ## Week 8 timed showcase
 

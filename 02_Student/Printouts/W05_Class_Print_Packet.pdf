@@ -11,7 +11,7 @@ endobj
 <<
 /Type /Pages
 /Count 16
-/Kids [ 5 0 R 19 0 R 26 0 R 31 0 R 33 0 R 35 0 R 39 0 R 44 0 R 46 0 R 48 0 R 52 0 R 57 0 R 58 0 R 59 0 R 60 0 R 63 0 R ]
+/Kids [ 5 0 R 20 0 R 27 0 R 32 0 R 34 0 R 36 0 R 40 0 R 45 0 R 47 0 R 49 0 R 53 0 R 58 0 R 59 0 R 60 0 R 61 0 R 64 0 R ]
 >>
 endobj
 3 0 obj
@@ -19,7 +19,7 @@ endobj
 /Type /Catalog
 /Pages 2 0 R
 /ViewerPreferences 4 0 R
-/Outlines 18 0 R
+/Outlines 19 0 R
 >>
 endobj
 4 0 obj
@@ -30,11 +30,11 @@ endobj
 endobj
 5 0 obj
 <<
-/Annots [ 6 0 R 7 0 R ]
-/Contents 8 0 R
+/Annots [ 6 0 R 7 0 R 8 0 R ]
+/Contents 9 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
-/Font 9 0 R
+/Font 10 0 R
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
 /Rotate 0
@@ -49,10 +49,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057github\056com\057FRC999\057YMCA\055SPIKE\055education\057blob\057main\05702\137Student\057Printouts\057W05\137Delivery\137Strip\137Full\137Size\137Field\056pdf)
+/URI (https\072\057\057github\056com\057FRC999\057YMCA\055SPIKE\055education\057blob\057main\05702\137Student\057Printouts\057W05\137Class\137Print\137Packet\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 55 616 216.046 627 ]
+/Rect [ 447 661 554.046 672 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -62,45 +62,58 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057github\056com\057FRC999\057YMCA\055SPIKE\055education\057blob\057main\05702\137Student\057Printouts\057W05\137Sensor\137Mission\056pdf)
+/URI (https\072\057\057github\056com\057FRC999\057YMCA\055SPIKE\055education\057blob\057main\05702\137Student\057Printouts\057W05\137Delivery\137Strip\137Full\137Size\137Field\056pdf)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 55 586 157.537 597 ]
+/Rect [ 55 616 216.046 627 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 8 0 obj
-[ 14 0 R 15 0 R ]
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057FRC999\057YMCA\055SPIKE\055education\057blob\057main\05702\137Student\057Printouts\057W05\137Sensor\137Mission\056pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 55 573 157.537 584 ]
+/Subtype /Link
+/Type /Annot
+>>
 endobj
 9 0 obj
-<<
-/F1 10 0 R
-/F1-0 12 0 R
-/F2 11 0 R
-/F2-0 13 0 R
->>
+[ 15 0 R 16 0 R ]
 endobj
 10 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/F1 11 0 R
+/F1-0 13 0 R
+/F2 12 0 R
+/F2-0 14 0 R
 >>
 endobj
 11 0 obj
 <<
-/BaseFont /Helvetica-Bold
+/BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
-/Name /F2
+/Name /F1
 /Subtype /Type1
 /Type /Font
 >>
 endobj
 12 0 obj
 <<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
 /Name /F1
@@ -108,7 +121,7 @@ endobj
 /Type /Font
 >>
 endobj
-13 0 obj
+14 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -117,9 +130,9 @@ endobj
 /Type /Font
 >>
 endobj
-14 0 obj
+15 0 obj
 <<
-/Length 6382
+/Length 6576
 >>
 stream
 q
@@ -136,6 +149,9 @@ BT 1 0 0 1 36 696 Tm (Date __________________  Lead __________________  Two robo
 .772549 .819608 .843137 RG
 1 w
 n 36 682 m 576 682 l S
+.082353 .4 .372549 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 447 663 Tm (Open Week 5 class packet) Tj T* ET
 .082353 .4 .372549 rg
 BT /F2 13 Tf 15.6 TL ET
 BT 1 0 0 1 36 663 Tm (1  Print for two lanes) Tj T* ET
@@ -156,151 +172,154 @@ BT 1 0 0 1 55 618 Tm (W05_Delivery_Strip_Full_Size_Field.pdf) Tj T* ET
 n 36 600 9 9 re S
 .078431 .160784 .223529 rg
 BT /F1 10.1 Tf 12.12 TL ET
-BT 1 0 0 1 55 601 Tm (Team mission card: five copies \(four teams and one spare\). Attendance.pdf: one copy. Class print total is 14 sheets.) Tj T* ET
+BT 1 0 0 1 55 601 Tm (Team mission card: five copies \(four teams and one spare\). Print one attendance sheet. The full class packet is 16) Tj T* ET
+.078431 .160784 .223529 rg
+BT /F1 10.1 Tf 12.12 TL ET
+BT 1 0 0 1 55 588 Tm (pages.) Tj T* ET
 .082353 .4 .372549 rg
 BT /F1 9 Tf 10.8 TL ET
-BT 1 0 0 1 55 588 Tm (W05_Sensor_Mission.pdf) Tj T* ET
+BT 1 0 0 1 55 575 Tm (W05_Sensor_Mission.pdf) Tj T* ET
 .082353 .4 .372549 rg
 BT /F2 13 Tf 15.6 TL ET
-BT 1 0 0 1 36 570 Tm (2  Set up the lanes and wall demo) Tj T* ET
+BT 1 0 0 1 36 557 Tm (2  Set up the lanes and wall demo) Tj T* ET
 .078431 .160784 .223529 RG
 .8 w
-n 36 550 9 9 re S
+n 36 537 9 9 re S
 .078431 .160784 .223529 rg
 BT /F1 10.1 Tf 12.12 TL ET
-BT 1 0 0 1 55 551 Tm (Check the 5 cm ruler. Use a straightedge between the side marks to trim the ends. Join A-B-C by matching paired) Tj T* ET
+BT 1 0 0 1 55 538 Tm (Check the 5 cm ruler. Use a straightedge between the side marks to trim the ends. Join A-B-C by matching paired) Tj T* ET
 .078431 .160784 .223529 rg
 BT /F1 10.1 Tf 12.12 TL ET
-BT 1 0 0 1 55 538 Tm (ticks, tape from behind, and tape the lanes flat.) Tj T* ET
+BT 1 0 0 1 55 525 Tm (ticks, tape from behind, and tape the lanes flat.) Tj T* ET
 .078431 .160784 .223529 RG
 .8 w
-n 36 519 9 9 re S
+n 36 506 9 9 re S
 .078431 .160784 .223529 rg
 BT /F1 10.1 Tf 12.12 TL ET
-BT 1 0 0 1 55 520 Tm (Tape the 24 x 6 cm strip ends at 25 cm on B. Keep the center path and runout clear.) Tj T* ET
+BT 1 0 0 1 55 507 Tm (Tape the 24 x 6 cm strip ends at 25 cm on B. Keep the center path and runout clear.) Tj T* ET
 .078431 .160784 .223529 RG
 .8 w
-n 36 501 9 9 re S
+n 36 488 9 9 re S
 .078431 .160784 .223529 rg
 BT /F1 10.1 Tf 12.12 TL ET
-BT 1 0 0 1 55 502 Tm (Pack four tipping-tray builds with proxies, two mentor trays and six lightweight cubes.) Tj T* ET
+BT 1 0 0 1 55 489 Tm (Pack four tipping-tray builds with proxies, two mentor trays and six lightweight cubes.) Tj T* ET
 .078431 .160784 .223529 RG
 .8 w
-n 36 483 9 9 re S
+n 36 470 9 9 re S
 .078431 .160784 .223529 rg
 BT /F1 10.1 Tf 12.12 TL ET
-BT 1 0 0 1 55 484 Tm (Wall demo on one kit: sensor C faces a broad wall from about 30 cm. Run W05_distance_demo.py at 150 and 200) Tj T* ET
+BT 1 0 0 1 55 471 Tm (Wall demo on one kit: sensor C faces a broad wall from about 30 cm. Run W05_distance_demo.py at 150 and 200) Tj T* ET
 .078431 .160784 .223529 rg
 BT /F1 10.1 Tf 12.12 TL ET
-BT 1 0 0 1 55 471 Tm (mm. Confirm 200 stops farther away. Reload the marker project.) Tj T* ET
+BT 1 0 0 1 55 458 Tm (mm. Confirm 200 stops farther away. Reload the marker project.) Tj T* ET
 .082353 .4 .372549 rg
 BT /F2 13 Tf 15.6 TL ET
-BT 1 0 0 1 36 452 Tm (3  Rehearse on both robots) Tj T* ET
+BT 1 0 0 1 36 439 Tm (3  Rehearse on both robots) Tj T* ET
 .917647 .956863 .945098 rg
-n 36 426 540 20 re f*
+n 36 413 540 20 re f*
 .082353 .4 .372549 rg
 BT /F2 9.5 Tf 11.4 TL ET
-BT 1 0 0 1 44 432 Tm (Check after a pass on the actual floor) Tj T* ET
+BT 1 0 0 1 44 419 Tm (Check after a pass on the actual floor) Tj T* ET
 .082353 .4 .372549 rg
 BT /F2 9.5 Tf 11.4 TL ET
-BT 1 0 0 1 495.9183 432 Tm (Kit A) Tj T* ET
+BT 1 0 0 1 495.9183 419 Tm (Kit A) Tj T* ET
 .082353 .4 .372549 rg
 BT /F2 9.5 Tf 11.4 TL ET
-BT 1 0 0 1 541.9182 432 Tm (Kit B) Tj T* ET
+BT 1 0 0 1 541.9182 419 Tm (Kit B) Tj T* ET
 .078431 .160784 .223529 RG
 .8 w
-n 502.5 409 9 9 re S
+n 502.5 396 9 9 re S
 .078431 .160784 .223529 RG
 .8 w
-n 548.5 409 9 9 re S
+n 548.5 396 9 9 re S
 .078431 .160784 .223529 rg
 BT /F1 9.8 Tf 11.76 TL ET
-BT 1 0 0 1 44 410 Tm (Load W05_marker.py. Verify A left, B right, hub pairing, forward motion and Stop.) Tj T* ET
+BT 1 0 0 1 44 397 Tm (Load W05_marker.py. Verify A left, B right, hub pairing, forward motion and Stop.) Tj T* ET
 .772549 .819608 .843137 RG
 .45 w
-n 36 403 m 576 403 l S
+n 36 390 m 576 390 l S
 .078431 .160784 .223529 RG
 .8 w
-n 502.5 392 9 9 re S
+n 502.5 379 9 9 re S
 .078431 .160784 .223529 RG
 .8 w
-n 548.5 392 9 9 re S
+n 548.5 379 9 9 re S
 .078431 .160784 .223529 rg
 BT /F1 9.8 Tf 11.76 TL ET
-BT 1 0 0 1 44 393 Tm (Center sensor D between START marks facing C. Adjust its height from about 1-2 cm.) Tj T* ET
+BT 1 0 0 1 44 380 Tm (Center sensor D between START marks facing C. Adjust its height from about 1-2 cm.) Tj T* ET
 .772549 .819608 .843137 RG
 .45 w
-n 36 386 m 576 386 l S
+n 36 373 m 576 373 l S
 .078431 .160784 .223529 RG
 .8 w
-n 502.5 375 9 9 re S
+n 502.5 362 9 9 re S
 .078431 .160784 .223529 RG
 .8 w
-n 548.5 375 9 9 re S
+n 548.5 362 9 9 re S
 .078431 .160784 .223529 rg
 BT /F1 9.8 Tf 11.76 TL ET
-BT 1 0 0 1 44 376 Tm (Read white and dark twice each, and check seams. Choose a whole-number threshold above both) Tj T* ET
+BT 1 0 0 1 44 363 Tm (Read white and dark twice each, and check seams. Choose a whole-number threshold above both) Tj T* ET
 .078431 .160784 .223529 rg
 BT /F1 9.8 Tf 11.76 TL ET
-BT 1 0 0 1 44 364 Tm (dark readings and below both light readings.) Tj T* ET
+BT 1 0 0 1 44 351 Tm (dark readings and below both light readings.) Tj T* ET
 .772549 .819608 .843137 RG
 .45 w
-n 36 357 m 576 357 l S
+n 36 344 m 576 344 l S
 .078431 .160784 .223529 RG
 .8 w
-n 502.5 346 9 9 re S
+n 502.5 333 9 9 re S
 .078431 .160784 .223529 RG
 .8 w
-n 548.5 346 9 9 re S
+n 548.5 333 9 9 re S
 .078431 .160784 .223529 rg
 BT /F1 9.8 Tf 11.76 TL ET
-BT 1 0 0 1 44 347 Tm (Fit a sample tray and run loaded at 25 cm. Verify M over the strip. Tip after the full stop and mark the) Tj T* ET
+BT 1 0 0 1 44 334 Tm (Fit a sample tray and run loaded at 25 cm. Verify M over the strip. Tip after the full stop and mark the) Tj T* ET
 .078431 .160784 .223529 rg
 BT /F1 9.8 Tf 11.76 TL ET
-BT 1 0 0 1 44 335 Tm (bay.) Tj T* ET
+BT 1 0 0 1 44 322 Tm (bay.) Tj T* ET
 .772549 .819608 .843137 RG
 .45 w
-n 36 328 m 576 328 l S
+n 36 315 m 576 315 l S
 .078431 .160784 .223529 RG
 .8 w
-n 502.5 317 9 9 re S
+n 502.5 304 9 9 re S
 .078431 .160784 .223529 RG
 .8 w
-n 548.5 317 9 9 re S
+n 548.5 304 9 9 re S
 .078431 .160784 .223529 rg
 BT /F1 9.8 Tf 11.76 TL ET
-BT 1 0 0 1 44 318 Tm (Remove the strip. Run the full routine through L and confirm there is room for the whole robot to stop.) Tj T* ET
+BT 1 0 0 1 44 305 Tm (Remove the strip. Run the full routine through L and confirm there is room for the whole robot to stop.) Tj T* ET
 .772549 .819608 .843137 RG
 .45 w
-n 36 311 m 576 311 l S
+n 36 298 m 576 298 l S
 .082353 .4 .372549 rg
 BT /F2 10 Tf 12 TL ET
-BT 1 0 0 1 36 297 Tm (Saved threshold) Tj T* ET
+BT 1 0 0 1 36 284 Tm (Saved threshold) Tj T* ET
 .078431 .160784 .223529 rg
 BT /F1 10 Tf 12 TL ET
-BT 1 0 0 1 135 297 Tm (Kit A _________________  Kit B _________________) Tj T* ET
+BT 1 0 0 1 135 284 Tm (Kit A _________________  Kit B _________________) Tj T* ET
 .078431 .160784 .223529 RG
 .8 w
-n 36 280 9 9 re S
+n 36 267 9 9 re S
 .078431 .160784 .223529 rg
 BT /F1 10.1 Tf 12.12 TL ET
-BT 1 0 0 1 55 281 Tm (Rehearse the stretch ramp by hand before any powered try. Verify it touches only the lever.) Tj T* ET
+BT 1 0 0 1 55 268 Tm (Rehearse the stretch ramp by hand before any powered try. Verify it touches only the lever.) Tj T* ET
 .078431 .160784 .223529 RG
 .8 w
-n 36 259 9 9 re S
+n 36 246 9 9 re S
 .078431 .160784 .223529 rg
 BT /F1 10.1 Tf 12.12 TL ET
-BT 1 0 0 1 55 260 Tm (Open W05_marker.pptx in Presenter View. Set two robot stations and two build tables. Assign mentors and confirm) Tj T* ET
+BT 1 0 0 1 55 247 Tm (Open W05_marker.pptx in Presenter View. Set two robot stations and two build tables. Assign mentors and confirm) Tj T* ET
 .078431 .160784 .223529 rg
 BT /F1 10.1 Tf 12.12 TL ET
-BT 1 0 0 1 55 247 Tm (where to stop and reset.) Tj T* ET
+BT 1 0 0 1 55 234 Tm (where to stop and reset.) Tj T* ET
 .082353 .4 .372549 rg
 BT /F2 10 Tf 12 TL ET
-BT 1 0 0 1 36 224 Tm (Notes for the teaching team) Tj T* ET
+BT 1 0 0 1 36 211 Tm (Notes for the teaching team) Tj T* ET
 .772549 .819608 .843137 RG
 .6 w
-n 36 207 m 576 207 l S
-n 36 186 m 576 186 l S
+n 36 194 m 576 194 l S
+n 36 173 m 576 173 l S
 .772549 .819608 .843137 RG
 1 w
 n 36 45 m 576 45 l S
@@ -316,7 +335,7 @@ Q
 
 endstream
 endobj
-15 0 obj
+16 0 obj
 <<
 /Length 1416
 >>
@@ -437,34 +456,34 @@ Q
 
 endstream
 endobj
-16 0 obj
+17 0 obj
 <<
 /D [ 5 0 R /Fit ]
 /S /GoTo
 >>
 endobj
-17 0 obj
-<<
-/A 16 0 R
-/Title (Mentor checklist)
-/Parent 18 0 R
-/Count 0
-/Next 25 0 R
->>
-endobj
 18 0 obj
 <<
-/First 17 0 R
-/Count 6
-/Last 84 0 R
+/A 17 0 R
+/Title (Mentor checklist)
+/Parent 19 0 R
+/Count 0
+/Next 26 0 R
 >>
 endobj
 19 0 obj
 <<
-/Contents 20 0 R
+/First 18 0 R
+/Count 6
+/Last 85 0 R
+>>
+endobj
+20 0 obj
+<<
+/Contents 21 0 R
 /MediaBox [ 0 0 792 612 ]
 /Resources <<
-/Font 21 0 R
+/Font 22 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -474,7 +493,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-20 0 obj
+21 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ]
 /Length 1457
@@ -483,52 +502,52 @@ stream
 Gatm;9lo&I&A@C2m%lLT-:%q,q^?1.3j%4a,e9He+VGDb;5=DHU:@tP]-(o?M;pE+N]e9mV"!6TICiU%M"$K&cftKa>Jo3f3H,#b/b"E>YeGk2HGZCC`+]Xi^uAUp8I8ufnP9N@rPK3t_S`n-_nL*pBo\Z&i5_>+r+`g5hQ5Webc_e_X*;_jr-^Aniq6Z:`G^k;"RCPFrG'-kM^7H#GXgS@$%s+]TV<RY3+gk8W,_'!DiO0)\4/cd>5_cqq`!(DI>"_'D1.6hb(T?f_]rPW`6UE(*t_?amc07oGTMu86c=+WP_-L^>V#!%!N0.5i?7k%,_uRe5j#IlAZ+0,JUGh0'tha7,Z8jkYl&(LiB6?1,:O![5b8JC>$/J.(`n%Dknc0KZHP,e!/!rXs!r;V/QhtTqM'*28q6-B`0\9&llmTC\O064RhY]/[6^MEgh:o2S*ihAg/ddCL`)8J+.tPH*>kr@+bSOR:BJrm9(U-"iut<a<uqcJd+8*9WhVB`.G*#7_4-=u]M[59hbGW@k0tmP;3J[=?0"I!,632[;4ZreQiSZ>o5TC0IY;cTag"#4E'7/J#>/#+."oNXV;='>2ThSUl@oY0[S\oZe*JYtbc@OTAPnfCE9YY2[!fD&ejnjC9"t%9[!CTYlAd:::2]"J"0'C$Y2:[50sA]N(`D-m8o=&f:0/,4L?cj06c.s$_Ue@7Oa2l7oA6E8G;Y$G"!G,a[]OX]3Cj8X`E;W3X?p%'*D2r'Ba0Df^ZjRa;2X9]E^Cl'n-&,If$9Gh*k`eG%1RKtUs<A+jc@=ufLW%kXo>ep1qOfWg0$<hj^>$tl?jiN*p>/;\8_C]4^G4_=AD#W/ZCgEE'q<iT%_84OB^F.@KFQ=l3+T`c,c-%QV^f;Nb'0$%p^l?d,/U"<95r+9<k5^R*]j5i9:5eUSL%]B/aS[#0<LN_f7sgo(oWCp];a6rBiqulHIc&L4a)jf&%!u)d@b4(S3NgZ3J!r,9:rpl2bp\o7r%+P'a/(%QgV3%$p2*^]1YRNG=\7G$*Umg6P.(W-e^(CH&QJ\OaU(&o&M)e"9h9Z0nu9i2j3IXr/;*'"M$pP/G;hqb"Bekm6jfq8CkQJVSu&rUD,8--rnC#?I^)OeEf=,`Qc-6*ANnoPsLpZP:G51oc@F%R>GMp?F0"IUQDQbCX^TiLXI+Tc)A3nMjLeGZ;!t@NnB_cTlX8W@m)aN^GZF;cSB:$J[F6SKl\Hh=#jK?-4(>VtU^*jgc`MHi39;pr&PFcBFd(-=WEqnQUUH>?jN/Q_1FGT<3NQ>(5Ef-7a+-OJK(Bjn-m<of'QE]WcIGTkHIO:_(Mjp,tP0BZLGa$Pnks"7T\<%5Z>78!JPH'BJ=FIDjEaVq:t40pihZqS^af9J7bUcWM<!L@D59WsPrWqiS\[Vn:(4Zi8hHqkE(=)7E:-0>g*3%ge")L3!VJ$-a0NOhp*C]>(aU~>
 endstream
 endobj
-21 0 obj
-<<
-/F1 22 0 R
-/F2 23 0 R
->>
-endobj
 22 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/F1 23 0 R
+/F2 24 0 R
 >>
 endobj
 23 0 obj
 <<
-/BaseFont /Helvetica-Bold
+/BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
-/Name /F2
+/Name /F1
 /Subtype /Type1
 /Type /Font
 >>
 endobj
 24 0 obj
 <<
-/D [ 19 0 R /Fit ]
-/S /GoTo
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 25 0 obj
 <<
-/A 24 0 R
-/Title (Lane assembly guide)
-/Prev 17 0 R
-/Parent 18 0 R
-/Count 0
-/Next 38 0 R
+/D [ 20 0 R /Fit ]
+/S /GoTo
 >>
 endobj
 26 0 obj
 <<
-/Contents 27 0 R
+/A 25 0 R
+/Title (Lane assembly guide)
+/Prev 18 0 R
+/Parent 19 0 R
+/Count 0
+/Next 39 0 R
+>>
+endobj
+27 0 obj
+<<
+/Contents 28 0 R
 /MediaBox [ 0 0 792 612 ]
 /Resources <<
-/Font 28 0 R
+/Font 29 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -538,7 +557,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-27 0 obj
+28 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ]
 /Length 639
@@ -547,36 +566,36 @@ stream
 Gatm79lJKG&A@sBbRopth:^K-UIe-F%1UroHDigm@?@,g,,s),ce*7)2,-'(8C$Gpjh8-A2?ZW9e3C]a!+%!3ImlU@dPi;$#1<jY<;\@0elbLR%BQ)($WK;,-9uV-"K41^*F\]Uk]J`#?:J??A-AdGn]VnN.a"8>nEd$P0#>CbUc5=]8f='sf',2j+-9fN5CK/:n;dKD#grpZ,!3_6Fnq_7_=]l\l^P1d_EsD:XqRn??s,CkX!L`gM[J=,ojooeLYcf^,%.)-<02#)`?+<&!ZaB;>OVZq]SjQ8]aE'$B#:XYW$=%P6.9h1d0.EEmNXXMU'bpI#2'^]+bEf/g<R#1"t>3B5b!S24GaOOd8AsOm&lGgBVVr$n\"F5(s6P_mA?ULohFbM4\n)>4,A#r2q:p7Y+KN6%VLTn6LHlKUV9;@NC9r@M:1]SN7^fnMfsI)mU4pipV1n@\\3K+gF[5*m=+JEh\.rJ>G7BED_:HKEVV*'=t:!3<eJt:fc$0n7a-UC`Yg.`H!)93_K+LhA\@/Y-FkNZ!`,1794mY7+4\S[1X4;te'._[c&?j/kO"sp;bQE!l7\c7K`:Pf1agKX_r8HG1\td1`Z;<Ef@b[XR@3JrrP`osIjO9<=O)W[&#$'7IK~>
 endstream
 endobj
-28 0 obj
-<<
-/F1 29 0 R
-/F2 30 0 R
->>
-endobj
 29 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/F1 30 0 R
+/F2 31 0 R
 >>
 endobj
 30 0 obj
 <<
-/BaseFont /Helvetica-Bold
+/BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
-/Name /F2
+/Name /F1
 /Subtype /Type1
 /Type /Font
 >>
 endobj
 31 0 obj
 <<
-/Contents 32 0 R
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+32 0 obj
+<<
+/Contents 33 0 R
 /MediaBox [ 0 0 792 612 ]
 /Resources <<
-/Font 28 0 R
+/Font 29 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -586,7 +605,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-32 0 obj
+33 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ]
 /Length 735
@@ -595,12 +614,12 @@ stream
 Gau1+:N+]I&B4,;'QXDQ:3UmTn'Okb(:BuUimL35!C9";8Qq9JI!s"0]O$@-+T[Ib3%lq'Sq"@f![TL7h`i[m:22aP,p3Zi(Ee>7l:\)@id9(_NZ'-X@-,=4T^ooQ!Kq6$!4?F>,HSTpD2sA'`[D8-(m/Mkn]2U?2HooS0AtB/<F(-/A#S9k<cB6!jiu'2\f@9ULADk=DjnGujupAPIoD$-6*$r";GYI0eKs#,5^e&f:<"uN18DH"Y2@(*S=WelW5`Hb>a:M2l(B#BYH<Y3JYH(/5,As?R%+oTi(($T+4//K&_NdY_)YWiRe7G=,_e<Q)_Wq7TQoD^["0#nOS`UNeO&+nOHG4)R99ZF'LE5DO\g$SP!_NU'Y.P>(Xa.;'RH1n.k`hK\aA=b*]0j^[/Q>3eg#"K)VWo^kUN>UG@cS`*B3Iu6AprS"Nb?^6im.R$/Y=g:1pX##1f9olkuCef!EWfBpfM01O.VAAE>7qQa@0-k3Lr:[_ITqXkST<nC2r<VqL\Ub5(1>[J[O[4H/^tZ"s'F(OQ`/pk+6L(6I+iC!]n5enE_T(-kHt+eitr#pCt6SRcs-^8,>SkmNp?U=9J(CU,p?m618tR@.uTR:^#ug&.)&q%!.HfHPQSD-C'/As7pe:\p_sdWg,sc0jg]bikh`J[a,%]Zp`2ap`<S[dS@N#>=LP[/CJ?\"$IHr9e$tDsg?Rd$qUXhHnt.G271WdW-uT564fbEV'~>
 endstream
 endobj
-33 0 obj
+34 0 obj
 <<
-/Contents 34 0 R
+/Contents 35 0 R
 /MediaBox [ 0 0 792 612 ]
 /Resources <<
-/Font 28 0 R
+/Font 29 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -610,7 +629,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-34 0 obj
+35 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ]
 /Length 577
@@ -619,12 +638,12 @@ stream
 Gatm79lC\"'YO<EbRos%qYBsY(n.:oKE`'E*\%Yu%7hn(TGRSkDk5-b[r"*u8/l>f1,EkH687u(qRk\dD[S2T&]g\o#<D0Jk%KYKX]j:E94SDg6.ef!QlHbrL%YXd/UNuWpd8%%Md0hP:7[?Ze2^k1Uof\u/j$_WD42>)/l=gV)dLKn\\;4JbA3?7-u[hsINF6"Jc8FPZ;,a6^<9B>P:t0#lVApegW=J>UKjo/(,qUU<puM,Rd"sIO-A[A2%$6k[,,BX6ogV[h\(ekQIe_6r)%gZUqOFai1Qi:+^fN2I.Z-)@Vi;a\]!2J_^"R])f`8W1+u"t9(O4CBlYtOFSgITPdGKY4*\1HSRNW>=m=r+Lh%EA`t=4j'_`@ee2h+XnK/NWFdBhn@^atf_IiguqsEP#j3[)84gkM`.IbW8^P_N5g+2Wg?L'2EeXjHaWMddab1["8YZ4Qc,H5J"l`gJ/F[hQ]Q5GHSfN&11(&!gQJ2bpC]`so-s'Bc^HTC9FTn7@[;TnWRh8n0t)<L3>5&?>Her?&>baq>[,PHd0g-;`[,MaDfapm1(%_5)G`.e$q)1V0q~>
 endstream
 endobj
-35 0 obj
+36 0 obj
 <<
-/Contents 36 0 R
+/Contents 37 0 R
 /MediaBox [ 0 0 792 612 ]
 /Resources <<
-/Font 28 0 R
+/Font 29 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -634,7 +653,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-36 0 obj
+37 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ]
 /Length 806
@@ -643,28 +662,28 @@ stream
 Gatm8bAQ&g&A7ljk1Bki,O2D+i[Afn\-6[`6'$smbA?f)6n0Y^oj-!`@MD+k!eDC8Q]%E*fj/WCoPjQ.3oI*Xklh=d;/X0:(8AH2;9kPqqEYgG$nOsI.*OA'1["-MF3Yh"&'e_JLU]X/.%qb(4tMWf,%'HT2,5l5'^N`gWka\W4K&-P;1(\%&`lfQ-[WKO%0I*[A%Mg6$/RlNoi$be">#!C296d&HnlQ&1L#]R\/2WVKJoUZ*J=/jaE^D%/1,qq5=gAr0[bS8M?3=@#IA^g=C.Ce[*\*I,Z9)),o+riB^P:nd7aC(m*+kD2pPU-;-$-q4baEi..1YnS6N:#S#&6*4j#L%a^K<Pj*6sa(-]r?F@`/)Wl=g7q-IVH`keEt:T9M=>1M%I9&&*$<-PS"MnWmO_mL\?e'9!-;N-][,OqGNesWQ*TOeWMU(cRX#*Cg$.WWPu>uP/mdC.[V=\3Hrg>V"sYo#ss,_W5XIl,:5/AouBP^T[e;./kNE_#sq&P;C\e8V"73;$Ch,OiXXi!GOdk2bXgi1A-NR1(-(o-AL)HnFn(MY##C]&t90(FU)$lb0"iG*B,TYqGWJq484<T0)8;I7\XXlA_n>,D&D@;^#+I%D>fraPIJ:;6.FYT.j-YbZ8E`H;RDVO<)SVX1K6=Wj"4-H__9aNIPcQV@6*HoJB/F:5b+1W.XqMNpfTggZr(O6L/V.3jbp?g3hQm?te%lAnPsm>K2[A:D/rrIUIB%Z\E"u(P,BZVpk.ff:B&$E7qmCSanU!KT7%Gdd#`DWTtmJclL&`k_;*0L=mYjP^Er~>
 endstream
 endobj
-37 0 obj
-<<
-/D [ 26 0 R /Fit ]
-/S /GoTo
->>
-endobj
 38 0 obj
 <<
-/A 37 0 R
-/Title (Kit A lane tiles and strip)
-/Prev 25 0 R
-/Parent 18 0 R
-/Count 0
-/Next 51 0 R
+/D [ 27 0 R /Fit ]
+/S /GoTo
 >>
 endobj
 39 0 obj
 <<
-/Contents 40 0 R
+/A 38 0 R
+/Title (Kit A lane tiles and strip)
+/Prev 26 0 R
+/Parent 19 0 R
+/Count 0
+/Next 52 0 R
+>>
+endobj
+40 0 obj
+<<
+/Contents 41 0 R
 /MediaBox [ 0 0 792 612 ]
 /Resources <<
-/Font 41 0 R
+/Font 42 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -674,7 +693,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-40 0 obj
+41 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ]
 /Length 639
@@ -683,13 +702,13 @@ stream
 Gatm79lJKG&A@sBbRopth:^K-UIe-F%1UroHDigm@?@,g,,s),ce*7)2,-'(8C$Gpjh8-A2?ZW9e3C]a!+%!3ImlU@dPi;$#1<jY<;\@0elbLR%BQ)($WK;,-9uV-"K41^*F\]Uk]J`#?:J??A-AdGn]VnN.a"8>nEd$P0#>CbUc5=]8f='sf',2j+-9fN5CK/:n;dKD#grpZ,!3_6Fnq_7_=]l\l^P1d_EsD:XqRn??s,CkX!L`gM[J=,ojooeLYcf^,%.)-<02#)`?+<&!ZaB;>OVZq]SjQ8]aE'$B#:XYW$=%P6.9h1d0.EEmNXXMU'bpI#2'^]+bEf/g<R#1"t>3B5b!S24GaOOd8AsOm&lGgBVVr$n\"F5(s6P_mA?ULohFbM4\n)>4,A#r2q:p7Y+KN6%VLTn6LHlKUV9;@NC9r@M:1]SN7^fnMfsI)mU4pipV1n@\\3K+gF[5*m=+JEh\.rJ>G7BED_:HKEVV*'=t:!3<eJt:fc$0n7a-UC`Yg.`H!)93_K+LhA\@/Y-FkNZ!`,1794mY7+4\S[1X4;te'._[c&?j/kO"sp;bQE!l7\c7K`:Pf1agKX_r8HG1\td1`Z;<Ef@b[XR@3JrrP`osIjO9<=O)W[&#$'7IK~>
 endstream
 endobj
-41 0 obj
+42 0 obj
 <<
-/F1 42 0 R
-/F2 43 0 R
+/F1 43 0 R
+/F2 44 0 R
 >>
 endobj
-42 0 obj
+43 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -698,7 +717,7 @@ endobj
 /Type /Font
 >>
 endobj
-43 0 obj
+44 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -707,12 +726,12 @@ endobj
 /Type /Font
 >>
 endobj
-44 0 obj
+45 0 obj
 <<
-/Contents 45 0 R
+/Contents 46 0 R
 /MediaBox [ 0 0 792 612 ]
 /Resources <<
-/Font 41 0 R
+/Font 42 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -722,7 +741,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-45 0 obj
+46 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ]
 /Length 735
@@ -731,12 +750,12 @@ stream
 Gau1+:N+]I&B4,;'QXDQ:3UmTn'Okb(:BuUimL35!C9";8Qq9JI!s"0]O$@-+T[Ib3%lq'Sq"@f![TL7h`i[m:22aP,p3Zi(Ee>7l:\)@id9(_NZ'-X@-,=4T^ooQ!Kq6$!4?F>,HSTpD2sA'`[D8-(m/Mkn]2U?2HooS0AtB/<F(-/A#S9k<cB6!jiu'2\f@9ULADk=DjnGujupAPIoD$-6*$r";GYI0eKs#,5^e&f:<"uN18DH"Y2@(*S=WelW5`Hb>a:M2l(B#BYH<Y3JYH(/5,As?R%+oTi(($T+4//K&_NdY_)YWiRe7G=,_e<Q)_Wq7TQoD^["0#nOS`UNeO&+nOHG4)R99ZF'LE5DO\g$SP!_NU'Y.P>(Xa.;'RH1n.k`hK\aA=b*]0j^[/Q>3eg#"K)VWo^kUN>UG@cS`*B3Iu6AprS"Nb?^6im.R$/Y=g:1pX##1f9olkuCef!EWfBpfM01O.VAAE>7qQa@0-k3Lr:[_ITqXkST<nC2r<VqL\Ub5(1>[J[O[4H/^tZ"s'F(OQ`/pk+6L(6I+iC!]n5enE_T(-kHt+eitr#pCt6SRcs-^8,>SkmNp?U=9J(CU,p?m618tR@.uTR:^#ug&.)&q%!.HfHPQSD-C'/As7pe:\p_sdWg,sc0jg]bikh`J[a,%]Zp`2ap`<S[dS@N#>=LP[/CJ?\"$IHr9e$tDsg?Rd$qUXhHnt.G271WdW-uT564fbEV'~>
 endstream
 endobj
-46 0 obj
+47 0 obj
 <<
-/Contents 47 0 R
+/Contents 48 0 R
 /MediaBox [ 0 0 792 612 ]
 /Resources <<
-/Font 41 0 R
+/Font 42 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -746,7 +765,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-47 0 obj
+48 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ]
 /Length 577
@@ -755,12 +774,12 @@ stream
 Gatm79lC\"'YO<EbRos%qYBsY(n.:oKE`'E*\%Yu%7hn(TGRSkDk5-b[r"*u8/l>f1,EkH687u(qRk\dD[S2T&]g\o#<D0Jk%KYKX]j:E94SDg6.ef!QlHbrL%YXd/UNuWpd8%%Md0hP:7[?Ze2^k1Uof\u/j$_WD42>)/l=gV)dLKn\\;4JbA3?7-u[hsINF6"Jc8FPZ;,a6^<9B>P:t0#lVApegW=J>UKjo/(,qUU<puM,Rd"sIO-A[A2%$6k[,,BX6ogV[h\(ekQIe_6r)%gZUqOFai1Qi:+^fN2I.Z-)@Vi;a\]!2J_^"R])f`8W1+u"t9(O4CBlYtOFSgITPdGKY4*\1HSRNW>=m=r+Lh%EA`t=4j'_`@ee2h+XnK/NWFdBhn@^atf_IiguqsEP#j3[)84gkM`.IbW8^P_N5g+2Wg?L'2EeXjHaWMddab1["8YZ4Qc,H5J"l`gJ/F[hQ]Q5GHSfN&11(&!gQJ2bpC]`so-s'Bc^HTC9FTn7@[;TnWRh8n0t)<L3>5&?>Her?&>baq>[,PHd0g-;`[,MaDfapm1(%_5)G`.e$q)1V0q~>
 endstream
 endobj
-48 0 obj
+49 0 obj
 <<
-/Contents 49 0 R
+/Contents 50 0 R
 /MediaBox [ 0 0 792 612 ]
 /Resources <<
-/Font 41 0 R
+/Font 42 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -770,7 +789,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-49 0 obj
+50 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ]
 /Length 806
@@ -779,28 +798,28 @@ stream
 Gatm8bAQ&g&A7ljk1Bki,O2D+i[Afn\-6[`6'$smbA?f)6n0Y^oj-!`@MD+k!eDC8Q]%E*fj/WCoPjQ.3oI*Xklh=d;/X0:(8AH2;9kPqqEYgG$nOsI.*OA'1["-MF3Yh"&'e_JLU]X/.%qb(4tMWf,%'HT2,5l5'^N`gWka\W4K&-P;1(\%&`lfQ-[WKO%0I*[A%Mg6$/RlNoi$be">#!C296d&HnlQ&1L#]R\/2WVKJoUZ*J=/jaE^D%/1,qq5=gAr0[bS8M?3=@#IA^g=C.Ce[*\*I,Z9)),o+riB^P:nd7aC(m*+kD2pPU-;-$-q4baEi..1YnS6N:#S#&6*4j#L%a^K<Pj*6sa(-]r?F@`/)Wl=g7q-IVH`keEt:T9M=>1M%I9&&*$<-PS"MnWmO_mL\?e'9!-;N-][,OqGNesWQ*TOeWMU(cRX#*Cg$.WWPu>uP/mdC.[V=\3Hrg>V"sYo#ss,_W5XIl,:5/AouBP^T[e;./kNE_#sq&P;C\e8V"73;$Ch,OiXXi!GOdk2bXgi1A-NR1(-(o-AL)HnFn(MY##C]&t90(FU)$lb0"iG*B,TYqGWJq484<T0)8;I7\XXlA_n>,D&D@;^#+I%D>fraPIJ:;6.FYT.j-YbZ8E`H;RDVO<)SVX1K6=Wj"4-H__9aNIPcQV@6*HoJB/F:5b+1W.XqMNpfTggZr(O6L/V.3jbp?g3hQm?te%lAnPsm>K2[A:D/rrIUIB%Z\E"u(P,BZVpk.ff:B&$E7qmCSanU!KT7%Gdd#`DWTtmJclL&`k_;*0L=mYjP^Er~>
 endstream
 endobj
-50 0 obj
-<<
-/D [ 39 0 R /Fit ]
-/S /GoTo
->>
-endobj
 51 0 obj
 <<
-/A 50 0 R
-/Title (Kit B lane tiles and strip)
-/Prev 38 0 R
-/Parent 18 0 R
-/Count 0
-/Next 62 0 R
+/D [ 40 0 R /Fit ]
+/S /GoTo
 >>
 endobj
 52 0 obj
 <<
-/Contents 53 0 R
+/A 51 0 R
+/Title (Kit B lane tiles and strip)
+/Prev 39 0 R
+/Parent 19 0 R
+/Count 0
+/Next 63 0 R
+>>
+endobj
+53 0 obj
+<<
+/Contents 54 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
-/Font 54 0 R
+/Font 55 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -810,7 +829,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-53 0 obj
+54 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ]
 /Length 2037
@@ -819,13 +838,13 @@ stream
 Gatm<?ZXs[%"Hm,^uLaH<0<pS4nY=%>B4T3?/iKQDR\BJ&m_Q7-(cI7o=#eAd[&@l8\3QrfcW]p+RfI=83hiXK"oJT_"e[Ns!g9)R*J!r:r2ce>Y]o*b%7*]J.l@]a[?ljI0t5,KRt"1@I=rl[.*t4.:gLX?,BArQPW_egW@\\]S;?FbIah@gIq>5k$ir&O-c4%+ScnPT4*'.jCPlZ"b\'G$:9U/je:$\,,r*P;4/V:RHNni<hNm"=0&q."I67b=4;"pkk+RFS1Km93M)5+U,`(2ZZn,5/L'tOE@?kT9FJrDVa`>uT*HG<\8>mGY^^aC4*1*(F&A_FlB&>k\G[ujYR)6)5"f;j8`hE/GE4fg:I*("hsj6pM[uo<<%s\gJCt\R3;<M-4Dbku,^j?6=;Y/KlXh8(XLe,_m429]D>;5cCRY@Y3Voa_C2;Kg+hT`9e,q<&CeFWUW$X)L(V9)$5(lL-6!m[t3aLM>'s`$QG:,NT)&&(XY?.d5)q\C6Cct9_oScc!?gjOoAX`+Q$7'oZihuHifQaX"LBS41;IIaN@mbKRbfUf:4YraDXmRZ<Od2c>HH,gU`]u[/(\SV=fL+I'/Y6gU=6?;*9JRD(1NMaQ'(s;/ZjiQ1!H?@eKud/W6!,CHSg(`RPse&9U7+>=:b%$-OCSr%(9'9P7@Nh0_F(:R9_2At5pDs1LnaCCN_6,-fWun2Yt"XqOq8gR&EeKe*5r/1Z.lAh@OJrHYnOb0,(7,<AZuI&B28Zs,6gQ-,^/G=6?f!polH+IGtFj"49CZ.9\DZF_A`r>U/:XN[H7KNWsfu5nS4ljaDm0?Gmq>1rg#)<#ohs;j5VO`7m<Ye[k_>Xd`QYG]B;M/]Y8`f*JY]u7Yukqm)[<l.R6I\.E[YUdmOo?pMqT,feCF**]9[N1:NaNdP+DD![T1R:hU._5"Ek/KMWhoh6].P&A/OU+Y%[$%N)#!8+N,Ip,&<\11Yj+o<[AY^C_em&>fM)OJ%FcJn5e0)iaJ[?q$joi2qh8*N#jCB3]_-R.uU<#V%-d#c_jCd3UtOk4d<DrrbG.Arl_8lC-u.$g@Co3p;?bDtE.H5`?<A@XnmI@R)5SMuf2S,8b^A1#T!h=(`bD7ofaQn&R6!;E+sA7#XtSX(#W$!QTbd-kMd"#p3;IXe"=pO+eDm-R)%0X#)mDL2ie6.:*c"MXiEUK;1Q?q%UG[E!fE$W&,C06)Ek.6$X;/b+nia62H#^*TQiQc%:-J?D$D86P;tVIDTr"=n5NOHq+1+>dF5@k@-`B*h1!Xl"SC5Y9H),$7A[jim#Frof)BH,P:LE;G$,V,[8SU4j\oNWtVhfSZ0Ei`gj>l:m$rdCNS\'/_d_)X(R0i`k#e]QR7AMC<@7#U,2bBV#kj1o`eIS$`J1AKdt"JS^TC\bh.+!*npJ>@b<mSiHF%I;ZGD$EMU0>W8!d**rD)>r*[&PGp(7>*[a7QF7rg!/9`1X:u@#?k<j\[45Ck!:Rld^i!.QJn)<#mjTW_^j..:&lejgIgTJ-n4kY`&/tAS+:O#t[XDUm+$hJ\s(X?,&[iS;IA4E&1lN[">HkaH<Kk\m@BUt,M%'Ap,R@CC^h=>]ASVQkseL=9:$P++i1bKOJJ\>3RcA_U/OB)79nKUu!a6lXMUW"p33ZhesX.)%0O8rO)pFtg5WI21k-6fR2VJZt)gG]YZo5YT+bkIC:M1?$oKpZm2!c6<qQj]o=SbQ]e'*2>PY3EV=3]!!.d`Yf]SM!Ue6bCjH)lt!:^cNiE7-;E_\4FJ#H<li6mh)A"eBM1OrS%j!P:LBW\T+KaU'kCeN<RUhWgF;Y]j+u\j9:2oT3tlYnp1T#$=3Q;"n5*Ei/tM;D95927fU&-TMX.q7'g41ISs,"*d#2FK[Ldpd;&oS_9apFpC/fBqo!J!r(Es8adk`n4mHMQ[2j]-N=Rc>oLl4*.<nh*go&tOT\K<a46sSfkbV)D9sn-Ref:Kq-(=OVIX/rf.]*'d.O8>(_,.AJ=Ej3>iAF:^-T?!cI<To6iHMf!gqGpJ%taf]:c8_6~>
 endstream
 endobj
-54 0 obj
+55 0 obj
 <<
-/F1 55 0 R
-/F2 56 0 R
+/F1 56 0 R
+/F2 57 0 R
 >>
 endobj
-55 0 obj
+56 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -834,7 +853,7 @@ endobj
 /Type /Font
 >>
 endobj
-56 0 obj
+57 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -843,27 +862,12 @@ endobj
 /Type /Font
 >>
 endobj
-57 0 obj
-<<
-/Contents 53 0 R
-/MediaBox [ 0 0 612 792 ]
-/Resources <<
-/Font 54 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
-/Parent 2 0 R
->>
-endobj
 58 0 obj
 <<
-/Contents 53 0 R
+/Contents 54 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
-/Font 54 0 R
+/Font 55 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -875,10 +879,10 @@ endobj
 endobj
 59 0 obj
 <<
-/Contents 53 0 R
+/Contents 54 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
-/Font 54 0 R
+/Font 55 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -890,10 +894,10 @@ endobj
 endobj
 60 0 obj
 <<
-/Contents 53 0 R
+/Contents 54 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
-/Font 54 0 R
+/Font 55 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -905,45 +909,60 @@ endobj
 endobj
 61 0 obj
 <<
-/D [ 52 0 R /Fit ]
-/S /GoTo
+/Contents 54 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 55 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
 >>
 endobj
 62 0 obj
 <<
-/A 61 0 R
-/Title (Team cards \0504 teams \053 spare\051)
-/Prev 51 0 R
-/Parent 18 0 R
-/Count 0
-/Next 84 0 R
+/D [ 53 0 R /Fit ]
+/S /GoTo
 >>
 endobj
 63 0 obj
 <<
-/Type /Page
-/Resources 64 0 R
-/MediaBox [ 0 0 612 792 ]
-/Tabs /S
-/Contents 82 0 R
-/Parent 2 0 R
+/A 62 0 R
+/Title (Team cards \0504 teams \053 spare\051)
+/Prev 52 0 R
+/Parent 19 0 R
+/Count 0
+/Next 85 0 R
 >>
 endobj
 64 0 obj
 <<
-/Font 65 0 R
-/ProcSet [ /PDF /Text ]
+/Type /Page
+/Resources 65 0 R
+/MediaBox [ 0 0 612 792 ]
+/Tabs /S
+/Contents 83 0 R
+/Parent 2 0 R
 >>
 endobj
 65 0 obj
 <<
-/F1 66 0 R
-/F2 70 0 R
-/F3 74 0 R
-/F4 78 0 R
+/Font 66 0 R
+/ProcSet [ /PDF /Text ]
 >>
 endobj
 66 0 obj
+<<
+/F1 67 0 R
+/F2 71 0 R
+/F3 75 0 R
+/F4 79 0 R
+>>
+endobj
+67 0 obj
 <<
 /Type /Font
 /Subtype /TrueType
@@ -951,11 +970,11 @@ endobj
 /FirstChar 0
 /LastChar 72
 /Widths [ 0 833 556 500 556 556 722 666 666 277 277 722 500 222 333 666 556 556 277 556 222 610 556 556 556 666 500 556 556 556 277 833 350 556 722 222 500 277 610 500 722 556 722 277 556 666 277 722 333 777 666 500 500 556 556 556 556 556 556 556 943 666 222 583 277 556 722 333 277 277 333 556 277 ]
-/FontDescriptor 67 0 R
-/ToUnicode 69 0 R
+/FontDescriptor 68 0 R
+/ToUnicode 70 0 R
 >>
 endobj
-67 0 obj
+68 0 obj
 <<
 /Type /FontDescriptor
 /FontName /BAAAAA+ArialMT
@@ -966,10 +985,10 @@ endobj
 /Descent -211
 /CapHeight 1039
 /StemV 80
-/FontFile2 68 0 R
+/FontFile2 69 0 R
 >>
 endobj
-68 0 obj
+69 0 obj
 <<
 /Filter /FlateDecode
 /Length1 57656
@@ -1099,7 +1118,7 @@ qŒ≤?ÏŸˇöß≈b∏j˝ö5Õ—öU—öf8Vı‹ºm}†ß{µ¶ıÆ©ß¥.o’Í5ÎÈµ±πß>⁄<£gMtÜ÷;u≈YØ†èßFgÙ¢5K
 v‚Ó4”0äm|.¥ŒÊ—µ’Äå∂Ë2Æ˙õJßŸ$…?⁄X±dãu±dYs∆V,´vpì∏bò!er„·:Æc·Z◊Æ8ÓŒÀ‰Hy¶E.œ¥*32%qF¶ôj}˝_ƒ†tK
 endstream
 endobj
-69 0 obj
+70 0 obj
 <<
 /Filter /FlateDecode
 /Length 533
@@ -1108,7 +1127,7 @@ stream
 xú]îÕéõ@ÑÔ<≈7áÃÙ ªíe…kØ%Ú£xÛ ∆Rhå~˚P]ìD ¡V1T˜|Ù‰€√Ó0Ùs˛-éÌ1ÃÊ‹]∑Ò€`N·“ôu¶Î€9]È{m¶,_jèè€Æá·<ÆVY˛}πwõ„√<m∫Ò>e˘◊ÿÖÿÛÙc{\Æè˜i˙ÆaòMë≠◊¶Á•œÁf˙“\CÆUœánπ›œèÁ•‰ü·„1„Ù⁄•ªpõö6ƒf∏ÑlUk≥⁄Ô◊Y∫ˇÓ’é%ßs˚≥âã’.÷¢ªı¢ùÍ™ÑjÅˆ‘/–%µÖÆTó∫f]·∫÷æ™vÙÜz˝Føz∂™k’;ˆÖ~Á∫ˆﬂ≥'÷mA˙XÚWXÚ◊ö¸5ˆµâM~_Aì_¥ñ¸¢~Úãz»Ôëâ%≠Î‰Øuù¸’;t‚WÚWÍ'Öú¯]·∞Ø#ø 7G˛=ù®«‚y˘k’‰wÿÀ•¸±ó#ıM˛∫Ü&•ö¸^k…ÔêâK˘+˘Ωˆ!ø◊}…Ô±ó0ágëÙ˝‡]H‚GÜíÚﬂ@'~|?B˛R˝)ºwI˘kˇî?rÚ¯Ö¸¢}»/`ÚóÍI¸»VR˛ @~≥'ø‡} <û¸˝} ˘xÚóÍO¸⁄ß¢Gu˙˛’ü¯7:Äi“0ä8+˛å∏iÔ1.„≠äŒ5&∫¬ﬂ3g'TÈÔ7É∑+
 endstream
 endobj
-70 0 obj
+71 0 obj
 <<
 /Type /Font
 /Subtype /TrueType
@@ -1116,11 +1135,11 @@ endobj
 /FirstChar 0
 /LastChar 18
 /Widths [ 0 516 348 527 470 479 798 226 497 451 229 525 334 229 525 525 525 305 391 ]
-/FontDescriptor 71 0 R
-/ToUnicode 73 0 R
+/FontDescriptor 72 0 R
+/ToUnicode 74 0 R
 >>
 endobj
-71 0 obj
+72 0 obj
 <<
 /Type /FontDescriptor
 /FontName /CAAAAA+Calibri
@@ -1131,10 +1150,10 @@ endobj
 /Descent -268
 /CapHeight 1026
 /StemV 80
-/FontFile2 72 0 R
+/FontFile2 73 0 R
 >>
 endobj
-72 0 obj
+73 0 obj
 <<
 /Filter /FlateDecode
 /Length1 31596
@@ -1185,7 +1204,7 @@ iÅ4Cö çê»fH=§R©ÅTC™ .H%dd#dd=§R)É¨É¨Ö¨ÅîBVCVAVBV@J ≈ê"H!ƒ	Y)Ä‰CÚ πêH6ƒ
 ÚI»' á|r‰j»Uê)»ïê+ óC.É\J´éRúäÛOq˛)Œ?≈˘ß8ˇÁü‚¸SúäÛOq˛)Œ?≈˘ß8ˇÁü‚¸SúäÛOƒ ä@(b E†à1Ä"Pƒ ä@(b E†à1Ä"Pƒ ä@(b E†à1Ä"Pƒ ä@(b E†à1Ä"PúäÛOq˛)Œ>≈Ÿß8˚gü‚ÏSú}ä≥Oqˆ)Œ>≈ŸˇÔé√ˇ√_Ωˇ›¯˛"¡‡ÇƒåΩ“wÔ"ˇzs?Î
 endstream
 endobj
-73 0 obj
+74 0 obj
 <<
 /Filter /FlateDecode
 /Length 305
@@ -1196,7 +1215,7 @@ xú]ëÕnÉ0«ÔyäªCEB[⁄J©£E‚∞çÌ 1]§¢@º˝‚∏€§˝lˇÌ8vR÷Á⁄ö9yı£j`ÊΩ±⁄√4ﬁºﬁ¡’X&SÆ
 “„[í˙œ∞æº˜øâøˇGÄ;˙-W7Ô√X„"„<qí∆¬ÔÆ›Ë0+ûo’Eïc
 endstream
 endobj
-74 0 obj
+75 0 obj
 <<
 /Type /Font
 /Subtype /TrueType
@@ -1204,11 +1223,11 @@ endobj
 /FirstChar 0
 /LastChar 40
 /Widths [ 0 605 226 398 813 493 245 503 346 537 316 536 355 562 536 536 245 536 418 536 479 474 529 536 600 487 473 745 422 472 656 473 266 585 519 874 458 635 676 459 554 ]
-/FontDescriptor 75 0 R
-/ToUnicode 77 0 R
+/FontDescriptor 76 0 R
+/ToUnicode 78 0 R
 >>
 endobj
-75 0 obj
+76 0 obj
 <<
 /Type /FontDescriptor
 /FontName /DAAAAA+Calibri-Bold
@@ -1219,10 +1238,10 @@ endobj
 /Descent -268
 /CapHeight 1039
 /StemV 80
-/FontFile2 76 0 R
+/FontFile2 77 0 R
 >>
 endobj
-76 0 obj
+77 0 obj
 <<
 /Filter /FlateDecode
 /Length1 32968
@@ -1295,7 +1314,7 @@ aB%BB9BB)Åã§∏°TÇD7B1Ç¡âPÑPàPÄêè‡@»ãXW‰"ÿ#Vj–9Î* EÑlÑ,ÑLÑÑtÑ4ÑTÑ+Ç¡å
 h˜§g!=È˚êæÈªêûÜÙ§Ô@:ÈIHsêç? È~H« ÖÙ9™}˛4 x?¬•¡à	B!na'äeB aaa¡è0Ñ∞a¬VÑ-õ6!" lDÿÄ–è–áPÇ‡FQ#∏úEÖ˘Ñ<‘M.ÇAé Cxw$Ò‹	∏i“ÔA∞/@˙1§ìêûáÙ§ˇÄÙ#H?ÑÙÙCêÆÚ≤Ø‹Ÿ„‹ŸıËˇ»·˝ó{˜˜_vxøfˇÍ˝m˚Õ˛tÄKˆﬁˇã˝äKΩ˚˙/9ºØ_∂/yØﬁÎ›”Ò·=˝ö=úv∑w¶øoÊ’ô∑fÑ‰ôæô—ôÈôgNAy˜Ã±ô„3˝ü#$Œ¨\›r`Êì3|2‘ÛdÜ3P≤mF£oôˆNıáOıÀ¶*ß¯’oMq/Oq|È◊=54≈C´£Sπ-¥ıä)KZãq™t 3%\‰ıOıwÖB°ÀC∑á…/]‚ÔÉÔ	©t-ﬁ]˝ø⁄≈ëG¯EbÑÙ8ø‘°á˘¬ë?ÒûEÓB¿ à†{gˇÿ·ù˝;‹£˝Å√£˝#Ó·~ø{®ª{kˇ∂√[˚∑∏7ıo>º©–=–ø⁄op˜ı˜ÓÎÔuØÔÔ9ºæøÀ›Ÿﬂ	Ùw[˚·∂˛V∑∑ﬂwÿ€ﬂÌÂ÷π[˙õÖ™l8AH¸Mf»z3K¶ úÃ‰'3_Œ|3SòÃx3Éø<ù3§]ûv}ö`Ä?R≥SØOΩ=ıæTπÅeÌd‚ÅD~“t¿ƒóö<¶ô^6…àÈo∏ﬁpª·>É–eÿn¯ìa— ªœ¿›ßLˇCΩ–•ﬂÆÈÉûñ£GÔ.k1Ë≤uûu%:°∂DWßÎ“	◊Î8èŒ]ﬁ‚—ÂÊ∑‘iª¥€µ¬ÌZŒ£u∂¸IΩ®Ê=j®¯ìjQ≈/™8"p"«Œ $ÄnéqÊÏ·[Ï;.'˜I“ÁlõS.ˆ¥Õ&toûÂÆôÕÎ•üûıõf◊Ãí˛Mõép‹'ÈøπÔõM¶ˇ?VæÚ–!íŸ–6õŸ;Ó∏#≥a∞mˆ Õ{<,øHÛö:∑Ög¬·igÿ	ê∂ÖÅ2=8¯úô¶5”aMúÁ˘°-¬fX£Ãˆ‡@32-mcMŒ«„ıÁº+˘ﬂ¯·˛o˛ˇ˜C¶Vé7Dj`ß·îÌÙø‘¸ À-Ø6
 endstream
 endobj
-77 0 obj
+78 0 obj
 <<
 /Filter /FlateDecode
 /Length 404
@@ -1306,7 +1325,7 @@ xú]ìMnÉ0Ö˜ú¬ÀvÅâ!%$H,˙£“Ä¿$E*∆r»"∑Øg∆M´.à>€o&Ôô!.Î}mÜ9~uS◊¿,NÉÈ\¶´Î@·<òH
 yÀú!ÔXC˙íY!ÔâS‚Ôìüäkûe¬ºFfˇÍ%˚œ–≥dˇzê¡ˇ9¯œëŸø&}øB^ü¡´‰ΩJŒê”~»@Ω8É∆ªê!ıt∏…9rÙÆ8á&ñwÂRú%%Ê,Ô_qçˇØ“ªOÍ≠Bºk≈yrÃ£˛‰)i(¬€«Ò¿˘˝;—]ùÛ#GCN≥ÜS6∏v≤XEœ7RgÃ…
 endstream
 endobj
-78 0 obj
+79 0 obj
 <<
 /Type /Font
 /Subtype /TrueType
@@ -1314,11 +1333,11 @@ endobj
 /FirstChar 0
 /LastChar 39
 /Widths [ 0 666 333 610 610 556 610 277 277 722 833 277 556 610 389 610 556 610 556 556 610 333 889 722 722 277 610 277 556 556 556 556 277 556 556 556 556 666 610 722 ]
-/FontDescriptor 79 0 R
-/ToUnicode 81 0 R
+/FontDescriptor 80 0 R
+/ToUnicode 82 0 R
 >>
 endobj
-79 0 obj
+80 0 obj
 <<
 /Type /FontDescriptor
 /FontName /EAAAAA+Arial-BoldMT
@@ -1329,10 +1348,10 @@ endobj
 /Descent -211
 /CapHeight 1055
 /StemV 80
-/FontFile2 80 0 R
+/FontFile2 81 0 R
 >>
 endobj
-80 0 obj
+81 0 obj
 <<
 /Filter /FlateDecode
 /Length1 34232
@@ -1419,7 +1438,7 @@ LÎ˜Sÿ „ˇBÅi=[ãÅ…%˜øòé˚%z
 MÅ~ˆgﬁ—WYP˛¸;0}í±˝JØ˝¨˚Å	Å»ı˝J' 	yÙ¡	≤AÖà52"ππ4˘∏30Hª¢¸/˝ø *≈.ú
 endstream
 endobj
-81 0 obj
+82 0 obj
 <<
 /Filter /FlateDecode
 /Length 392
@@ -1430,7 +1449,7 @@ xú]íÀnÉ0E˜|ÖóÈ"€	!•$H,˙P”~ Å!E*≤‡ÔÎôq[©–Ò„éx¬¢:U¶_¬W;6XD◊õ÷¬<ﬁm‚
 Ú\¥–π:OıÙ\Rj[µnπ_÷≠ã¸mx_'ä∆íUö±Öy™∞µπAêEQ.≤≤Ã0Ìø5}‡»µk>kÎ∂J∑5äv:w¨à”Y3Ôêc‚ÑÊwÃ4ü0üëSb!Ôâ„ÚÅô≤GÊÚ#giO¡gë√âôÍúôr…Ÿ¬±å8+ëŸ?IëΩÇÃ˛	÷îﬁøDˆ˛¥«˚£èdˇøEz ≤BÁz ≤ø¢öÏØ˜»ÏØ—_≤ø&Oˆ◊¯-ä˝û•ÿ_„Yä˝5˛+≈˛ˇ≥bçÁ*ˆèiû˝S¨Øºø§K˜∑ã◊è˝˘”V¢π[ÎZäöòz	ª®7€Á”8aäûoä#∆H
 endstream
 endobj
-82 0 obj
+83 0 obj
 <<
 /Filter /FlateDecode
 /Length 2187
@@ -1451,114 +1470,115 @@ J¡¢bN¶É+◊izR≤x∆›iÚÔ?Ω˘ˆÕ«∑yﬁ0?o√w◊[°˚„¡4∆¢D«a:“‰ê59~È‡Ñ
 Åy§W4F<∫éã≈fÜÒ›»Æ…[4n‹y€È_/…]¯™˜Á•H”Ô+G Ôˇ@˚∫V∆åuæ"4JE/cmZssZµ∞õxWî˛ü≈ú?æF∆¥‡"◊°Òòx|QdLKE&#“€U_”"ó…m.:d@õÔmzO°d!ﬂUÜ‹-ÔÉó·ﬁÆÖŸ€‹äRë˛>YñYıç<ÕWp√˝F ]i”Ω‰-∑»Jªú›Ï8∂,ªÛl◊xôVÍÃãÉ°¿ıEâõ◊ „˘QÒ]ı_·¨»∏
 endstream
 endobj
-83 0 obj
+84 0 obj
 <<
-/D [ 63 0 R /Fit ]
+/D [ 64 0 R /Fit ]
 /S /GoTo
 >>
 endobj
-84 0 obj
+85 0 obj
 <<
-/A 83 0 R
+/A 84 0 R
 /Title (Attendance)
-/Prev 62 0 R
-/Parent 18 0 R
+/Prev 63 0 R
+/Parent 19 0 R
 /Count 0
 >>
 endobj
 xref
-0 85
+0 86
 0000000000 65535 f 
 0000000015 00000 n 
 0000000143 00000 n 
 0000000308 00000 n 
 0000000399 00000 n 
 0000000457 00000 n 
-0000000670 00000 n 
-0000000981 00000 n 
-0000001267 00000 n 
-0000001300 00000 n 
-0000001369 00000 n 
-0000001477 00000 n 
-0000001590 00000 n 
-0000001698 00000 n 
-0000001811 00000 n 
-0000008246 00000 n 
-0000009715 00000 n 
-0000009764 00000 n 
-0000009859 00000 n 
-0000009917 00000 n 
-0000010109 00000 n 
-0000011659 00000 n 
-0000011703 00000 n 
-0000011811 00000 n 
-0000011924 00000 n 
-0000011974 00000 n 
-0000012085 00000 n 
-0000012277 00000 n 
-0000013008 00000 n 
-0000013052 00000 n 
-0000013160 00000 n 
-0000013273 00000 n 
-0000013465 00000 n 
-0000014292 00000 n 
-0000014484 00000 n 
-0000015153 00000 n 
-0000015345 00000 n 
-0000016243 00000 n 
-0000016293 00000 n 
-0000016411 00000 n 
-0000016603 00000 n 
-0000017334 00000 n 
-0000017378 00000 n 
-0000017486 00000 n 
-0000017599 00000 n 
-0000017791 00000 n 
-0000018618 00000 n 
-0000018810 00000 n 
-0000019479 00000 n 
-0000019671 00000 n 
-0000020569 00000 n 
-0000020619 00000 n 
-0000020737 00000 n 
-0000020929 00000 n 
-0000023059 00000 n 
-0000023103 00000 n 
-0000023211 00000 n 
-0000023324 00000 n 
-0000023516 00000 n 
-0000023708 00000 n 
-0000023900 00000 n 
-0000024092 00000 n 
-0000024142 00000 n 
-0000024271 00000 n 
-0000024389 00000 n 
-0000024448 00000 n 
-0000024514 00000 n 
-0000024962 00000 n 
-0000025160 00000 n 
-0000057080 00000 n 
-0000057686 00000 n 
-0000057918 00000 n 
-0000058116 00000 n 
-0000072708 00000 n 
-0000073086 00000 n 
-0000073411 00000 n 
-0000073614 00000 n 
-0000089438 00000 n 
-0000089915 00000 n 
-0000090236 00000 n 
-0000090439 00000 n 
-0000109260 00000 n 
-0000109725 00000 n 
-0000111986 00000 n 
-0000112036 00000 n 
+0000000677 00000 n 
+0000000971 00000 n 
+0000001282 00000 n 
+0000001568 00000 n 
+0000001601 00000 n 
+0000001671 00000 n 
+0000001779 00000 n 
+0000001892 00000 n 
+0000002000 00000 n 
+0000002113 00000 n 
+0000008742 00000 n 
+0000010211 00000 n 
+0000010260 00000 n 
+0000010355 00000 n 
+0000010413 00000 n 
+0000010605 00000 n 
+0000012155 00000 n 
+0000012199 00000 n 
+0000012307 00000 n 
+0000012420 00000 n 
+0000012470 00000 n 
+0000012581 00000 n 
+0000012773 00000 n 
+0000013504 00000 n 
+0000013548 00000 n 
+0000013656 00000 n 
+0000013769 00000 n 
+0000013961 00000 n 
+0000014788 00000 n 
+0000014980 00000 n 
+0000015649 00000 n 
+0000015841 00000 n 
+0000016739 00000 n 
+0000016789 00000 n 
+0000016907 00000 n 
+0000017099 00000 n 
+0000017830 00000 n 
+0000017874 00000 n 
+0000017982 00000 n 
+0000018095 00000 n 
+0000018287 00000 n 
+0000019114 00000 n 
+0000019306 00000 n 
+0000019975 00000 n 
+0000020167 00000 n 
+0000021065 00000 n 
+0000021115 00000 n 
+0000021233 00000 n 
+0000021425 00000 n 
+0000023555 00000 n 
+0000023599 00000 n 
+0000023707 00000 n 
+0000023820 00000 n 
+0000024012 00000 n 
+0000024204 00000 n 
+0000024396 00000 n 
+0000024588 00000 n 
+0000024638 00000 n 
+0000024767 00000 n 
+0000024885 00000 n 
+0000024944 00000 n 
+0000025010 00000 n 
+0000025458 00000 n 
+0000025656 00000 n 
+0000057576 00000 n 
+0000058182 00000 n 
+0000058414 00000 n 
+0000058612 00000 n 
+0000073204 00000 n 
+0000073582 00000 n 
+0000073907 00000 n 
+0000074110 00000 n 
+0000089934 00000 n 
+0000090411 00000 n 
+0000090732 00000 n 
+0000090935 00000 n 
+0000109756 00000 n 
+0000110221 00000 n 
+0000112482 00000 n 
+0000112532 00000 n 
 trailer
 <<
-/Size 85
+/Size 86
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-112125
+112621
 %%EOF

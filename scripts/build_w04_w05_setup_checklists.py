@@ -120,12 +120,17 @@ def week4(canvas):
 
 def week5(canvas):
     title(canvas, 5, 'Stop at the delivery strip')
+    packet_label = 'Open Week 5 class packet'
+    text(canvas, 447, 663, packet_label, 9, TEAL)
+    packet_width = canvas.stringWidth(packet_label, 'Helvetica', 9)
+    canvas.linkURL(REPO + '02_Student/Printouts/W05_Class_Print_Packet.pdf',
+                   (447, 661, 447 + packet_width, 672), relative=0)
     y = section(canvas, '1  Print for two lanes', 663)
     y = item(canvas, y, 'Lane and strip: pages 2-5, two sets (8 sheets). Letter landscape, '
              'single-sided at Actual Size. Pages 2-4 are tiles, page 5 is the strip.',
              'W05_Delivery_Strip_Full_Size_Field.pdf')
     y = item(canvas, y, 'Team mission card: five copies (four teams and one spare). '
-             'Attendance.pdf: one copy. Class print total is 14 sheets.', 'W05_Sensor_Mission.pdf')
+             'Print one attendance sheet. The full class packet is 16 pages.', 'W05_Sensor_Mission.pdf')
     y = section(canvas, '2  Set up the lanes and wall demo', y - 1)
     y = item(canvas, y, 'Check the 5 cm ruler. Use a straightedge between the side marks to trim the '
              'ends. Join A-B-C by matching paired ticks, tape from behind, and tape the lanes flat.')

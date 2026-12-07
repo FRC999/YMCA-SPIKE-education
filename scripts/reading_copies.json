@@ -47,13 +47,13 @@
     },
     {
       "output": "02_Student/Printouts/W06_Class_Print_Packet.pdf",
-      "sha256": "b6fd89ff9c3253a085785825e8fcb1196e459a9e3c70146525d4d98eaabe94a1",
+      "sha256": "e97b6c44b95fb5bfbd2989b13e5f3a15627a734a8e48ad0f70819c14c58af76a",
       "sources": {
-        "scripts/build_w06_lift_prints.py": "a30064ba07fd60fa65dbd83966751fac9da920c4521c00fb7da8f8f2cfd43076",
+        "scripts/build_w06_lift_prints.py": "c80efb45c61a5bac86714b4cc60d5fd4cdda9e442ba16c5238f74f317046bde3",
         "scripts/build_w04_w05_print_packets.py": "a21e93417740d76f21daf000980de3ce4385d2f03075643b4698732bc8c19def",
         "02_Student/Printouts/W06_Lift_Full_Size_Field.pdf": "9282e35dae47f39ce393a347bd16a0794b6269520f64503f4dc391a2c9742d61",
-        "01_Instructor/Class_Preparation/W06_lift_Checklist.pdf": "b62101a59d81a2c7e9751f65e538d6ed257f8b3c04ad9fbe84822c5338d7a351",
-        "02_Student/Printouts/W06_lift_Team_Sheet.pdf": "657d22cd5c35de92d98ea3f28cac27733a70c779ce1bf48a11281c8f250314ba",
+        "01_Instructor/Class_Preparation/W06_lift_Checklist.pdf": "b26bbeda584c816fefd5c82b32f4fba990c24c3c294c1665e76d59b9de85b006",
+        "02_Student/Printouts/W06_lift_Team_Sheet.pdf": "b53c24dfd28203e9cb975a9177b75f30109b4c7348826f8f6a8b6fac2f5632e4",
         "02_Student/Printouts/W06_lift_Build_Card.pdf": "cabe07ad7d3dd63b295478caa234872f81006eb232e40d23b3f2685cb234b3ad",
         "02_Student/Printouts/Attendance.pdf": "dfe10f350f50bdeb05d82f212b51053e8d56fc9a738e866b2e4f348ba2189594"
       }
@@ -73,11 +73,11 @@
     },
     {
       "output": "02_Student/Printouts/W05_Class_Print_Packet.pdf",
-      "sha256": "42dbbab74e147c56f4dfccc7168f1fee851e893e43c67ffeffdae382145a2f01",
+      "sha256": "812924fd2116af8de1de9ea50a1eb911be1bf99cf2e77c952050d00422a749dc",
       "sources": {
         "scripts/build_w04_w05_print_packets.py": "a21e93417740d76f21daf000980de3ce4385d2f03075643b4698732bc8c19def",
         "scripts/build_w04_w05_mission_prints.py": "3e1765bdda98366ed0c3206bf8f81657fedec65628900a26221e324fff2373cf",
-        "01_Instructor/Class_Preparation/W05_sensor_mission_Setup_Checklist.pdf": "f87b43b6159c7517b29fe122e73ff292af8fcd38bc57b8fe17bd4e855e7ba1e8",
+        "01_Instructor/Class_Preparation/W05_sensor_mission_Setup_Checklist.pdf": "adc4b2f03fea22dec7508025fa4d1dc93985eb1fd6bdef990237524bc95f21b2",
         "02_Student/Printouts/W05_Delivery_Strip_Full_Size_Field.pdf": "8dce62e3b60eab9cabc7c4848b0af7ecebf36f6679bf4e77d548a6af6a8270f3",
         "02_Student/Printouts/W05_Sensor_Mission.pdf": "cc57032f42979f161c55e62e4dd56961bceb1a7aaded732141ba7e5bbe6f1d9b",
         "02_Student/Printouts/Attendance.pdf": "dfe10f350f50bdeb05d82f212b51053e8d56fc9a738e866b2e4f348ba2189594"
@@ -87,18 +87,18 @@
       "output": "01_Instructor/Class_Preparation/W04_cone_rematch_Setup_Checklist.pdf",
       "sha256": "30c327c7e146848fc0704153c4e477b0145fbe537a84c6ee85411edbad613867",
       "sources": {
-        "scripts/build_w04_w05_setup_checklists.py": "f3d92471f68e41ea8f4a46f5f1d81fc36436137fbd7aec48d8e0233e1f7cc380",
+        "scripts/build_w04_w05_setup_checklists.py": "5b143ba08fde2ac8dd0ce762690fb975a71cde58c8167a49f2d3c3c4756d76b4",
         "scripts/build_w04_w05_mission_prints.py": "3e1765bdda98366ed0c3206bf8f81657fedec65628900a26221e324fff2373cf",
         "01_Instructor/Class_Preparation/W04_cone_rematch_Guide.md": "08339ddeac2b767e1ef8d47a1572fc35c5f5e704222d12286eff39584c30a0a0"
       }
     },
     {
       "output": "01_Instructor/Class_Preparation/W05_sensor_mission_Setup_Checklist.pdf",
-      "sha256": "f87b43b6159c7517b29fe122e73ff292af8fcd38bc57b8fe17bd4e855e7ba1e8",
+      "sha256": "adc4b2f03fea22dec7508025fa4d1dc93985eb1fd6bdef990237524bc95f21b2",
       "sources": {
-        "scripts/build_w04_w05_setup_checklists.py": "f3d92471f68e41ea8f4a46f5f1d81fc36436137fbd7aec48d8e0233e1f7cc380",
+        "scripts/build_w04_w05_setup_checklists.py": "5b143ba08fde2ac8dd0ce762690fb975a71cde58c8167a49f2d3c3c4756d76b4",
         "scripts/build_w04_w05_mission_prints.py": "3e1765bdda98366ed0c3206bf8f81657fedec65628900a26221e324fff2373cf",
-        "01_Instructor/Class_Preparation/W05_sensor_mission_Guide.md": "efcdbb2dee86478ac4b6a61c35eb222ff6e6b50c1269d15699f6be9365f0b83e"
+        "01_Instructor/Class_Preparation/W05_sensor_mission_Guide.md": "4083dc1ac290d3a2e1f2cc34597d830ab10227c4ac9bf87b1fcc355464972199"
       }
     },
     {
@@ -213,16 +213,16 @@
         "01_Instructor/Class_Preparation/W08_showcase_Checklist.md": "6394041b9ac33675c749c092888a7c6040cf710f32bfd82c8307045b434da9f7",
         "scripts/build_w08_showcase_prints.py": "4e1df81a0379b4c448faa54617355b7240bcf824d1fdedebf7df8a73ef011660",
         "scripts/build_w04_w05_print_packets.py": "a21e93417740d76f21daf000980de3ce4385d2f03075643b4698732bc8c19def",
-        "scripts/build_w04_w05_setup_checklists.py": "f3d92471f68e41ea8f4a46f5f1d81fc36436137fbd7aec48d8e0233e1f7cc380",
+        "scripts/build_w04_w05_setup_checklists.py": "5b143ba08fde2ac8dd0ce762690fb975a71cde58c8167a49f2d3c3c4756d76b4",
         "scripts/build_w04_w05_mission_prints.py": "3e1765bdda98366ed0c3206bf8f81657fedec65628900a26221e324fff2373cf",
         "scripts/build_w07_speed_prints.py": "61c97fed59d2110fe056e9f4f72b6ca6feea3c32a1a8def2f3376b037800ef20"
       }
     },
     {
       "output": "01_Instructor/Instructor_and_Mentor_Guide.pdf",
-      "sha256": "7db4e7bb8123091bcb03b3355914b5d3a328f1aca70813c67556ef0a55f6d690",
+      "sha256": "b526668758d6febe9339a23caf1a9dfe3daab34173ef33721b4f73066cd2f409",
       "sources": {
-        "01_Instructor/Instructor_and_Mentor_Guide.docx": "93e0269b4ee45ba06c2cb3b6943dd56f4f421eedf2cc66188f98b6d515bb778d"
+        "01_Instructor/Instructor_and_Mentor_Guide.docx": "1a0c3f96794092928d7fa7b4f69958f4dd4c78b1c82b5970cc0e0fc2065bab48"
       }
     },
     {
@@ -236,7 +236,7 @@
       "output": "02_Student/Printouts/Final_Check.pdf",
       "sha256": "8ce80ac54d20f947737193de35b69a2a3acca891ba4f26a378ec4351d803a7ec",
       "sources": {
-        "02_Student/Student_Workbook.docx": "1d54a36ef1513a55e5747c069dbf122223f90347eb5c51223989c7d01c4db155"
+        "02_Student/Student_Workbook.docx": "7835a15757e64979865f07523d0cd0dff5b87c0f13a30c272cd7bd8d22cb7697"
       }
     },
     {
@@ -257,7 +257,7 @@
       "output": "02_Student/Printouts/W01_signal_Team_Sheet.pdf",
       "sha256": "ac009db1d090ade93c5ab5c03fd2c51d2c6cea1193b93f1020eac1d4c813df71",
       "sources": {
-        "02_Student/Student_Workbook.docx": "1d54a36ef1513a55e5747c069dbf122223f90347eb5c51223989c7d01c4db155"
+        "02_Student/Student_Workbook.docx": "7835a15757e64979865f07523d0cd0dff5b87c0f13a30c272cd7bd8d22cb7697"
       }
     },
     {
@@ -271,7 +271,7 @@
       "output": "02_Student/Printouts/W02_delivery_Team_Sheet.pdf",
       "sha256": "15a0b5cadf327e901404b3cfd2b5fd54579ab8e8f13e158e56f567123bdf0b99",
       "sources": {
-        "02_Student/Student_Workbook.docx": "1d54a36ef1513a55e5747c069dbf122223f90347eb5c51223989c7d01c4db155"
+        "02_Student/Student_Workbook.docx": "7835a15757e64979865f07523d0cd0dff5b87c0f13a30c272cd7bd8d22cb7697"
       }
     },
     {
@@ -286,7 +286,7 @@
       "output": "02_Student/Printouts/W03_dance_Team_Sheet.pdf",
       "sha256": "0444c4cac8e97cf916021550fb741c5b19af82f725bf496a3db90a063db11c4b",
       "sources": {
-        "02_Student/Student_Workbook.docx": "1d54a36ef1513a55e5747c069dbf122223f90347eb5c51223989c7d01c4db155"
+        "02_Student/Student_Workbook.docx": "7835a15757e64979865f07523d0cd0dff5b87c0f13a30c272cd7bd8d22cb7697"
       }
     },
     {
@@ -298,9 +298,9 @@
     },
     {
       "output": "02_Student/Student_Workbook.pdf",
-      "sha256": "b9024367f179da05568e9830d318ee77eb538f5df9fa8fea39d924d882e2ea5c",
+      "sha256": "89f6b865ad8b72b747c400b080bd0acf1615ce265fdd1cae9442da1e787f6551",
       "sources": {
-        "02_Student/Student_Workbook.docx": "1d54a36ef1513a55e5747c069dbf122223f90347eb5c51223989c7d01c4db155"
+        "02_Student/Student_Workbook.docx": "7835a15757e64979865f07523d0cd0dff5b87c0f13a30c272cd7bd8d22cb7697"
       }
     },
     {
@@ -394,11 +394,11 @@
       "output": "03_Presentations/W05_marker.pptx",
       "sha256": "fc4cab7f235a8d5cb54e55a6b1dfacbca6d59ef5d8e734a588ed6801a98a6320",
       "sources": {
-        "01_Instructor/Speaker_Notes/W05_marker_Speaker_Notes.docx": "28d779e39b1902b59cdfc6eca1436e863e1d1cd080594564c90a3dfdafceba3b",
+        "01_Instructor/Speaker_Notes/W05_marker_Speaker_Notes.docx": "5d05035f54351930302fdeebf8c4e2280e14cc0d307dcbef46edbddc75423f08",
         "02_Student/Printouts/W05_Delivery_Strip_Full_Size_Field.pdf": "8dce62e3b60eab9cabc7c4848b0af7ecebf36f6679bf4e77d548a6af6a8270f3",
         "04_Python/W05_marker.py": "11272419ebd1cc8757201127d3a8bca59317971de83a3b1e74817f7aff349c5b",
         "04_Python/W05_distance_demo.py": "9ee332874070f7f52153845c30f0e43e2e454002aeab9afc5669c4dbcbb1276c",
-        "02_Student/Printouts/W05_Class_Print_Packet.pdf": "42dbbab74e147c56f4dfccc7168f1fee851e893e43c67ffeffdae382145a2f01"
+        "02_Student/Printouts/W05_Class_Print_Packet.pdf": "812924fd2116af8de1de9ea50a1eb911be1bf99cf2e77c952050d00422a749dc"
       }
     },
     {
@@ -471,7 +471,7 @@
         "01_Instructor/Class_Preparation/W07_speed_trial_Checklist.md": "84481f213a59ba363c995810b033f6ef4ed5826b56887a1337e00ec8682118cf",
         "01_Instructor/Class_Preparation/Reusable_Kit.md": "5bd7fa8c35303f473ec2f32015f0130a311955d3a916839808a490be56d3770f",
         "scripts/build_w07_speed_prints.py": "61c97fed59d2110fe056e9f4f72b6ca6feea3c32a1a8def2f3376b037800ef20",
-        "scripts/build_w04_w05_setup_checklists.py": "f3d92471f68e41ea8f4a46f5f1d81fc36436137fbd7aec48d8e0233e1f7cc380",
+        "scripts/build_w04_w05_setup_checklists.py": "5b143ba08fde2ac8dd0ce762690fb975a71cde58c8167a49f2d3c3c4756d76b4",
         "04_Python/W07_speed_trial.py": "ce42227ca9f93e4c1854ec17f14e0349a2d30b90f19ee10f083aabd35e70bf70"
       }
     },
@@ -505,7 +505,7 @@
       "output": "02_Student/Printouts/W06_Lift_Full_Size_Field.pdf",
       "sha256": "9282e35dae47f39ce393a347bd16a0794b6269520f64503f4dc391a2c9742d61",
       "sources": {
-        "scripts/build_w06_lift_prints.py": "a30064ba07fd60fa65dbd83966751fac9da920c4521c00fb7da8f8f2cfd43076",
+        "scripts/build_w06_lift_prints.py": "c80efb45c61a5bac86714b4cc60d5fd4cdda9e442ba16c5238f74f317046bde3",
         "scripts/build_w05_full_size_field.py": "00914a85e2c97da405e1437d679b93cbc5a9cb0c92074a7293e846238f87f233",
         "scripts/build_w04_w05_mission_prints.py": "3e1765bdda98366ed0c3206bf8f81657fedec65628900a26221e324fff2373cf",
         "02_Student/Printouts/W05_Delivery_Strip_Full_Size_Field.pdf": "8dce62e3b60eab9cabc7c4848b0af7ecebf36f6679bf4e77d548a6af6a8270f3"
@@ -513,43 +513,43 @@
     },
     {
       "output": "01_Instructor/Class_Preparation/W06_lift_Checklist.pdf",
-      "sha256": "b62101a59d81a2c7e9751f65e538d6ed257f8b3c04ad9fbe84822c5338d7a351",
+      "sha256": "b26bbeda584c816fefd5c82b32f4fba990c24c3c294c1665e76d59b9de85b006",
       "sources": {
-        "scripts/build_w06_lift_prints.py": "a30064ba07fd60fa65dbd83966751fac9da920c4521c00fb7da8f8f2cfd43076",
-        "01_Instructor/Class_Preparation/W06_lift_Checklist.md": "0c6e1bb3de1ef13cdc56abd752ee2a5b2a079096417e6dd9060a3e9a83beb5c3",
-        "04_Python/W06_crane.py": "21777f91cdd3f763f0448deca843b9293fac317a236430ed028ea5cee508e61c"
+        "scripts/build_w06_lift_prints.py": "c80efb45c61a5bac86714b4cc60d5fd4cdda9e442ba16c5238f74f317046bde3",
+        "01_Instructor/Class_Preparation/W06_lift_Checklist.md": "40eeb376261285dd809aca089ec82cd46f3ccbfefc37ecc1e640e7252037cee1",
+        "04_Python/W06_crane.py": "afa23e7bf696aa4c7ec40811a0927c16eed9badbb3b5aa7ec8bc449c01b2bbcc"
       }
     },
     {
       "output": "02_Student/Printouts/W06_lift_Team_Sheet.pdf",
-      "sha256": "657d22cd5c35de92d98ea3f28cac27733a70c779ce1bf48a11281c8f250314ba",
+      "sha256": "b53c24dfd28203e9cb975a9177b75f30109b4c7348826f8f6a8b6fac2f5632e4",
       "sources": {
-        "scripts/build_w06_lift_prints.py": "a30064ba07fd60fa65dbd83966751fac9da920c4521c00fb7da8f8f2cfd43076",
-        "04_Python/W06_crane.py": "21777f91cdd3f763f0448deca843b9293fac317a236430ed028ea5cee508e61c"
+        "scripts/build_w06_lift_prints.py": "c80efb45c61a5bac86714b4cc60d5fd4cdda9e442ba16c5238f74f317046bde3",
+        "04_Python/W06_crane.py": "afa23e7bf696aa4c7ec40811a0927c16eed9badbb3b5aa7ec8bc449c01b2bbcc"
       }
     },
     {
       "output": "02_Student/Printouts/W06_lift_Build_Card.pdf",
       "sha256": "cabe07ad7d3dd63b295478caa234872f81006eb232e40d23b3f2685cb234b3ad",
       "sources": {
-        "scripts/build_w06_lift_prints.py": "a30064ba07fd60fa65dbd83966751fac9da920c4521c00fb7da8f8f2cfd43076",
+        "scripts/build_w06_lift_prints.py": "c80efb45c61a5bac86714b4cc60d5fd4cdda9e442ba16c5238f74f317046bde3",
         "02_Student/Printouts/W06_crane_Build_Card.md": "b31d9ee8f7da7508292d84c6191067f5144ccb120f01c82cea92f4152b46fabe"
       }
     },
     {
       "output": "03_Presentations/W06_lift.pptx",
-      "sha256": "8aed66e3bb852da0c11a7fe5647650600fd8a6c69fe9d4ffafe7efd72b6cdbe8",
+      "sha256": "2df977628ce01c7815d0c3cc210295d1b0096147819161205748197c0df6b4c2",
       "sources": {
-        "01_Instructor/Speaker_Notes/W06_lift_Speaker_Notes.docx": "cab388ff1bf9a9d1fbc7166ebec821977c796ac04a32822dc1c4516066a1249d",
-        "02_Student/Printouts/W06_Class_Print_Packet.pdf": "b6fd89ff9c3253a085785825e8fcb1196e459a9e3c70146525d4d98eaabe94a1",
-        "04_Python/W06_crane.py": "21777f91cdd3f763f0448deca843b9293fac317a236430ed028ea5cee508e61c"
+        "01_Instructor/Speaker_Notes/W06_lift_Speaker_Notes.docx": "4b996eb99cac3d93bbdd39426207644fc7f24721f0d70ba3ea4851a51f85aaa3",
+        "02_Student/Printouts/W06_Class_Print_Packet.pdf": "e97b6c44b95fb5bfbd2989b13e5f3a15627a734a8e48ad0f70819c14c58af76a",
+        "04_Python/W06_crane.py": "afa23e7bf696aa4c7ec40811a0927c16eed9badbb3b5aa7ec8bc449c01b2bbcc"
       }
     },
     {
       "output": "03_Presentations/W06_lift.pdf",
-      "sha256": "739c4c2ecd465ba8c2cf5170744f902805abc039dd613c93b41828a9cea457e3",
+      "sha256": "7e402f1e0428772ead1e586927bc7219693f9eed53d652115f443d291c180d2b",
       "sources": {
-        "03_Presentations/W06_lift.pptx": "8aed66e3bb852da0c11a7fe5647650600fd8a6c69fe9d4ffafe7efd72b6cdbe8"
+        "03_Presentations/W06_lift.pptx": "2df977628ce01c7815d0c3cc210295d1b0096147819161205748197c0df6b4c2"
       }
     }
   ]

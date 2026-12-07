@@ -4,6 +4,8 @@ Updated December 3, 2026. This file tracks repository maintenance and reusable u
 
 ## Week 4 and 5 class sequence
 
+The [print-script index](scripts/README.md) maps each Week 5 and Week 6 generator to its current teaching files.
+
 Use the six-slide `W04_cone_rematch` and `W05_marker` decks with their matching speaker-note DOCX sources. Re-export the slide PDFs, keep all six notes sections plus setup embedded in each PPTX, synchronize the Markdown companions, and verify the print sizes and field references against the two tiled field PDFs. Use `W05_distance_demo.py` for the Week 5 wall demonstration.
 
 The active lessons are the cone rematch and sensor mission guides in `01_Instructor/Class_Preparation/`. Regenerate both printouts with `python scripts/build_w04_w05_mission_prints.py` (ReportLab). The rematch field geometry reads the Week 4 Python starter route. Review all four pages before recording the PDF hashes.
@@ -24,7 +26,7 @@ Use `W06_crane.py`, `W06_Crane_Guide.md` and `W06_crane_Build_Card.md` with the 
 
 Run `python scripts/build_w06_lift_prints.py` with ReportLab and pypdf for the lane setup, checklist, team sheet, sketch card and 20-page packet. Review both three-tile lanes and separate dark strips at Actual Size, with five team sheets and four sketch cards.
 
-Keep the nominal 491° prediction for an 8 mm lift and the per-kit calibration fields aligned in the six-slide deck and notes, workbooks and code. When the notes change, edit the DOCX first, refresh the embedded notes and synchronize the Markdown copy.
+Keep the nominal 6,139° prediction for 10 cm, the 1 m prediction and the adjustable travel fields aligned in the six-slide deck and notes, workbooks and code. When the notes change, edit the DOCX first, refresh the embedded notes and synchronize the Markdown copy.
 
 ## Week 7 timed delivery course and packet
 
