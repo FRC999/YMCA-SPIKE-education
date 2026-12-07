@@ -1,6 +1,6 @@
 # Week 6 classroom crane
 
-Use the assembled SparkBot with the [Week 6 print packet](../../02_Student/Printouts/W06_Class_Print_Packet.pdf), [slides](../../03_Presentations/W06_lift.pptx) and [SPIKE App 3 project](../../04_Python/W06_crane.py). The packet includes the [touchdown build card](../../02_Student/Printouts/W06_crane_Build_Card.md).
+Use the assembled SparkBot with the [Week 6 print packet](../../02_Student/Printouts/W06_Class_Print_Packet.pdf) and [slides](../../03_Presentations/W06_lift.pptx). Demonstrate and rehearse with the [complete mentor program](../../04_Python/W06_crane.py). Give students a separate copy of the [starter program](../../04_Python/W06_crane_starter.py) for the extension. Each file can be pasted into its own SPIKE App 3 Python project. The packet includes the [touchdown build card](../../02_Student/Printouts/W06_crane_Build_Card.md).
 
 ## Confirmed setup
 
@@ -61,6 +61,6 @@ To tune the prediction, start from a repeatable low position with the thread tau
 
 ## Extension · Stop on a black line and lower to the floor
 
-1. Ask students to write `student_delivery`: await `seek_marker(lift_state)`, store its result in `reason`, and use `if reason == "marker":` before awaiting `lower_after_raise(lift_state, payout)`. Have a mentor review the condition. Run `route` with and without the line before connecting it to the winch in `deliver`.
+1. Use the student starter with `LIFT_MM = 0` and the platform at carrying height. In `route`, test the supplied line helper with and without the strip. Have students complete the `student_delivery` TODOs before using `deliver`. The mentor version shows the reference sequence: await `seek_marker(lift_state)`, check that its result is `"marker"`, and then await `lower_after_raise(lift_state, payout)`.
 2. Set up a clear landing area for one light foam cube. For a table-to-floor run, keep the robot wheels on the tabletop. Position a fixed wheel stop beyond the black line and before the table edge. Secure the lane and rehearse a marker miss with the tray supported. Set `LIFT_MM = 0` if the platform already starts at carrying height. Enter the measured platform-to-floor gap in `DROP_MM`.
 3. Check the usable thread length, wrap capacity, anchoring and measured winding rate over the intended stroke. A long stroke can change the effective rate as layers build up or unwind. Rehearse the whole stroke empty, then with the foam cube. The program sends a long movement in smaller commands and stops at a motor fault. Use a measured raise and payout limit for this setup before attempting a meter or more.

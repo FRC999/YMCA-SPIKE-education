@@ -11,3 +11,5 @@ Run these commands from the repository root with ReportLab and pypdf installed. 
 | `python scripts/build_w06_lift_prints.py` | [Week 6 class packet](../02_Student/Printouts/W06_Class_Print_Packet.pdf), [lane and strip](../02_Student/Printouts/W06_Lift_Full_Size_Field.pdf), [checklist](../01_Instructor/Class_Preparation/W06_lift_Checklist.pdf), [team sheet](../02_Student/Printouts/W06_lift_Team_Sheet.pdf) and [sketch card](../02_Student/Printouts/W06_lift_Build_Card.pdf) |
 
 The Week 6 generator uses the Week 5 print-ready tiles and strip at their original size. Regenerate the Week 5 field before building either packet when its layout changes. Run `python scripts/check_lesson_materials.py`, `python scripts/sync_documents.py --check` and `python scripts/check_reading_copies.py` after reviewing and recording updated outputs.
+
+For the Week 6 SPIKE projects, run `python scripts/build_w06_crane_starter.py` after editing the [complete mentor program](../04_Python/W06_crane.py). It regenerates the self-contained [student starter](../04_Python/W06_crane_starter.py) with the line-and-drop recipe left open.

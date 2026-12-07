@@ -98,9 +98,9 @@ Use the same marker program for the baseline and the loaded tipping-tray trial. 
 
 ### Week 6 classroom crane
 
-Use [W06_crane.py](W06_crane.py) on the assembled 12T-to-36T winch. The geared drum turns once per three motor turns. The 5.6 mm winding barrel gives about 17.6 mm per turn with thin thread. In `predict`, set `PREDICT_MM` to 100 and 1,000 to get nominal angles of 6,139 and 61,388 motor degrees. Try the measured floor drop next. The student settings also include independent `LIFT_MM`, `DROP_MM` and a `MARKER_THRESHOLD` for powered runs.
+Open the [student starter](W06_crane_starter.py) and paste the whole file into a new SPIKE App 3 Python project. In `predict`, set `PREDICT_MM` to `100` and `1000` to get nominal angles of 6,139 and 61,388 motor degrees. Try the measured floor drop next. The editable settings also include `LIFT_MM`, `DROP_MM` and `MARKER_THRESHOLD`.
 
-The assembled crane uses A/B for drive, E for the winch and F for the marker sensor. The bench-tested lift uses negative velocity to wind in and positive velocity to pay out, at a magnitude of 800 motor degrees per second. Ask students to write the condition in `student_delivery`: when `seek_marker` reports `"marker"`, wait for the lift and lower to the landing surface. `route` tests the marker with the winch idle. Follow the [crane guide](../01_Instructor/Class_Preparation/W06_Crane_Guide.md) for measured travel limits and tabletop setup.
+In `route`, test the supplied `seek_marker` helper with and without the black line while the winch stays idle. Then fill in `student_delivery`. Use the helper’s returned reason to decide whether to call the lowering helper. Start with the platform at carrying height and `LIFT_MM = 0`. Mentors can use the [complete program](W06_crane.py) to demonstrate and the [crane guide](../01_Instructor/Class_Preparation/W06_Crane_Guide.md) to set the tested travel limits.
 
 ### Week 7: Timed delivery
 

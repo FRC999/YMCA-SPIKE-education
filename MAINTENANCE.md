@@ -24,6 +24,8 @@ Week 5 uses the preassembled fields for both groups. Keep the tipping tray and o
 
 Use `W06_crane.py`, `W06_Crane_Guide.md` and `W06_crane_Build_Card.md` with the assembled crane. Keep the confirmed A/B/E/F wiring, winch directions, 3:1 calculation and touchdown exercise in sync across the lesson set.
 
+Keep `W06_crane.py` as the completed mentor project. After changing its settings or helpers, run `python scripts/build_w06_crane_starter.py` to refresh the standalone student copy with its recipe left open. The lesson checker verifies that the two copies share the same support code.
+
 Run `python scripts/build_w06_lift_prints.py` with ReportLab and pypdf for the lane setup, checklist, team sheet, sketch card and 20-page packet. Review both three-tile lanes and separate dark strips at Actual Size, with five team sheets and four sketch cards.
 
 Keep the nominal 6,139° prediction for 10 cm, the 1 m prediction and the adjustable travel fields aligned in the six-slide deck and notes, workbooks and code. When the notes change, edit the DOCX first, refresh the embedded notes and synchronize the Markdown copy.

@@ -8,6 +8,8 @@ import re
 from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
+from build_w06_crane_starter import MENTOR, STARTER, starter_text
+
 ROOT = Path(__file__).resolve().parents[1]
 W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
 A = '{http://schemas.openxmlformats.org/drawingml/2006/main}'
@@ -53,7 +55,8 @@ def check():
             if name == 'W06_lift':
                 files += ['02_Student/Printouts/W06_Lift_Full_Size_Field.pdf',
                           '02_Student/Printouts/W06_Class_Print_Packet.pdf',
-                          '01_Instructor/Class_Preparation/W06_Crane_Guide.md']
+                          '01_Instructor/Class_Preparation/W06_Crane_Guide.md',
+                          '04_Python/W06_crane_starter.py']
         missing = [f for f in files if not (ROOT/f).is_file()]
         if missing:
             errors.extend('Missing: '+f for f in missing)
@@ -61,6 +64,8 @@ def check():
         for file in files:
             if file.endswith('.py'):
                 ast.parse((ROOT/file).read_text(encoding='utf-8-sig'))
+        if name == 'W06_lift' and STARTER.read_text(encoding='utf-8') != starter_text(MENTOR.read_text(encoding='utf-8')):
+            errors.append('Week 6 starter is out of sync. Run python scripts/build_w06_crane_starter.py.')
         with ZipFile(ROOT/f'01_Instructor/Speaker_Notes/{name}_Speaker_Notes.docx') as z:
             body = ET.fromstring(z.read('word/document.xml'))
             paragraphs = [''.join((t.text or '') if t.tag == W+'t' else
