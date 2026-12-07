@@ -21,7 +21,7 @@ For Week 7 timed delivery, use the [class print packet](../02_Student/Printouts/
 
 Week 5 slides 4–5 show the station swap, tipping tray and optional automatic unload. The [Week 5 class packet](../02_Student/Printouts/W05_Class_Print_Packet.pdf) includes the illustrated build and trial card.
 
-Week 6 slides 2 and 3 teach the 3:1 calculation for 10 cm and 1 m. Slide 4 asks teams to sketch two releases. Slides 5 and 6 show the marker stop and ask students to write the condition that permits a drop. The [Week 6 class packet](../02_Student/Printouts/W06_Class_Print_Packet.pdf) includes both lanes and strips.
+Week 6 slides 2 and 3 teach the 3:1 calculation for 10 cm and 1 m. Slide 4 asks teams to sketch two releases. Slides 5 and 6 show what students write in `student_delivery` and how to test with and without the strip. The [Week 6 class packet](../02_Student/Printouts/W06_Class_Print_Packet.pdf) includes both lanes, strips and test sheets.
 
 Week 8 slide 2 shows how to reuse the Week 7 courses and saved projects. Slide 3 gives the stopwatch cues. Slide 4 gives the four-minute demo schedule. Use the [Week 8 packet](../02_Student/Printouts/W08_Class_Print_Packet.pdf) and [speaker notes](../01_Instructor/Speaker_Notes/W08_showcase_Speaker_Notes.md).
 

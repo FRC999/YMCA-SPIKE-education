@@ -16,6 +16,13 @@ MARKER_FIELD = PRINTS / 'W05_Delivery_Strip_Full_Size_Field.pdf'
 CHECKLIST = PREP / 'W06_lift_Checklist.pdf'
 TEAM = PRINTS / 'W06_lift_Team_Sheet.pdf'
 BUILD = PRINTS / 'W06_lift_Build_Card.pdf'
+PYTHON_FILES_URL = 'https://github.com/FRC999/YMCA-SPIKE-education/blob/main/04_Python/'
+
+
+def program_link(canvas, x, y, filename):
+    text(canvas, x, y, filename, 10.4, TEAL, True)
+    width = canvas.stringWidth(filename, 'Helvetica-Bold', 10.4)
+    canvas.linkURL(PYTHON_FILES_URL + filename, (x, y - 2, x + width, y + 10), relative=0)
 
 
 def field():
@@ -57,7 +64,7 @@ def checklist():
             'Confirm -1 winds in/up and +1 pays out/down. The bench lift was stable at 800 motor degrees per second. Drive is set to 120 wheel degrees per second.',
             'Use LIFT_MM and DROP_MM separately. Verify winding rate and raise and payout limits with an empty platform.',
             'Check light/dark readings, a confirmed stop on the strip and a bounded stop with it removed. The platform must stay up on a miss.',
-            'Run deliver empty first. Place the bay at the actual landing point on the exit side. Test with the foam cube, then rehearse the supported reset.',
+            'With the mentor program, run deliver empty with and without the strip before adding a cube. Place the bay at the actual exit side of the platform.',
         )),
     ):
         text(c, 36, y, title, 13, TEAL, True)
@@ -71,7 +78,14 @@ def checklist():
     for kit in ('A', 'B'):
         y -= 21
         text(c, 36, y, f'{kit}   Thread ____ mm/turn    Threshold ____    Steps ____    Raise limit ____    Payout limit ____    Extra ____', 9.3)
-    y = para(c, 36, y - 24, 'Open W06_crane.py in predict mode. For a tabletop extension, place a fixed wheel stop before the edge and measure the platform-to-floor drop.', 540, 10.4, 14)
+    y -= 28
+    text(c, 36, y, 'Rehearse and demonstrate with', 10.4)
+    program_link(c, 199, y, 'W06_crane.py')
+    y -= 19
+    text(c, 36, y, 'Give teams the starter', 10.4)
+    program_link(c, 158, y, 'W06_crane_starter.py')
+    y = para(c, 36, y - 22, 'Copy the tested kit settings to each starter. Leave it in predict with LIFT_MM = 0. Review the team recipe and supervise empty deliver tests before adding a cube.', 540, 10.4, 14)
+    y = para(c, 36, y - 5, 'For a tabletop drop, place a fixed wheel stop before the edge and measure the full drop.', 540, 10.4, 14)
     assert y > 158, y
     footer(c, 'WEEK 6 / MENTOR CHECKLIST')
     c.save()
@@ -80,26 +94,27 @@ def checklist():
 def team_sheet():
     c = Canvas(str(TEAM), pagesize=letter, invariant=1)
     heading(c, 6, 'Predict, lift and unload', 'Team ______   Kit ______   Names __________________________')
-    text(c, 36, 653, '1  Work out the angle by hand', 13, TEAL, True)
-    para(c, 36, 630, 'The 12T motor gear drives the 36T gear. The 5.6 mm barrel winds about 17.6 mm of thread per turn. Use the pi key on your calculator and round at the end.', 540, 11, 15)
-    area(c, 36, 520, 540, 69)
-    text(c, 49, 565, 'Motor turns per drum turn = 36 ÷ 12 = ______', 11, TEAL, True)
-    text(c, 49, 540, 'Motor degrees for 10 cm = round(100 ÷ (pi × 5.6) × 3 × 360) = ______', 11)
-    text(c, 36, 488, '2  Project a drop to the floor', 13, TEAL, True)
-    para(c, 36, 464, 'Change PREDICT_MM to 100, then 1,000. Measure from the base of the carrying platform to the floor and predict that distance too.', 540, 11, 15)
-    text(c, 36, 412, 'Measured platform-to-floor distance ______ mm', 11)
-    area(c, 36, 303, 540, 92)
+    text(c, 36, 653, '1  Predict in the student starter', 13, TEAL, True)
+    program_link(c, 381, 653, 'W06_crane_starter.py')
+    para(c, 36, 630, 'Paste the whole file into SPIKE. Set PREDICT_MM to 100, 1000 and your measured drop in mm. Predict mode keeps the crane still.', 540, 10.8, 14)
+    text(c, 36, 588, 'Motor degrees = round(travel in mm ÷ (pi × 5.6) × (36 ÷ 12) × 360)', 10.8)
+    area(c, 36, 486, 540, 88)
     for x, title in ((49, 'Vertical travel'), (245, 'Motor degrees by hand'), (435, 'Python prints')):
-        text(c, x, 376, title, 9.7, TEAL, True)
-    for y, travel in ((353, '10 cm (100 mm)'), (332, '1 m (1,000 mm)'), (311, 'Our floor drop')):
-        text(c, 49, y, travel)
-        text(c, 245, y, '__________')
-        text(c, 435, y, '__________')
-    text(c, 36, 268, '3  Test the black-line decision', 13, TEAL, True)
-    text(c, 36, 243, 'Cube stayed aboard? ______   Stopped on strip? ______   Unloaded in bay? ______')
-    para(c, 36, 201, 'What condition should allow the drop? What should the program do if it misses the line?', 540)
+        text(c, x, 555, title, 9.7, TEAL, True)
+    for y, travel in ((535, '10 cm (100 mm)'), (516, '1 m (1,000 mm)'), (497, 'Our drop ______ mm')):
+        text(c, 49, y, travel, 10.8)
+        text(c, 245, y, '__________', 10.8)
+        text(c, 435, y, '__________', 10.8)
+    text(c, 36, 454, '2  Check the route and write your recipe', 13, TEAL, True)
+    y = para(c, 36, 431, 'With your mentor, use the approved DROP_MM and MARKER_THRESHOLD. Start at carrying height with LIFT_MM = 0. Run route with the strip present and removed. The winch stays idle.', 540, 10.8, 14)
+    y = para(c, 36, y - 7, 'Fill in student_delivery. Await seek_marker and save its result. Write an if that checks for a confirmed black-line stop. Await lower_after_raise only when the stop is confirmed.', 540, 10.8, 14)
     stroke(c, LINE)
-    c.lines([(36, 166, 576, 166), (36, 136, 576, 136)])
+    c.lines([(36, y - 8, 576, y - 8), (36, y - 30, 576, y - 30), (36, y - 52, 576, y - 52)])
+    y -= 85
+    text(c, 36, y, '3  Test deliver with an empty platform and a mentor', 13, TEAL, True)
+    y = para(c, 36, y - 23, 'With the strip present, look for a stop on the strip before lowering. With it removed, look for a stop at the travel limit with the platform still up. If both pass, restore the strip and try the foam cube.', 540, 10.8, 14)
+    text(c, 36, y - 13, 'Strip present ________________________   Strip removed ________________________', 10.6)
+    text(c, 36, y - 41, 'Cube trial ___________________________   One thing to improve ___________________', 10.6)
     footer(c, 'WEEK 6 / TEAM SHEET')
     c.save()
 

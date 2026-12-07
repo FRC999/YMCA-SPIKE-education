@@ -38,7 +38,7 @@ This Markdown file is the preparation record. Follow the [browser editing and cl
 
 - [x] Alex confirmed the assembled crane and wiring on December 6. A/B are the left/right wheels, E is the large winch motor and F is the color sensor. The bench lift was stable at 800 motor degrees per second, with −1 in/up and +1 out/down.
 - [x] Prepared the [crane guide](01_Instructor/Class_Preparation/W06_Crane_Guide.md), [SPIKE project](04_Python/W06_crane.py), [slides](03_Presentations/W06_lift.pptx), [notes](01_Instructor/Speaker_Notes/W06_lift_Speaker_Notes.md) and [20-page packet](02_Student/Printouts/W06_Class_Print_Packet.pdf).
-- [x] Prepared a [student starter](04_Python/W06_crane_starter.py) for the black-line recipe. Keep the complete mentor project available for demonstration.
+- [x] Prepared a [student starter](04_Python/W06_crane_starter.py) and updated the slides, notes, workbook and packet with the recipe and both test cases. Keep the complete mentor project available for demonstration.
 - [ ] Document the remaining hidden joints and axle lengths listed in the crane guide. Verify the winding rate, drive direction, reflection threshold and safe travel limits per kit.
 - [ ] Rehearse `deliver` with and without the strip on the actual lane. Confirm a loaded touchdown release and supported reset before class.
 - [ ] For the tabletop extension, set a wheel stop before the edge. Measure the actual platform-to-floor drop and rehearse the full empty and foam-cube drops. Check thread capacity and record the tested raise and payout limits before increasing travel.
