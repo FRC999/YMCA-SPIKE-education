@@ -100,21 +100,7 @@ Use the same marker program for the baseline and the loaded tipping-tray trial. 
 
 Use [W06_crane.py](W06_crane.py) on the assembled 12T-to-36T winch. The geared drum turns once per three motor turns. The 5.6 mm winding barrel gives about 17.6 mm per turn with thin thread. Call `lift_degrees(8, NOMINAL_MM_PER_TURN)` to predict about 491 motor degrees. In `predict` mode, try another height and explain the return value. Mentors follow the [crane guide](../01_Instructor/Class_Preparation/W06_Crane_Guide.md) to set up the real robot, test its motion and connect the program to the touchdown release.
 
-### Week 6 practice-stand gear swap
-
-```python
-def lift_degrees(height_mm, driven_teeth, drum_mm_per_turn):
-    drum_turns = height_mm / drum_mm_per_turn
-    motor_turns = drum_turns * driven_teeth / 12
-    return round(motor_turns * 360)
-
-print(lift_degrees(8, 20, 60))  # 80 degrees at the motor
-print(lift_degrees(8, 36, 60))  # 144 degrees at the motor
-```
-
-Divide the requested rise by the measured millimeters of cord wound per drum turn. Multiply the resulting drum turns by the driven gear teeth divided by the 12-tooth motor gear. Multiply motor turns by 360 and round. The 60 mm example gives 48 drum degrees for both gears. The 36T gear requires more motor rotation to turn the same drum that far.
-
-Run [W06_lift.py](W06_lift.py) in predict mode. Add another function call with the other gear. Try a second height before testing on the robot. Mentors trace the lift port, verify winding with the empty-tray jog, and record limits and measured drum travel for each kit. Estimate the wheel angle as `360 * 250 / wheel_mm_per_turn` and verify the actual travel on the lane. Lift mode checks the tray, drive mode checks the wheels, and together mode starts the two bounded moves side by side. Use the same low starting height each time and measure actual rise with a ruler.
+The assembled crane uses A/B for drive, E for the winch and F for the marker sensor. The bench-tested lift uses negative velocity to wind in and positive velocity to pay out, at a magnitude of 800 motor degrees per second. In `deliver` mode the marker controls the stop and the floor contact releases the cube through the team's build. `route` checks the sensor approach and travel limit with the winch idle.
 
 ### Week 7: Timed delivery
 

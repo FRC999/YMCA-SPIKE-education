@@ -26,7 +26,8 @@ def check():
         files += [f'01_Instructor/Speaker_Notes/{name}_Speaker_Notes.{ext}'
                   for ext in ('docx', 'md')]
         if name != 'W08_showcase':
-            files.append(f'04_Python/{name}.py')
+            program = 'W06_crane' if name == 'W06_lift' else name
+            files.append(f'04_Python/{program}.py')
         if name == 'W04_cone_rematch':
             files += ['02_Student/Printouts/W04_Cone_Rematch.pdf',
                       '02_Student/Printouts/W04_Cone_Rematch_Full_Size_Field.pdf',
@@ -39,8 +40,9 @@ def check():
                       '04_Python/W05_distance_demo.py',
                       '01_Instructor/Class_Preparation/W05_sensor_mission_Guide.md']
         else:
-            files += [f'02_Student/Printouts/{name}_Build_Card.{ext}'
-                      for ext in ('md', 'pdf')]
+            build_card = 'W06_crane' if name == 'W06_lift' else name
+            files += [f'02_Student/Printouts/{build_card}_Build_Card.md',
+                      f'02_Student/Printouts/{name}_Build_Card.pdf']
             files += [f'01_Instructor/Class_Preparation/{name}_Checklist.{ext}'
                       for ext in ('md', 'pdf')]
             if name == 'W08_showcase':
@@ -51,7 +53,7 @@ def check():
             if name == 'W06_lift':
                 files += ['02_Student/Printouts/W06_Lift_Full_Size_Field.pdf',
                           '02_Student/Printouts/W06_Class_Print_Packet.pdf',
-                          '01_Instructor/Class_Preparation/W06_Geared_Lift_Instructions.pdf']
+                          '01_Instructor/Class_Preparation/W06_Crane_Guide.md']
         missing = [f for f in files if not (ROOT/f).is_file()]
         if missing:
             errors.extend('Missing: '+f for f in missing)

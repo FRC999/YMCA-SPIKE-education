@@ -1,5 +1,7 @@
 # Week 6 build challenge · Unload on touchdown
 
+[Print the build card with sketch boxes](W06_lift_Build_Card.pdf)
+
 Your crane carries one foam cube on a small platform. Design a removable mechanism that lets the cube leave the platform **when it reaches the floor**. The robot's program stops the wheels and lowers the platform. Your build does the unloading.
 
 | Time | Team task |

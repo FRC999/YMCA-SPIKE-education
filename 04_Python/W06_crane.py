@@ -28,27 +28,28 @@ TARGET_MM = 8
 MODE = "predict"  # predict, jog, lift, route, deliver
 LEFT_PORT = port.A
 RIGHT_PORT = port.B
-WINCH_PORT = None
-COLOR_PORT = None
+WINCH_PORT = port.E  # Confirmed on the assembled crane.
+COLOR_PORT = port.F
 THREAD_MM_PER_TURN = 0
-UP_SIGN = 0  # +1 or -1 after the empty-tray jog
+UP_SIGN = -1  # Bench crane: -1 winds in/up, +1 pays out/down. Verify per kit.
 FORWARD_SIGN = 0  # +1 or -1 toward the floor marker
 MARKER_THRESHOLD = 0  # midpoint between measured dark and light readings
 DRIVE_STEP_LIMIT = 0  # rehearse a bounded approach with empty runout
 MAX_RAISE_DEGREES = 0
 MAX_LOWER_DEGREES = 0  # maximum total unwind from the raised position
 EXTRA_PAYOUT_DEGREES = 0  # only the small additional travel tested at touchdown
-JOG_SIGN = 1
+JOG_SIGN = -1
 JOG_DEGREES = 15  # keep small for the first empty-tray test
 
 PAIR = motor_pair.PAIR_1
 STEP_DEGREES = 12  # about 6 mm on 56 mm wheels; verify on the actual field
 DRIVE_SPEED = 120
-LIFT_SPEED = 90
+LIFT_SPEED = 800  # Motor degrees per second, stable in the bench lift test.
 
 
-async def move_winch(degrees):
-    status = await motor.run_for_degrees(WINCH_PORT, degrees, LIFT_SPEED, stop=motor.HOLD)
+async def move_winch(degrees, direction):
+    status = await motor.run_for_degrees(
+        WINCH_PORT, degrees, LIFT_SPEED * direction, stop=motor.HOLD)
     print("Winch status:", status)
     return status == motor.READY
 
@@ -87,7 +88,7 @@ async def seek_marker(lift_state):
 
 async def lift_on_departure(angle, lift_state):
     try:
-        lift_state[0] = await move_winch(angle * UP_SIGN)
+        lift_state[0] = await move_winch(angle, UP_SIGN)
     finally:
         if lift_state[0] is None:
             lift_state[0] = False
@@ -107,7 +108,7 @@ async def stop_and_unload(angle, lift_state):
         print("Lift failed. Support the tray and reset with a mentor.")
         return
     payout = angle + EXTRA_PAYOUT_DEGREES
-    if await move_winch(-payout * UP_SIGN):
+    if await move_winch(payout, -UP_SIGN):
         print("Payout complete. Did the cube unload?")
     else:
         print("Lowering interrupted. Support the tray and check for a jam.")
@@ -138,10 +139,10 @@ def main():
     if MODE == "jog":
         if JOG_SIGN not in (-1, 1) or not 1 <= JOG_DEGREES <= max(15, MAX_RAISE_DEGREES):
             raise ValueError("Set a winding sign and a jog angle within tested travel")
-        runloop.run(move_winch(JOG_DEGREES * JOG_SIGN))
+        runloop.run(move_winch(JOG_DEGREES, JOG_SIGN))
         return
     if MODE == "lift":
-        runloop.run(move_winch(angle * UP_SIGN))
+        runloop.run(move_winch(angle, UP_SIGN))
         return
 
     if LEFT_PORT == RIGHT_PORT or COLOR_PORT is None or COLOR_PORT in (LEFT_PORT, RIGHT_PORT, WINCH_PORT):

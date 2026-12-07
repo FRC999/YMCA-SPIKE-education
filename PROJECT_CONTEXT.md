@@ -12,11 +12,9 @@ Week 5 build teams make a removable tipping tray and test it on the robot after 
 
 ## Week 6 geared lift and Python calculation
 
-December 6: Alex reported a built classroom crane using a 12T motor gear, black 36T driven gear, sewing thread wound around a cross-axle bush, unpowered white guide rim and downward color sensor. Use the [classroom crane guide](01_Instructor/Class_Preparation/W06_Crane_Guide.md), [crane program](04_Python/W06_crane.py) and [touchdown build card](02_Student/Printouts/W06_crane_Build_Card.md). The LDraw barrel estimate is 5.6 mm, giving 491 motor degrees for an 8 mm rise at 3:1 before checking the real wind. Build teams propose two automatic-release designs, try one by hand and test the chosen release with a rehearsed run. Capture the remaining hidden parts and bench values listed in the guide. Physical program tests are pending.
+December 6: Alex assembled the classroom crane with a 12T motor gear, black 36T driven gear, sewing thread on a cross-axle bush and an unpowered guide rim. A and B are the wheel motors, E is the large winch motor and F is the downward color sensor. Alex reported stable lift motion at 800 motor degrees per second and confirmed −1 in/up and +1 out/down. The full marker-and-unload sequence needs a physical rehearsal. The [classroom crane guide](01_Instructor/Class_Preparation/W06_Crane_Guide.md) documents the tan boom and yellow rail-support connectors and remaining measurements.
 
-### Practice-stand version
-
-Alex reported that Week 5 is complete and wants the next build and programming exercises to work together. The [Week 6 assembly instructions](01_Instructor/Class_Preparation/W06_Geared_Lift_Instructions.pdf) cover the pin-on gear frame, vertically guided 40 × 40 mm tray, cord path and hand stand. Teams have 15 minutes to compare 20T and 36T driven gears with a fixed 12T input. In [W06_lift.py](04_Python/W06_lift.py), students pass a target height, driven teeth and measured drum travel to a function that returns motor degrees. They compare predicted and measured rise and then run the bounded drive and lift together. The target is 8 mm above low and the nominal lane distance is 25 cm. Rehearse and record the settings on both robots before class.
+The [Week 6 packet](02_Student/Printouts/W06_Class_Print_Packet.pdf) and [slides](03_Presentations/W06_lift.pptx) use `W06_crane.py`. At 3:1, the nominal 5.6 mm winding barrel predicts 491 motor degrees for an 8 mm rise. Build teams sketch two touchdown releases, then choose one to assemble and hand-test before the supervised combined run.
 
 ## Week 8 timed showcase
 
