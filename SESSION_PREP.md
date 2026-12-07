@@ -36,6 +36,11 @@ This Markdown file is the preparation record. Follow the [browser editing and cl
 
 ## Week 6 geared-lift preparation
 
+- [x] Alex reported the classroom crane is assembled and identified sewing thread, the winding bush and the pulley axle retainers. Prepared the [crane guide](01_Instructor/Class_Preparation/W06_Crane_Guide.md), [SPIKE project](04_Python/W06_crane.py) and [student touchdown challenge](02_Student/Printouts/W06_crane_Build_Card.md).
+- [ ] Capture the six views and dimensions listed in the crane guide. Record the ports, winding and drive signs, actual winding rate, optical threshold, travel limit and payout on each available crane. Rehearse marker hit and miss, then verify a loaded touchdown release before class.
+
+### Practice-stand version
+
 - [x] Wrote the [removable gear lift instructions](01_Instructor/Class_Preparation/W06_Geared_Lift_Instructions.pdf) with named parts and quantities, beam-hole placement, the tray and guide build, cord routing, the matching practice stand and a 15-minute student build card.
 - [x] Aligned the [SPIKE program](04_Python/W06_lift.py), [deck](03_Presentations/W06_lift.pptx), [speaker notes](01_Instructor/Speaker_Notes/W06_lift_Speaker_Notes.md) and [23-page class packet](02_Student/Printouts/W06_Class_Print_Packet.pdf) around calculating an 8 mm rise. The packet includes two full-size lanes, mentor instructions and five team sheets.
 - [ ] Inventory cord, wheels and bushes. On each kit, fit both gear ratios and rehearse the swap. Measure drum travel and record lift port, winding sign, safe angles and calibrated wheel travel. Rehearse lift-only, drive-only and concurrent loaded movement. Check holding and supported reset.

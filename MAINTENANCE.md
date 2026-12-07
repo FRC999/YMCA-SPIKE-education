@@ -20,6 +20,8 @@ Week 5 uses the preassembled fields for both groups. Keep the tipping tray and o
 
 ## Week 6 geared-lift assembly and print packet
 
+Use `W06_crane.py`, `W06_Crane_Guide.md` and `W06_crane_Build_Card.md` with the as-built classroom crane and Week 5 dark strip. Keep its 12T-to-36T mesh, bush-based prediction and touchdown station instructions in sync. The gear-swap packet below is for the practice stand.
+
 Run `python scripts/build_w06_geared_lift_instructions.py` for the six-page assembly and build card. Then run `python scripts/build_w06_lift_prints.py` with ReportLab and pypdf for the 24 × 60 cm lane, checklist, team sheet and 23-page packet. Check both three-tile lanes, the 25 cm start-to-finish distance, and the page ranges in the packet.
 
 Keep the 8 mm worked example, fixed 12T input, 20T and 36T choices, and per-kit calibration fields aligned in `W06_lift.py`, the six-slide deck and notes, and both workbooks. When the notes change, edit the DOCX first, refresh the embedded notes, and synchronize the Markdown copy.

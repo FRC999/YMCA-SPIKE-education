@@ -96,7 +96,11 @@ If dark reads 12 and light reads 76, is 44 a useful threshold? What happens if t
 
 Use the same marker program for the baseline and the loaded tipping-tray trial. It stops the drive at the strip. For the core delivery, tip the tray by hand after a full stop. For the stretch, a side lever and ramp tip the tray as the robot reaches the bay.
 
-### Week 6 geared lift
+### Week 6 classroom crane
+
+Use [W06_crane.py](W06_crane.py) on the assembled 12T-to-36T winch. The geared drum turns once per three motor turns. The 5.6 mm winding barrel gives about 17.6 mm per turn with thin thread. Call `lift_degrees(8, NOMINAL_MM_PER_TURN)` to predict about 491 motor degrees. In `predict` mode, try another height and explain the return value. Mentors follow the [crane guide](../01_Instructor/Class_Preparation/W06_Crane_Guide.md) to set up the real robot, test its motion and connect the program to the touchdown release.
+
+### Week 6 practice-stand gear swap
 
 ```python
 def lift_degrees(height_mm, driven_teeth, drum_mm_per_turn):
