@@ -27,7 +27,7 @@ Support code limits drive to 0–1080 wheel degrees, pivots to -360–360 wheel 
 
 ## Offline checks and local rehearsal
 
-The [Week 7 timed delivery program](W07_speed_trial.py) uses `sprint(speed)`. Its mentor-calibrated travel accepts 1–1440 wheel degrees. The supplied zero blocks movement until configured. Approve speeds from 200, 300 and 400 wheel degrees/s after physical rehearsal. Each start makes one finite move. Use the [speed checklist](../01_Instructor/Class_Preparation/W07_speed_trial_Checklist.md) for calibration and manual stopwatch timing. Reopen each team's saved project in Week 8.
+For Week 7 use the [plotter starter](W07_plotter_starter.py), [mentor reference](W07_plotter.py) and [build and calibration guide](../01_Instructor/Class_Preparation/W07_plotter_Build_Guide.md). Copy the verified settings per kit before class.
 
 The package checks Python syntax, loop counts, sensor threshold boundaries, invalid distance readings, movement limits, and stopping on a simulated sensor exception with mock modules. These checks do not emulate motors, sensor noise, battery state, firmware, mounting, geometry, or real floor behavior. Complete the hardware acceptance record in the instructor guide.
 
@@ -102,17 +102,12 @@ Open the [student starter](W06_crane_starter.py) and paste the whole file into a
 
 In `route`, test the supplied `seek_marker` helper with and without the black line while the winch stays idle. Then fill in `student_delivery`. Use the helper’s returned reason to decide whether to call the lowering helper. Start with the platform at carrying height and `LIFT_MM = 0`. Mentors can use the [complete program](W06_crane.py) to demonstrate and the [crane guide](../01_Instructor/Class_Preparation/W06_Crane_Guide.md) to set the tested travel limits.
 
-### Week 7: Timed delivery
+### Week 7 Robot plotter
 
-```python
-speed = 200
-await sprint(speed)
-```
+Use the command list for the shape and the dictionary lookup for the action. Select `patterns["sample"]` first. In `draw_pattern`, store `pen_down` under `"draw"` and `pen_up` under `"gap"`. Look up each function by key, await its call and drive. Finish with pen UP. Once the sample passes, try the SOS key or add a named sequence.
 
-Choose an approved speed and keep the kit's calibrated travel fixed. Compare the same tray at different speeds, or compare two trays at the same speed.
+### Week 8 Plotter showcase
 
-### Week 8: Robot showcase
-
-Open each team's saved Week 7 timed delivery project on the same kit and course. Ask one student to point to a choice in their actual code. Time the demo from first movement to the chassis mark crossing FINISH. If the robot cannot run, use the saved code, cradle and trial record.
+Reopen each team's saved plotter project on the same kit with the same calibrated holder and tool depth. Predict the marks, draw, compare with the saved example and reset. [Mentor checklist](../01_Instructor/Class_Preparation/W08_showcase_Checklist.md).
 
 Sources: official SPIKE App Python help, LEGO Cart Control, and the Tufts CEEO SPIKE 3 documentation archive. See the research source list for links. The short programs and helper layer are original teaching materials.

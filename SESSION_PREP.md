@@ -43,17 +43,15 @@ This Markdown file is the preparation record. Follow the [browser editing and cl
 - [ ] Rehearse `deliver` with and without the strip on the actual lane. Confirm a loaded touchdown release and supported reset before class.
 - [ ] For the tabletop extension, set a wheel stop before the edge. Measure the actual platform-to-floor drop and rehearse the full empty and foam-cube drops. Check thread capacity and record the tested raise and payout limits before increasing travel.
 
-## Week 7 timed delivery preparation
+## Week 7 robot plotter preparation
 
-- [x] Prepared the [full-size timed course](02_Student/Printouts/W07_Speed_Trial_Full_Size_Course.pdf) and [44-page class packet](02_Student/Printouts/W07_speed_trial_Class_Print_Packet.pdf). The packet has two 50 × 160 cm courses, one mentor checklist, five team sheets, four build cards and attendance.
-- [x] Updated the [timed delivery slides](03_Presentations/W07_speed_trial.pptx) and [speaker notes](01_Instructor/Speaker_Notes/W07_speed_trial_Speaker_Notes.md) to show the printed course, per-kit calibration and the stopwatch start and finish cues.
-- [ ] Verify the 60 cm timing distance and clear runout on both lanes. Calibrate each kit at 200, check three loaded runs for each approved speed and record each kit's settings.
+- [x] Prepared the [class packet](02_Student/Printouts/W07_Class_Print_Packet.pdf), [slides](03_Presentations/W07_plotter.pptx), [notes](01_Instructor/Speaker_Notes/W07_plotter_Speaker_Notes.md) and separate mentor and starter projects.
+- [ ] Fit the sideways motor and holder on both SparkBots. Follow the [illustrated guide](02_Student/Printouts/W07_plotter_Build_Guide.pdf). Record UP/DOWN, measured wheel motion, depth marks and sample results. Prepare two 15-minute rotations.
 
-## Week 8 showcase preparation
+## Week 8 plotter showcase preparation
 
-- [x] Prepared the [58-page timed showcase packet](02_Student/Printouts/W08_Class_Print_Packet.pdf) with a mentor checklist, two Week 7 courses, five timed showcase team sheets, four build cards, 14 individual checks and attendance. Reuse the assembled courses if ready.
-- [x] Updated the [showcase slides](03_Presentations/W08_showcase.pptx), [notes](01_Instructor/Speaker_Notes/W08_showcase_Speaker_Notes.md), workbook, instructor guide and weekly materials indexes. The final concept check and answer key use the floor-marker decision.
-- [ ] Confirm access to each team's saved Week 7 project and trial evidence. Rehearse its selected configuration on the assigned kit and actual lane. Verify the stopwatch cues, cargo retention and stopping in the runout.
+- [x] Prepared the [showcase packet](02_Student/Printouts/W08_Class_Print_Packet.pdf), [slides](03_Presentations/W08_showcase.pptx) and [notes](01_Instructor/Speaker_Notes/W08_showcase_Speaker_Notes.md).
+- [ ] Confirm access to each team's saved program and first drawing. Rehearse with the correct tool, kit and mat. Collect the verified drawing as a live-demo fallback.
 
 ## Current status and decisions
 
@@ -64,9 +62,7 @@ This Markdown file is the preparation record. Follow the [browser editing and cl
 - [ ] Measure both actual wheel circumferences and rehearse the revised 180/360/40 cm sequence with a fixed chassis reference, SPEED = 200 and unchanged mentor tray/cube. Record results; the practice report does not establish that all revised checks passed.
 
 - [x] First session held October 27. Alex reported that the curriculum and tasks went very well, children stayed engaged, the group seemed more advanced than expected, and timing fitted the hour. Children asked how fast the robot could run. This report does not complete the separate inventory, sensor or speed-rehearsal records below.
-- [x] Selected timed delivery for Week 7 and aligned the [remaining-sessions plan](01_Instructor/Remaining_Sessions_Plan.md), class packet and showcase with the saved timed programs.
 - [ ] Rehearse Week 2 delivery and cargo-tray build on both kits using its existing checklist; record actual results and any kit issues from the first session.
-- [ ] Before timed delivery, check room/lane fit, calibrate each kit's travel, rehearse loaded speeds, test stopwatch timing and record approved settings using the [Week 7 checklist](01_Instructor/Class_Preparation/W07_speed_trial_Checklist.md).
 
 - [x] October 27 opening revised at Alex's request: prior experience was already asked about. No opening concept test, ability rating or repeated survey. Use names, mentor introductions, the stop signal and robot demonstrations; notice support needs during the activities. The print packet now has 16 sheets.
 

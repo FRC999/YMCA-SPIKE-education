@@ -1,4 +1,4 @@
-# Build the Week 5 and Week 6 print files
+# Build current class print files
 
 Run these commands from the repository root with ReportLab and pypdf installed. Each row links the script to the files mentors use. See [maintenance](../MAINTENANCE.md) for the other weeks and the review process.
 
@@ -13,3 +13,8 @@ Run these commands from the repository root with ReportLab and pypdf installed. 
 The Week 6 generator uses the Week 5 print-ready tiles and strip at their original size. Regenerate the Week 5 field before building either packet when its layout changes. Run `python scripts/check_lesson_materials.py`, `python scripts/sync_documents.py --check` and `python scripts/check_reading_copies.py` after reviewing and recording updated outputs.
 
 For the Week 6 SPIKE projects, run `python scripts/build_w06_crane_starter.py` after editing the [complete mentor program](../04_Python/W06_crane.py). It regenerates the self-contained [student starter](../04_Python/W06_crane_starter.py) with the line-and-drop recipe left open.
+
+## Weeks 7 and 8
+
+Run `python scripts/build_w07_plotter_starter.py` after editing the [mentor project](../04_Python/W07_plotter.py).
+Run `python scripts/build_w07_w08_plotter_prints.py` for the [plotter guide](../02_Student/Printouts/W07_plotter_Build_Guide.pdf), [mat](../02_Student/Printouts/W07_plotter_Mat.pdf), [Week 7 packet](../02_Student/Printouts/W07_Class_Print_Packet.pdf) and [Week 8 packet](../02_Student/Printouts/W08_Class_Print_Packet.pdf).

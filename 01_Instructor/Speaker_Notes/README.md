@@ -14,10 +14,10 @@ Each class has a separate Word document for printing and a matching Markdown cop
 | 4 | Cone challenge rematch | [Markdown](W04_cone_rematch_Speaker_Notes.md) | [Word](W04_cone_rematch_Speaker_Notes.docx) | [PowerPoint](../../03_Presentations/W04_cone_rematch.pptx) |
 | 5 | Stop at the delivery strip | [Markdown](W05_marker_Speaker_Notes.md) | [Word](W05_marker_Speaker_Notes.docx) | [PowerPoint](../../03_Presentations/W05_marker.pptx) |
 | 6 | Lift and unload a cube | [Markdown](W06_lift_Speaker_Notes.md) | [Word](W06_lift_Speaker_Notes.docx) | [PowerPoint](../../03_Presentations/W06_lift.pptx) |
-| 7 | Timed delivery | [Markdown](W07_speed_trial_Speaker_Notes.md) | [Word](W07_speed_trial_Speaker_Notes.docx) | [PowerPoint](../../03_Presentations/W07_speed_trial.pptx) |
+| 7 | Robot plotter | [Markdown](W07_plotter_Speaker_Notes.md) | [Word](W07_plotter_Speaker_Notes.docx) | [PowerPoint](../../03_Presentations/W07_plotter.pptx) |
 | 8 | Robot showcase | [Markdown](W08_showcase_Speaker_Notes.md) | [Word](W08_showcase_Speaker_Notes.docx) | [PowerPoint](../../03_Presentations/W08_showcase.pptx) |
 
-The timed delivery notes include the print packet page ranges, both-kit calibration, a stopwatch demonstration and the Week 8 handoff. Use the saved timed delivery project and trial record for the showcase. The preparation and slide sections are embedded in the corresponding PowerPoint decks. Run `scripts/check_lesson_materials.py` to check agreement.
+Week 7 covers both-kit calibration, dictionary lookups and concurrent robot and build rotations. Week 8 uses each team's saved program, calibrated holder and earlier drawing. Notes are embedded in the decks.
 
 The confirmed plan is 12 children in grades 5–6, four teams of three, two kits and 4–6 student instructors plus an adult lead. Use two robot stations and two build tables. Weeks 1–7 use 12-minute turns and six-minute retests; Week 8 has its own assessment, rehearsal and showcase schedule.
 

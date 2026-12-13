@@ -2,7 +2,7 @@
 
 Alex reported that the October 27 first session went very well, the children stayed engaged, the group seemed more advanced than expected, and the activities fitted the hour. Keep the eight-session sequence and successful rotation schedule. Offer more reasoning and code ownership as teams become ready; do not make longer programs the measure of progress.
 
-After Week 3, teach the cone rematch in Week 4 and the wall demonstration and floor-marker activity in Week 5. In Week 6, use gear ratios and a Python function to lift a cube while driving. Teach timed delivery in Week 7 and showcase the saved projects in Week 8.
+After Week 3, teach the cone rematch in Week 4 and the wall demonstration and floor-marker activity in Week 5. In Week 6, use gear ratios and a Python function to lift a cube while driving. Teach named drawing patterns and command dictionaries with the plotter in Week 7. Showcase the saved drawings in Week 8.
 
 ## The remaining sequence
 
@@ -15,8 +15,8 @@ Each linked notes document supplies the teaching script, questions, expected rea
 | [4 Cone rematch](Speaker_Notes/W04_cone_rematch_Speaker_Notes.md) | Diagnose a miss and tune one drive or turn value in the Week 3 loop | Test a low centered pusher and get one cone home | Add the diagonal second approach, then the third cone |
 | [5 Delivery strip](Speaker_Notes/W05_marker_Speaker_Notes.md) | Watch a distance demo, measure reflection and run a 25 cm baseline | Build a tipping tray, fit it during the retest and unload a cube after the robot stops | Add a side lever and shallow ramp to unload the cube automatically at the strip |
 | [6 Classroom crane](Class_Preparation/W06_Crane_Guide.md) | Use the student starter to predict the motor angle and write the black-line decision. | Sketch two touchdown releases, build one and hand-test it. | Run the completed student program with and without the strip. Lower after a confirmed stop. |
-| [7 Timed delivery](Speaker_Notes/W07_speed_trial_Speaker_Notes.md) | Pass a speed into `sprint(speed)`; compare repeated runs over a fixed distance | Removable cargo cradle; compare its delivery reliability with a mentor tray | Compare 200 and a rehearsed 300 wheel degrees/s. Try 400 only if already approved and time remains. Optional average speed is distance/time. |
-| [8 Showcase](Speaker_Notes/W08_showcase_Speaker_Notes.md) | Reopen the saved Week 7 project; each child explains one choice and one result | Repair the exhibit and add a sign showing the job and evidence | Explain a limitation and a next experiment. For timed delivery, show successful trials and mean time; do not introduce a new speed on showcase day. |
+| [7 Plotter](Speaker_Notes/W07_plotter_Speaker_Notes.md) | Look up a named command sequence and map draw and gap to functions | Build a removable marker holder and a V-shim for HB pencil | Draw SOS, name a new pattern or compare a pencil run on scrap |
+| [8 Showcase](Speaker_Notes/W08_showcase_Speaker_Notes.md) | Reopen a saved plotter project and explain a dictionary choice and result | Refit the tested tool and show the holder and saved drawing | Explain what you would test next |
 
 ## Use readiness to choose the stretch
 
@@ -26,33 +26,25 @@ The existing progression already grows from a named value to loops, conditions, 
 
 ## Preserve the hour
 
-For sessions 2–5 and 7, use the standard rotations at minutes 14, 26, 38 and 44. In Week 6, use two 15-minute station turns at 14–29 and 29–44. The final paired runs are 44–47 for T1/T3 and 47–50 for T2/T4. Reflect at 50–54 and save and reset at 54–60.
+For sessions 2–5, use the standard rotations. In Week 7, teams switch at minute 25 after a 15-minute rotation. The second rotation ends at 40, then each pair gets five minutes of integration. In Week 6, use two 15-minute station turns at 14–29 and 29–44. The final paired runs are 44–47 for T1/T3 and 47–50 for T2/T4. Reflect at 50–54 and save and reset at 54–60.
 
 Week 8 keeps its separate schedule: 0–7 individual final check; 7–12 briefing; 12–24 two rehearsal turns; 24–28 setup; 28–44 four four-minute demonstrations; 44–50 celebration; 50–54 reflection; 54–60 packing. Retain the final check on concepts taught in Weeks 1–6. There was no opening concept baseline, so it cannot establish pre/post learning gains.
 
 ## Instructor practice before each session
 
 1. The lead opens that week's checklist and assigns two robot mentors, two build mentors and any floaters. Each mentor reads the separate notes; robot mentors practice using Presenter View or read the Markdown alongside the PDF slides.
-2. Rehearse the complete program on **both actual bases** with that week's floor, attachments and sensor positions. Check the correct hub and A/B motor wiring. Record outcomes in [SESSION_PREP.md](../SESSION_PREP.md). First-session success is not evidence that later sensors or speed settings have passed.
+2. Rehearse the complete program on **both actual bases** with that week's floor, attachments and sensor positions. Check the correct hub and A/B motor wiring. Record outcomes in [SESSION_PREP.md](../SESSION_PREP.md). First-session success is not evidence that later sensors or plotter settings have passed.
 3. Build two mentor samples and four equal team packs. Complete the build card with the allocated parts, then hand-test the sample and check a quick swap onto the stopped base. Use card/tape if spare LEGO is insufficient; never borrow structural parts from a teaching base.
 4. Do a 15-minute teach-back after hardware preparation: 4 minutes for the demo/code explanation, 6 for one mini robot/build rotation, 3 for a likely failure and recovery, 2 for saving and resetting. A second mentor acts as a learner and asks a question. This supplements, rather than replaces, the physical rehearsal.
-5. Practice one misconception: wheel degrees versus centimeters (2), indentation (3), wheel rotation versus robot heading (4), sensor reading versus program decision (5), function name versus actual payload success (6), speed versus reliability (7), or explaining a failed demo honestly (8).
+5. Practice one misconception: wheel degrees versus centimeters (2), indentation (3), wheel rotation versus robot heading (4), sensor reading versus program decision (5), function name versus actual payload success (6), dictionary key versus value (7), or explaining a failed demo honestly (8).
 6. Download the slides, complete program and references; print the checklist quantities. Save four separate team programs. Use team IDs and keep completed child records outside the public repository.
 
-## Timed delivery materials and rules
+## Robot plotter and showcase
 
-Use the [class print packet](../02_Student/Printouts/W07_speed_trial_Class_Print_Packet.pdf), [speed checklist](Class_Preparation/W07_speed_trial_Checklist.md), [slides](../03_Presentations/W07_speed_trial.pptx), [speaker notes](Speaker_Notes/W07_speed_trial_Speaker_Notes.md) and [full program](../04_Python/W07_speed_trial.py). The workbook introduces the timed task. The packet has the full trial sheet for comparing speed and cradle sets.
+Use the [Week 7 packet](../02_Student/Printouts/W07_Class_Print_Packet.pdf), [build and calibration guide](Class_Preparation/W07_plotter_Build_Guide.md), [starter](../04_Python/W07_plotter_starter.py), and [mentor code](../04_Python/W07_plotter.py). Use the marker to qualify both kits before class. Make the pencil adapter as a build task, with a live pencil run as a stretch. Both kits drive on A/B and use E for the tool. Keep the large motor sideways.
 
-This is the fastest **reliable delivery within the classroom rules**, not a test of the motor's maximum possible speed. Keep the chassis, motors and wheels assembled. Children improve a removable cradle and select an approved speed. The cargo is one lightweight cube. Do not add gearing or extra motors during this hour.
-
-Use a 60 cm measured course and an additional clear stopping area on the floor. Time from the robot's first movement until a fixed mark on its chassis crosses the finish line. The mark must not be on the changing attachment. The program runs a fixed, mentor-calibrated wheel rotation and stops beyond the finish; it does not detect the line or measure the crossing time. A successful trial crosses the finish, keeps its cargo and stays in its lane until it stops in the runout.
-
-Start with the same mentor tray for each team's first robot turn. Record three runs at 200, then three at an approved 300 if time permits. Keep everything but speed unchanged. At the build table, each team makes its own cradle. In the retest, compare that cradle with the mentor tray at the same chosen speed using three trials. Both station orders therefore allow a fair comparison. If time is tight, skip the higher-speed block and compare the two trays at 200.
-
-Keep failed attempts visible. A setting is ready for the showcase only after three successful trials out of three. Compare mean time only for a complete successful set at one unchanged setting; close stopwatch times are a tie worth retesting. Favor within-team improvement on the same kit. Different batteries, motors, floors and human timing make cross-kit hundredths-of-a-second rankings unjustified.
-
-Use the [Week 8 print packet](../02_Student/Printouts/W08_Class_Print_Packet.pdf) and [showcase deck](../03_Presentations/W08_showcase.pptx). Reuse the Week 7 lanes and open each tested, saved project on the same kit. Each four-minute slot gives 45 seconds to explain, 75 seconds to run and report, one minute to answer a question and one minute to reset. If the run fails, use the trial sheet to explain what happened and name one next test.
+Use the [Week 8 packet](../02_Student/Printouts/W08_Class_Print_Packet.pdf) and reuse both Week 7 mats. Open each team's saved project with its own calibration, holder and tool. The four-minute slot gives 45 seconds to explain, 75 seconds to draw and report, one minute to answer a question and one minute to reset. Use a saved drawing when the live run is unavailable.
 
 ## What is prepared and what still needs rehearsal
 
-The repository has complete sets for sessions 2–8. Check embedded-note agreement with `python scripts/check_lesson_materials.py`. Keep actual dates, sensor results, speed approvals and room fit open until confirmed on site.
+The repository has complete sets for sessions 2–8. Check embedded-note agreement with `python scripts/check_lesson_materials.py`. Keep actual dates, sensor and plotter results and room fit open until confirmed on site.

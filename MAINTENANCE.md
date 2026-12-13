@@ -30,15 +30,13 @@ Run `python scripts/build_w06_lift_prints.py` with ReportLab and pypdf for the l
 
 Keep the nominal 6,139° prediction for 10 cm, the 1 m prediction and the adjustable travel fields aligned in the six-slide deck and notes, workbooks and code. When the notes change, edit the DOCX first, refresh the embedded notes and synchronize the Markdown copy.
 
-## Week 7 timed delivery course and packet
+## Week 7 robot plotter
 
-Run `python scripts/build_w07_speed_prints.py` to generate the full-size course, mentor checklist and 44-page packet. The 16 Letter tiles make a 50 × 160 cm course with a 60 cm timed section and 90 cm runout. Verify the tile joins and timing lines, then verify both course sets and the five team sheets in the packet before recording hashes.
+Run `python scripts/build_w07_plotter_starter.py` to regenerate the starter with the dictionary loop open. Build both print packets with `python scripts/build_w07_w08_plotter_prints.py` (ReportLab and pypdf). Check two four-tile mats, five team sheets, four team cards, the build and calibration guide, and attendance in Week 7.
 
-The six-slide `W07_speed_trial` deck teaches course setup and calibration on slide 2 and stopwatch timing on slide 3. Keep the embedded notes, DOCX source, slide PDF and program behavior aligned with the print packet.
+## Week 8 plotter showcase
 
-## Week 8 timed showcase packet
-
-Run `python scripts/build_w08_showcase_prints.py` with ReportLab and pypdf. It generates the one-page Week 8 checklist, one-page timed showcase team sheet and 58-page packet. Verify both Week 7 tile sets, five team sheets, four build cards, 14 final checks and attendance. Week 8 slide 4 and the speaker notes carry the four-minute schedule.
+The shared plotter generator uses the same four-tile mat twice, five team sheets, four exhibit cards, fourteen final checks and attendance. Verify the 33 pages and the four-minute schedule.
 
 ## Workbook and daily printouts
 
@@ -90,7 +88,7 @@ The [Document sync workflow](.github/workflows/document-sync.yml) runs tests and
 
 ## PDF and other reading copies
 
-Week 7 timed delivery has matching DOCX/Markdown notes, a six-slide PowerPoint with embedded notes, a slide PDF, a Python program and a class packet. Run `python scripts/build_speed_handouts.py` to typeset the build card, trial sheet and checklist. The full calibration procedure is in the Markdown checklist and notes. The material checker verifies all eight lesson sets and compares the embedded notes with their Word sources.
+The Week 7 plotter and Week 8 showcase have matching Word, Markdown and embedded notes. Export both slide PDFs and run the material checker.
 
 The October 27 first-session readiness guide is authored in `01_Instructor/Class_Preparation/W01_Readiness_Guide.md`. Run `python scripts/build_w01_readiness.py` (reportlab/pypdf required) to typeset its four-page PDF and assemble `02_Student/Printouts/W01_Class_Print_Packet.pdf` from the five original handouts at the recorded quantities. The packet has 16 pages and is printed once, single-sided. Review the four guide pages and all six unique packet pages, verify the packet sequence, then record both outputs in the export manifest. These two PDFs supplement the original 43 exports below.
 
@@ -156,7 +154,7 @@ Pass multiple output paths when several reviewed copies changed. Do not record h
 ### Implemented
 
 - [x] Recorded Alex's successful first-session report and preserved the one-hour sequence. Added a remaining-sessions plan with mentor practice and optional stretches.
-- [x] Published the Week 7 timed delivery slides and notes, cradle build, trial record, calibration checklist and program. The Week 8 handoff uses saved timed delivery projects. Physical speed rehearsal remains open in SESSION_PREP.md.
+- [x] Published the plotter curriculum and showcase. Hardware rehearsal is tracked in SESSION_PREP.md.
 - [x] Added a portable check for complete lesson sets and embedded-note agreement, plus offline tests for the speed program's configuration guards and stopping behavior.
 
 - [x] Reconcile all eight classes with 12 learners, three rotating jobs, weekly hands-on builds, four laptops and 4–6 student instructors.
@@ -186,7 +184,7 @@ Pass multiple output paths when several reviewed copies changed. Do not record h
 
 | Date | Change |
 |---|---|
-| 2026-10-27 | After successful first-class feedback, retained pacing and added sessions 2–8 preparation guidance plus an optional timed delivery lesson with build/program comparisons and a Week 8 handoff. |
+| 2026-10-27 | After successful first-class feedback, retained pacing and added sessions 2–8 preparation guidance plus an optional build/program comparison lesson and a Week 8 handoff. |
 | 2026-10-27 | Removed the opening baseline at Alex's request; prior experience was already asked about. Revised welcome, packet (16 sheets), guide, workbook, notes and evaluation language. |
 | 2026-10-27 | Added complete first-session readiness guide and exact-quantity print packet, with portable PDF generation and source mapping. Updated first-class date and reported EV3 download/movement; unreported physical tests remain open. |
 | 2026-10-26 | Added R3PTAR wiring, installed-program location and click-by-click USB/first-run instructions; recorded reported assembly separately from unverified operation. |

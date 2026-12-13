@@ -2,50 +2,6 @@
   "version": 1,
   "copies": [
     {
-      "output": "02_Student/Printouts/W08_Class_Print_Packet.pdf",
-      "sha256": "81aca32b279c95acc78bee66d120a44a2973402a025893609fe0bd9ddad462f5",
-      "sources": {
-        "scripts/build_w08_showcase_prints.py": "4e1df81a0379b4c448faa54617355b7240bcf824d1fdedebf7df8a73ef011660",
-        "scripts/build_w04_w05_print_packets.py": "a21e93417740d76f21daf000980de3ce4385d2f03075643b4698732bc8c19def",
-        "01_Instructor/Class_Preparation/W08_showcase_Checklist.pdf": "214b2509250d013761de287d4cea50143d1de061740e230131d357e3273c99ce",
-        "02_Student/Printouts/W07_Speed_Trial_Full_Size_Course.pdf": "43593efe225eb9999f82ecec9e3a7bd862a80709d83fe66fd4310ef78de3c352",
-        "02_Student/Printouts/W08_showcase_Timed_Team_Sheet.pdf": "1c3e046a288dafbd1e8fe70aea336666641119fb68983706d094e3d6a379b2c2",
-        "02_Student/Printouts/W08_showcase_Build_Card.pdf": "0eb1ad804a86bac263e6028e17dc63763302abdcbd602c0ea7d36a6e675b9e0a",
-        "02_Student/Printouts/Final_Check.pdf": "8ce80ac54d20f947737193de35b69a2a3acca891ba4f26a378ec4351d803a7ec",
-        "02_Student/Printouts/Attendance.pdf": "dfe10f350f50bdeb05d82f212b51053e8d56fc9a738e866b2e4f348ba2189594"
-      }
-    },
-    {
-      "output": "02_Student/Printouts/W08_showcase_Timed_Team_Sheet.pdf",
-      "sha256": "1c3e046a288dafbd1e8fe70aea336666641119fb68983706d094e3d6a379b2c2",
-      "sources": {
-        "scripts/build_w08_showcase_prints.py": "4e1df81a0379b4c448faa54617355b7240bcf824d1fdedebf7df8a73ef011660",
-        "scripts/build_w04_w05_mission_prints.py": "3e1765bdda98366ed0c3206bf8f81657fedec65628900a26221e324fff2373cf"
-      }
-    },
-    {
-      "output": "02_Student/Printouts/W07_Speed_Trial_Full_Size_Course.pdf",
-      "sha256": "43593efe225eb9999f82ecec9e3a7bd862a80709d83fe66fd4310ef78de3c352",
-      "sources": {
-        "scripts/build_w07_speed_prints.py": "61c97fed59d2110fe056e9f4f72b6ca6feea3c32a1a8def2f3376b037800ef20",
-        "scripts/build_w04_w05_mission_prints.py": "3e1765bdda98366ed0c3206bf8f81657fedec65628900a26221e324fff2373cf",
-        "scripts/build_w05_full_size_field.py": "00914a85e2c97da405e1437d679b93cbc5a9cb0c92074a7293e846238f87f233"
-      }
-    },
-    {
-      "output": "02_Student/Printouts/W07_speed_trial_Class_Print_Packet.pdf",
-      "sha256": "7941f3ff3a36d5b0bbf0eb7d2fea60e860fb90070f04cbb128bdff555f9c021e",
-      "sources": {
-        "scripts/build_w07_speed_prints.py": "61c97fed59d2110fe056e9f4f72b6ca6feea3c32a1a8def2f3376b037800ef20",
-        "scripts/build_w04_w05_print_packets.py": "a21e93417740d76f21daf000980de3ce4385d2f03075643b4698732bc8c19def",
-        "01_Instructor/Class_Preparation/W07_speed_trial_Checklist.pdf": "0a8eb6d9f593fc5ac075ff274f2d331257d1dff998390dc97538bacc847ee810",
-        "02_Student/Printouts/W07_Speed_Trial_Full_Size_Course.pdf": "43593efe225eb9999f82ecec9e3a7bd862a80709d83fe66fd4310ef78de3c352",
-        "02_Student/Printouts/W07_speed_trial_Team_Sheet.pdf": "9e6cfae61ecacb6855b642d196cc26b1013fcd21e11733f21e8cdbf6dbbbf77f",
-        "02_Student/Printouts/W07_speed_trial_Build_Card.pdf": "f818426a1dc3862f7c794013395b612f7da3e76d18be2367c5f89be24297cec0",
-        "02_Student/Printouts/Attendance.pdf": "dfe10f350f50bdeb05d82f212b51053e8d56fc9a738e866b2e4f348ba2189594"
-      }
-    },
-    {
       "output": "02_Student/Printouts/W06_Class_Print_Packet.pdf",
       "sha256": "956f6a65655d95f556e694c568e496039bf31b851c4cded68cbe49332d1b3704",
       "sources": {
@@ -175,9 +131,9 @@
     },
     {
       "output": "00_Start_Here/Program_Proposal_and_Resources.pdf",
-      "sha256": "91ff059a8c68dc2d7601c6c9575d7e66a0a1aa929642c06e0aae88e9fe73d16c",
+      "sha256": "9fa9f8de05882f607b821333e478f06cb19739d7890c4253e65efedca36840f5",
       "sources": {
-        "00_Start_Here/Program_Proposal_and_Resources.docx": "e90e09c14c164fec0b17a596e12ceb4c3edc897a5b6a8df69d430010477e6eba"
+        "00_Start_Here/Program_Proposal_and_Resources.docx": "4e1aecbd2596d7305dd9c7681f6a11bbb05d4d2c732427c0aebfdb13742243dc"
       }
     },
     {
@@ -207,22 +163,10 @@
       }
     },
     {
-      "output": "01_Instructor/Class_Preparation/W08_showcase_Checklist.pdf",
-      "sha256": "214b2509250d013761de287d4cea50143d1de061740e230131d357e3273c99ce",
-      "sources": {
-        "01_Instructor/Class_Preparation/W08_showcase_Checklist.md": "6394041b9ac33675c749c092888a7c6040cf710f32bfd82c8307045b434da9f7",
-        "scripts/build_w08_showcase_prints.py": "4e1df81a0379b4c448faa54617355b7240bcf824d1fdedebf7df8a73ef011660",
-        "scripts/build_w04_w05_print_packets.py": "a21e93417740d76f21daf000980de3ce4385d2f03075643b4698732bc8c19def",
-        "scripts/build_w04_w05_setup_checklists.py": "5b143ba08fde2ac8dd0ce762690fb975a71cde58c8167a49f2d3c3c4756d76b4",
-        "scripts/build_w04_w05_mission_prints.py": "3e1765bdda98366ed0c3206bf8f81657fedec65628900a26221e324fff2373cf",
-        "scripts/build_w07_speed_prints.py": "61c97fed59d2110fe056e9f4f72b6ca6feea3c32a1a8def2f3376b037800ef20"
-      }
-    },
-    {
       "output": "01_Instructor/Instructor_and_Mentor_Guide.pdf",
-      "sha256": "41cca28bc44a4e57b061571fdfbfe374c00c334d2cac5f396d9f19b8a27e90a4",
+      "sha256": "89d682ede03a76107958e3a19a39e44f8788e05718a9083be921402763b7ad0e",
       "sources": {
-        "01_Instructor/Instructor_and_Mentor_Guide.docx": "a1bade22273d4689655e0518a33d72915972a62bf07ecdb369adb259dd11604e",
+        "01_Instructor/Instructor_and_Mentor_Guide.docx": "7d38b0245434e615f34628b7b4b7a7f823c8b49144178834ac53abc81add2fbf",
         "04_Python/W06_crane_starter.py": "f001815028b90bbe0a5132d7058a3e8e848cb70b9f216bcf45f61d2daf22dc11"
       }
     },
@@ -237,7 +181,7 @@
       "output": "02_Student/Printouts/Final_Check.pdf",
       "sha256": "8ce80ac54d20f947737193de35b69a2a3acca891ba4f26a378ec4351d803a7ec",
       "sources": {
-        "02_Student/Student_Workbook.docx": "2ecae5f1719252d61dad3d7f94e53ff34321fee51b68ccd844417fda152a8c45"
+        "02_Student/Student_Workbook.docx": "6012ac672db9cb5ce1f8fa93b4e08cef08805e0cecfd59de6a79325e5ee7eb7b"
       }
     },
     {
@@ -258,7 +202,7 @@
       "output": "02_Student/Printouts/W01_signal_Team_Sheet.pdf",
       "sha256": "ac009db1d090ade93c5ab5c03fd2c51d2c6cea1193b93f1020eac1d4c813df71",
       "sources": {
-        "02_Student/Student_Workbook.docx": "2ecae5f1719252d61dad3d7f94e53ff34321fee51b68ccd844417fda152a8c45"
+        "02_Student/Student_Workbook.docx": "6012ac672db9cb5ce1f8fa93b4e08cef08805e0cecfd59de6a79325e5ee7eb7b"
       }
     },
     {
@@ -272,7 +216,7 @@
       "output": "02_Student/Printouts/W02_delivery_Team_Sheet.pdf",
       "sha256": "15a0b5cadf327e901404b3cfd2b5fd54579ab8e8f13e158e56f567123bdf0b99",
       "sources": {
-        "02_Student/Student_Workbook.docx": "2ecae5f1719252d61dad3d7f94e53ff34321fee51b68ccd844417fda152a8c45"
+        "02_Student/Student_Workbook.docx": "6012ac672db9cb5ce1f8fa93b4e08cef08805e0cecfd59de6a79325e5ee7eb7b"
       }
     },
     {
@@ -287,21 +231,14 @@
       "output": "02_Student/Printouts/W03_dance_Team_Sheet.pdf",
       "sha256": "0444c4cac8e97cf916021550fb741c5b19af82f725bf496a3db90a063db11c4b",
       "sources": {
-        "02_Student/Student_Workbook.docx": "2ecae5f1719252d61dad3d7f94e53ff34321fee51b68ccd844417fda152a8c45"
-      }
-    },
-    {
-      "output": "02_Student/Printouts/W08_showcase_Build_Card.pdf",
-      "sha256": "0eb1ad804a86bac263e6028e17dc63763302abdcbd602c0ea7d36a6e675b9e0a",
-      "sources": {
-        "02_Student/Printouts/W08_showcase_Build_Card.md": "6b0833da86bb9e62e0b094e2c246fab13889d9e2a9bf3be06b518afbb2c3af0d"
+        "02_Student/Student_Workbook.docx": "6012ac672db9cb5ce1f8fa93b4e08cef08805e0cecfd59de6a79325e5ee7eb7b"
       }
     },
     {
       "output": "02_Student/Student_Workbook.pdf",
-      "sha256": "1698515c4f0c77e64e4f33b2f276ba8afb9e7f35554027b695925b8ecef79814",
+      "sha256": "c37572f03f16af3568f03877cd78db5ba464bbdef0719c534b684ebc708dfba9",
       "sources": {
-        "02_Student/Student_Workbook.docx": "2ecae5f1719252d61dad3d7f94e53ff34321fee51b68ccd844417fda152a8c45",
+        "02_Student/Student_Workbook.docx": "6012ac672db9cb5ce1f8fa93b4e08cef08805e0cecfd59de6a79325e5ee7eb7b",
         "04_Python/W06_crane_starter.py": "f001815028b90bbe0a5132d7058a3e8e848cb70b9f216bcf45f61d2daf22dc11"
       }
     },
@@ -314,10 +251,10 @@
     },
     {
       "output": "03_Presentations/00_Program_Proposal.pdf",
-      "sha256": "7f05d850b65bceca38688fd48d52a39ac3be37d9c03cf3d1501ba7eb5b62fe1e",
+      "sha256": "d21d847387454f58ba04bdb57b8b658c1ce7daeefcceb85d2bac4f7d4b21fc55",
       "sources": {
-        "03_Presentations/00_Program_Proposal.pptx": "e9876da3bbd7deb03eb1b2131cb7e554637a9c1cccc691e69a79fd2bd931b8fa",
-        "00_Start_Here/Program_Proposal_and_Resources.docx": "e90e09c14c164fec0b17a596e12ceb4c3edc897a5b6a8df69d430010477e6eba"
+        "03_Presentations/00_Program_Proposal.pptx": "fb39723dd1a25bb8381f82f5dd9354c008d9826488cdc4284e585dc9bf150a30",
+        "00_Start_Here/Program_Proposal_and_Resources.docx": "4e1aecbd2596d7305dd9c7681f6a11bbb05d4d2c732427c0aebfdb13742243dc"
       }
     },
     {
@@ -346,13 +283,6 @@
       "sha256": "54f6610b760a613c5b45447403effa9de088c2b5a70376b1413e88ac680792ea",
       "sources": {
         "03_Presentations/W05_marker.pptx": "fc4cab7f235a8d5cb54e55a6b1dfacbca6d59ef5d8e734a588ed6801a98a6320"
-      }
-    },
-    {
-      "output": "03_Presentations/W08_showcase.pdf",
-      "sha256": "c9e451f0ee5a1753b443e6cb91aff3f218326fce7229cee77b20d733b40c58b3",
-      "sources": {
-        "03_Presentations/W08_showcase.pptx": "80ebab473b01da792478c2715bc6793a25dab057e4a9098f37a2058238ace0b6"
       }
     },
     {
@@ -404,15 +334,6 @@
       }
     },
     {
-      "output": "03_Presentations/W08_showcase.pptx",
-      "sha256": "80ebab473b01da792478c2715bc6793a25dab057e4a9098f37a2058238ace0b6",
-      "sources": {
-        "01_Instructor/Speaker_Notes/W08_showcase_Speaker_Notes.docx": "6dba59d5ad76dc0b7872521e9786439470055fa37c31425813af436b39034ba0",
-        "02_Student/Printouts/W08_Class_Print_Packet.pdf": "81aca32b279c95acc78bee66d120a44a2973402a025893609fe0bd9ddad462f5",
-        "02_Student/Printouts/W07_Speed_Trial_Full_Size_Course.pdf": "43593efe225eb9999f82ecec9e3a7bd862a80709d83fe66fd4310ef78de3c352"
-      }
-    },
-    {
       "output": "01_Instructor/Class_Preparation/W01_Readiness_Guide.pdf",
       "sha256": "b673d0a23b14db4f3da5745ece92857edcea04e2d4eaa2029cb336f7a951c0d3",
       "sources": {
@@ -431,50 +352,6 @@
         "02_Student/Printouts/Attendance.pdf": "dfe10f350f50bdeb05d82f212b51053e8d56fc9a738e866b2e4f348ba2189594",
         "02_Student/Printouts/Role_Cards.pdf": "646363c5a279711fd4552bceced6dbbc2566e8b98ca18064decaee54314ba9f1",
         "06_References/SPIKE_Hub_Color_Guide.pdf": "4f9c0f578eea58af1b15dc1c0729031eb020d6081c72d9a3129e111357842f3a"
-      }
-    },
-    {
-      "output": "03_Presentations/W07_speed_trial.pptx",
-      "sha256": "0bae3f21cfa6be44dc16ee0b9acd402d9cc166f03821b38f03b916f33e5f3462",
-      "sources": {
-        "01_Instructor/Speaker_Notes/W07_speed_trial_Speaker_Notes.docx": "3d718258edad0462a917f3c5e70fd3c49a1beef35619212d58f00bf849b71a2c",
-        "02_Student/Printouts/W07_speed_trial_Class_Print_Packet.pdf": "7941f3ff3a36d5b0bbf0eb7d2fea60e860fb90070f04cbb128bdff555f9c021e",
-        "02_Student/Printouts/W07_Speed_Trial_Full_Size_Course.pdf": "43593efe225eb9999f82ecec9e3a7bd862a80709d83fe66fd4310ef78de3c352",
-        "04_Python/W07_speed_trial.py": "ce42227ca9f93e4c1854ec17f14e0349a2d30b90f19ee10f083aabd35e70bf70"
-      }
-    },
-    {
-      "output": "03_Presentations/W07_speed_trial.pdf",
-      "sha256": "9b92733982777798331469a46e225ed9affab76f6594febc2f5c84f94d14c81f",
-      "sources": {
-        "03_Presentations/W07_speed_trial.pptx": "0bae3f21cfa6be44dc16ee0b9acd402d9cc166f03821b38f03b916f33e5f3462"
-      }
-    },
-    {
-      "output": "02_Student/Printouts/W07_speed_trial_Build_Card.pdf",
-      "sha256": "f818426a1dc3862f7c794013395b612f7da3e76d18be2367c5f89be24297cec0",
-      "sources": {
-        "02_Student/Printouts/W07_speed_trial_Build_Card.md": "3d1de3b33be203d50501370332b64242aaee96dc5e0260bf879407b665c2c751",
-        "scripts/build_speed_handouts.py": "14f837502ba78b3fcbc3de0ee7ac7c574c37a91209fde10f28457802e1ce345e"
-      }
-    },
-    {
-      "output": "02_Student/Printouts/W07_speed_trial_Team_Sheet.pdf",
-      "sha256": "9e6cfae61ecacb6855b642d196cc26b1013fcd21e11733f21e8cdbf6dbbbf77f",
-      "sources": {
-        "02_Student/Printouts/W07_speed_trial_Team_Sheet.md": "8af273a67c81cb8614ae428b9c672b89b3d13f90ea34b60e132def24bc09998f",
-        "scripts/build_speed_handouts.py": "14f837502ba78b3fcbc3de0ee7ac7c574c37a91209fde10f28457802e1ce345e"
-      }
-    },
-    {
-      "output": "01_Instructor/Class_Preparation/W07_speed_trial_Checklist.pdf",
-      "sha256": "0a8eb6d9f593fc5ac075ff274f2d331257d1dff998390dc97538bacc847ee810",
-      "sources": {
-        "01_Instructor/Class_Preparation/W07_speed_trial_Checklist.md": "84481f213a59ba363c995810b033f6ef4ed5826b56887a1337e00ec8682118cf",
-        "01_Instructor/Class_Preparation/Reusable_Kit.md": "5bd7fa8c35303f473ec2f32015f0130a311955d3a916839808a490be56d3770f",
-        "scripts/build_w07_speed_prints.py": "61c97fed59d2110fe056e9f4f72b6ca6feea3c32a1a8def2f3376b037800ef20",
-        "scripts/build_w04_w05_setup_checklists.py": "5b143ba08fde2ac8dd0ce762690fb975a71cde58c8167a49f2d3c3c4756d76b4",
-        "04_Python/W07_speed_trial.py": "ce42227ca9f93e4c1854ec17f14e0349a2d30b90f19ee10f083aabd35e70bf70"
       }
     },
     {
@@ -554,6 +431,130 @@
       "sha256": "6d9f26def94fac06414d2739cffaad0546ec90a42cc25d5f2f3ce40efd4a16b0",
       "sources": {
         "03_Presentations/W06_lift.pptx": "b2b1a5563a4bbe6a5c3a1ec53b0dc6342ede271805963f4c847920eb479ffaea"
+      }
+    },
+    {
+      "output": "02_Student/Printouts/W07_plotter_Build_Guide.pdf",
+      "sha256": "1ea1d6578e80d60ad12134083c69f421e65b7adfda8a1d69022062ac7a5e3714",
+      "sources": {
+        "01_Instructor/Class_Preparation/W07_plotter_Build_Guide.md": "6e91920630f1aa44f154e8926b5ab6c368af144d7f040d0047db0311e3ed27b4",
+        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779"
+      }
+    },
+    {
+      "output": "02_Student/Printouts/W07_plotter_Mat.pdf",
+      "sha256": "4e6e29f36bcbc2d80fe9e311e75d5b2195d7af8235a1b19ad48563e2996c1238",
+      "sources": {
+        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779"
+      }
+    },
+    {
+      "output": "01_Instructor/Class_Preparation/W07_plotter_Checklist.pdf",
+      "sha256": "51f59e7e538594e4d0da0cb434e300087ad03f3714cbf189f1d760e8bdda1f83",
+      "sources": {
+        "01_Instructor/Class_Preparation/W07_plotter_Checklist.md": "0c6305098db32621e07507659bfcad60b53cfb7b1d1b866ade0449970a646016",
+        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779"
+      }
+    },
+    {
+      "output": "02_Student/Printouts/W07_plotter_Build_Card.pdf",
+      "sha256": "afc8387b2d737f08530b9a976923188888138e307177c332edc9cdfcc6607233",
+      "sources": {
+        "02_Student/Printouts/W07_plotter_Build_Card.md": "6d35ba1419c80722c1907434b753ea3c59a2a5c8304cb82cfdfd8e2c505a2495",
+        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779"
+      }
+    },
+    {
+      "output": "02_Student/Printouts/W07_plotter_Team_Sheet.pdf",
+      "sha256": "093b27a088f1fa317595f097078053da35ba5c8d5077f1fcfa557f534d0a98b6",
+      "sources": {
+        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779"
+      }
+    },
+    {
+      "output": "02_Student/Printouts/W07_Class_Print_Packet.pdf",
+      "sha256": "4f1c59e5d8d1eb9c9f38c1ff6c5ebd6723511070ef939f112e1ef50212c6b067",
+      "sources": {
+        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779",
+        "scripts/build_w04_w05_print_packets.py": "a21e93417740d76f21daf000980de3ce4385d2f03075643b4698732bc8c19def",
+        "01_Instructor/Class_Preparation/W07_plotter_Checklist.pdf": "51f59e7e538594e4d0da0cb434e300087ad03f3714cbf189f1d760e8bdda1f83",
+        "02_Student/Printouts/W07_plotter_Team_Sheet.pdf": "093b27a088f1fa317595f097078053da35ba5c8d5077f1fcfa557f534d0a98b6",
+        "02_Student/Printouts/W07_plotter_Build_Card.pdf": "afc8387b2d737f08530b9a976923188888138e307177c332edc9cdfcc6607233",
+        "02_Student/Printouts/W07_plotter_Mat.pdf": "4e6e29f36bcbc2d80fe9e311e75d5b2195d7af8235a1b19ad48563e2996c1238",
+        "02_Student/Printouts/Attendance.pdf": "dfe10f350f50bdeb05d82f212b51053e8d56fc9a738e866b2e4f348ba2189594",
+        "02_Student/Printouts/W07_plotter_Build_Guide.pdf": "1ea1d6578e80d60ad12134083c69f421e65b7adfda8a1d69022062ac7a5e3714"
+      }
+    },
+    {
+      "output": "03_Presentations/W07_plotter.pptx",
+      "sha256": "67c837ac38d46e086403c5c03bafdab23b6d5d22a37fce185d8a1e8c93243e2a",
+      "sources": {
+        "01_Instructor/Speaker_Notes/W07_plotter_Speaker_Notes.docx": "b36205d1b7d8d06f4e5b8e4ce7c17d9d4e42563d0565c515564bd401dd76af3c",
+        "02_Student/Printouts/W07_Class_Print_Packet.pdf": "4f1c59e5d8d1eb9c9f38c1ff6c5ebd6723511070ef939f112e1ef50212c6b067",
+        "02_Student/Printouts/W07_plotter_Mat.pdf": "4e6e29f36bcbc2d80fe9e311e75d5b2195d7af8235a1b19ad48563e2996c1238",
+        "04_Python/W07_plotter.py": "b444dddf69661bbf44670a89bc7b0a58d7e67b04d96f62dea31a4928b0993571",
+        "04_Python/W07_plotter_starter.py": "3b8e7b4dd25d225ee158b935c8d19a5a536a58808c290caff23c8830116d16fb",
+        "02_Student/Printouts/W07_plotter_Build_Guide.pdf": "1ea1d6578e80d60ad12134083c69f421e65b7adfda8a1d69022062ac7a5e3714"
+      }
+    },
+    {
+      "output": "03_Presentations/W07_plotter.pdf",
+      "sha256": "f8f1d3ed8e289287ae916007931e51c2fec761ba347ce00936cb10ee989d9be0",
+      "sources": {
+        "03_Presentations/W07_plotter.pptx": "67c837ac38d46e086403c5c03bafdab23b6d5d22a37fce185d8a1e8c93243e2a"
+      }
+    },
+    {
+      "output": "01_Instructor/Class_Preparation/W08_showcase_Checklist.pdf",
+      "sha256": "57e4ab85d3504085e09bc3dcbff14b42d1b5dc9733aaaeb537d654e1b2a42ccf",
+      "sources": {
+        "01_Instructor/Class_Preparation/W08_showcase_Checklist.md": "ca4419d2703f9a52139f7230f42c21ff7e9f379ec10d0e91a5a0c39e691c2493",
+        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779"
+      }
+    },
+    {
+      "output": "02_Student/Printouts/W08_showcase_Build_Card.pdf",
+      "sha256": "09f4c04d57080ebb619f1ebe83802b6119e977bda5c2ae75e3a8d03b98c81428",
+      "sources": {
+        "02_Student/Printouts/W08_showcase_Build_Card.md": "c1fca64dd3f1aec79f1881d5b41b2173d5ed9c3fdb89d135d5e0ae57da58c719",
+        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779"
+      }
+    },
+    {
+      "output": "02_Student/Printouts/W08_showcase_Team_Sheet.pdf",
+      "sha256": "0402039f2755b66dd8e7493839edeefa9f825686af901acf72aa64bc372757d2",
+      "sources": {
+        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779"
+      }
+    },
+    {
+      "output": "02_Student/Printouts/W08_Class_Print_Packet.pdf",
+      "sha256": "d8cf328622ed3c5865e11f305009fb0ade499d39cf9fd458a33fe68470899724",
+      "sources": {
+        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779",
+        "scripts/build_w04_w05_print_packets.py": "a21e93417740d76f21daf000980de3ce4385d2f03075643b4698732bc8c19def",
+        "01_Instructor/Class_Preparation/W08_showcase_Checklist.pdf": "57e4ab85d3504085e09bc3dcbff14b42d1b5dc9733aaaeb537d654e1b2a42ccf",
+        "02_Student/Printouts/W08_showcase_Team_Sheet.pdf": "0402039f2755b66dd8e7493839edeefa9f825686af901acf72aa64bc372757d2",
+        "02_Student/Printouts/W08_showcase_Build_Card.pdf": "09f4c04d57080ebb619f1ebe83802b6119e977bda5c2ae75e3a8d03b98c81428",
+        "02_Student/Printouts/W07_plotter_Mat.pdf": "4e6e29f36bcbc2d80fe9e311e75d5b2195d7af8235a1b19ad48563e2996c1238",
+        "02_Student/Printouts/Attendance.pdf": "dfe10f350f50bdeb05d82f212b51053e8d56fc9a738e866b2e4f348ba2189594",
+        "02_Student/Printouts/Final_Check.pdf": "8ce80ac54d20f947737193de35b69a2a3acca891ba4f26a378ec4351d803a7ec"
+      }
+    },
+    {
+      "output": "03_Presentations/W08_showcase.pptx",
+      "sha256": "16f626475a6549ae4dab98b23147b90cd4aad3f773b9ce27714fbfdbbf51fa44",
+      "sources": {
+        "01_Instructor/Speaker_Notes/W08_showcase_Speaker_Notes.docx": "a0d4c380ea57dea4a685a38c5b3a2386d650319502bfe8cf85b2312dc36dfbd7",
+        "02_Student/Printouts/W08_Class_Print_Packet.pdf": "d8cf328622ed3c5865e11f305009fb0ade499d39cf9fd458a33fe68470899724",
+        "02_Student/Printouts/W07_plotter_Mat.pdf": "4e6e29f36bcbc2d80fe9e311e75d5b2195d7af8235a1b19ad48563e2996c1238"
+      }
+    },
+    {
+      "output": "03_Presentations/W08_showcase.pdf",
+      "sha256": "a5d5d0b0bcfb55e838f205ea4ff78214fdf157797fd7cea568706221547a54fe",
+      "sources": {
+        "03_Presentations/W08_showcase.pptx": "16f626475a6549ae4dab98b23147b90cd4aad3f773b9ce27714fbfdbbf51fa44"
       }
     }
   ]
