@@ -30,13 +30,13 @@ Run `python scripts/build_w06_lift_prints.py` with ReportLab and pypdf for the l
 
 Keep the nominal 6,139° prediction for 10 cm, the 1 m prediction and the adjustable travel fields aligned in the six-slide deck and notes, workbooks and code. When the notes change, edit the DOCX first, refresh the embedded notes and synchronize the Markdown copy.
 
-## Week 7 robot plotter
+## Week 7 gyro aiming
 
-Run `python scripts/build_w07_plotter_starter.py` to regenerate the starter with the dictionary loop open. Build both print packets with `python scripts/build_w07_w08_plotter_prints.py` (ReportLab and pypdf). Check two four-tile mats, five team sheets, four team cards, the build and calibration guide, and attendance in Week 7.
+Run `python scripts/build_w07_gyro_starter.py` to regenerate the starter with the dictionary loop open. Build both print packets with `python scripts/build_w07_w08_gyro_prints.py` (ReportLab and pypdf). Check two four-tile mats, five team sheets, four team cards, the build and calibration guide, and attendance in Week 7.
 
-## Week 8 plotter showcase
+## Week 8 gyro showcase
 
-The shared plotter generator uses the same four-tile mat twice, five team sheets, four exhibit cards, fourteen final checks and attendance. Verify the 33 pages and the four-minute schedule.
+The shared gyro print generator uses the same four-tile mat twice, five team sheets, four exhibit cards, fourteen final checks and attendance. Verify the 33 pages and the four-minute schedule.
 
 ## Workbook and daily printouts
 
@@ -88,7 +88,7 @@ The [Document sync workflow](.github/workflows/document-sync.yml) runs tests and
 
 ## PDF and other reading copies
 
-The Week 7 plotter and Week 8 showcase have matching Word, Markdown and embedded notes. Export both slide PDFs and run the material checker.
+The Week 7 gyro and Week 8 showcase have matching Word, Markdown and embedded notes. Export both slide PDFs and run the material checker.
 
 The October 27 first-session readiness guide is authored in `01_Instructor/Class_Preparation/W01_Readiness_Guide.md`. Run `python scripts/build_w01_readiness.py` (reportlab/pypdf required) to typeset its four-page PDF and assemble `02_Student/Printouts/W01_Class_Print_Packet.pdf` from the five original handouts at the recorded quantities. The packet has 16 pages and is printed once, single-sided. Review the four guide pages and all six unique packet pages, verify the packet sequence, then record both outputs in the export manifest. These two PDFs supplement the original 43 exports below.
 
@@ -154,7 +154,7 @@ Pass multiple output paths when several reviewed copies changed. Do not record h
 ### Implemented
 
 - [x] Recorded Alex's successful first-session report and preserved the one-hour sequence. Added a remaining-sessions plan with mentor practice and optional stretches.
-- [x] Published the plotter curriculum and showcase. Hardware rehearsal is tracked in SESSION_PREP.md.
+- [x] Published the gyro curriculum and showcase. Hardware rehearsal is tracked in SESSION_PREP.md.
 - [x] Added a portable check for complete lesson sets and embedded-note agreement, plus offline tests for the speed program's configuration guards and stopping behavior.
 
 - [x] Reconcile all eight classes with 12 learners, three rotating jobs, weekly hands-on builds, four laptops and 4–6 student instructors.

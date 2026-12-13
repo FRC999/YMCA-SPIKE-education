@@ -43,15 +43,15 @@ This Markdown file is the preparation record. Follow the [browser editing and cl
 - [ ] Rehearse `deliver` with and without the strip on the actual lane. Confirm a loaded touchdown release and supported reset before class.
 - [ ] For the tabletop extension, set a wheel stop before the edge. Measure the actual platform-to-floor drop and rehearse the full empty and foam-cube drops. Check thread capacity and record the tested raise and payout limits before increasing travel.
 
-## Week 7 robot plotter preparation
+## Week 7 gyro aiming preparation
 
-- [x] Prepared the [class packet](02_Student/Printouts/W07_Class_Print_Packet.pdf), [slides](03_Presentations/W07_plotter.pptx), [notes](01_Instructor/Speaker_Notes/W07_plotter_Speaker_Notes.md) and separate mentor and starter projects.
-- [ ] Fit the sideways motor and holder on both SparkBots. Follow the [illustrated guide](02_Student/Printouts/W07_plotter_Build_Guide.pdf). Record UP/DOWN, measured wheel motion, depth marks and sample results. Prepare two 15-minute rotations.
+- [x] Prepared the [class packet](02_Student/Printouts/W07_Class_Print_Packet.pdf), [slides](03_Presentations/W07_gyro.pptx), [notes](01_Instructor/Speaker_Notes/W07_gyro_Speaker_Notes.md) and mentor and student projects.
+- [ ] Fit the passive reference sights to both A/B bases. Use the [build and calibration guide](01_Instructor/Class_Preparation/W07_gyro_Build_Guide.md) to record yaw and wheel signs, calibrate the 90° wheel turn, and verify the gyro and route on the real mats.
 
-## Week 8 plotter showcase preparation
+## Week 8 gyro showcase preparation
 
-- [x] Prepared the [showcase packet](02_Student/Printouts/W08_Class_Print_Packet.pdf), [slides](03_Presentations/W08_showcase.pptx) and [notes](01_Instructor/Speaker_Notes/W08_showcase_Speaker_Notes.md).
-- [ ] Confirm access to each team's saved program and first drawing. Rehearse with the correct tool, kit and mat. Collect the verified drawing as a live-demo fallback.
+- [x] Prepared the [showcase packet](02_Student/Printouts/W08_Class_Print_Packet.pdf), [slides](03_Presentations/W08_showcase.pptx), and [notes](01_Instructor/Speaker_Notes/W08_showcase_Speaker_Notes.md).
+- [ ] Confirm access to the saved team routes and measured results. Rehearse each saved route on its original kit with the matching sight.
 
 ## Current status and decisions
 

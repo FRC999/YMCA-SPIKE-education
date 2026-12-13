@@ -16,5 +16,5 @@ For the Week 6 SPIKE projects, run `python scripts/build_w06_crane_starter.py` a
 
 ## Weeks 7 and 8
 
-Run `python scripts/build_w07_plotter_starter.py` after editing the [mentor project](../04_Python/W07_plotter.py).
-Run `python scripts/build_w07_w08_plotter_prints.py` for the [plotter guide](../02_Student/Printouts/W07_plotter_Build_Guide.pdf), [mat](../02_Student/Printouts/W07_plotter_Mat.pdf), [Week 7 packet](../02_Student/Printouts/W07_Class_Print_Packet.pdf) and [Week 8 packet](../02_Student/Printouts/W08_Class_Print_Packet.pdf).
+Run `python scripts/build_w07_gyro_starter.py` after editing the [mentor project](../04_Python/W07_gyro.py).
+Run `python scripts/build_w07_w08_gyro_prints.py` for the [gyro guide](../02_Student/Printouts/W07_gyro_Build_Guide.pdf), [mat](../02_Student/Printouts/W07_gyro_Angle_Mat.pdf), [Week 7 packet](../02_Student/Printouts/W07_Class_Print_Packet.pdf) and [Week 8 packet](../02_Student/Printouts/W08_Class_Print_Packet.pdf).

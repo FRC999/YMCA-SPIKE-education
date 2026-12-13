@@ -16,11 +16,11 @@ December 6: Alex assembled the classroom crane with a 12T motor gear, black 36T 
 
 The [Week 6 packet](02_Student/Printouts/W06_Class_Print_Packet.pdf) and [slides](03_Presentations/W06_lift.pptx) use `W06_crane.py` for mentor rehearsal and demonstration. At 3:1, the nominal 5.6 mm barrel predicts 6,139 motor degrees for 10 cm and 61,388 for 1 m. Teams test `route`, complete `student_delivery` in the [student starter](04_Python/W06_crane_starter.py), and test `deliver` empty with the strip present and removed before trying their build with a foam cube. Full-length motion remains to be checked on the actual crane.
 
-## Week 7 robot plotter and Week 8 showcase
+## Week 7 gyro aiming and Week 8 showcase
 
-Alex reported that Week 6 went well and approved the plotter with dictionary lookups and two 15-minute station rotations. Teams fit a marker and build a pencil shim. Mentors calibrate two positions and wheel travel on each physical kit. The [illustrated guide](02_Student/Printouts/W07_plotter_Build_Guide.pdf) and [Week 7 packet](02_Student/Printouts/W07_Class_Print_Packet.pdf) describe the build and tests. Hardware fit and trial results are pending.
+Alex approved using the basic SparkBots for named headings and gyro feedback, with two concurrent 15-minute rotations. Students build a passive two-pin aiming sight and write a station dictionary and route loop. The [Week 7 packet](02_Student/Printouts/W07_Class_Print_Packet.pdf) provides two mats. The [build guide](01_Instructor/Class_Preparation/W07_gyro_Build_Guide.md) records the required hardware rehearsal. Physical fit and turn results are pending.
 
-Reuse both mats, each team's saved project and matching calibrated holder in Week 8. The [showcase packet](02_Student/Printouts/W08_Class_Print_Packet.pdf) includes replacement mats and the four-minute rehearsal plan.
+Week 8 reuses both mats, the saved programs, sights and earlier heading records. The [showcase packet](02_Student/Printouts/W08_Class_Print_Packet.pdf) includes replacement mats and the four-minute schedule.
 
 ## Current Week 3 attachment revision
 
@@ -52,8 +52,8 @@ The curriculum was originally prepared as a proposal and Alex reported it accept
 - Confirmed October 25: 12 children in four teams of three, two teams per kit, 4–6 student instructors and an adult lead. Four laptops are available; bring two for robot control and two for build references. Dates and local assignments remain open.
 - Alex confirmed the first class is October 27, 2026 ("today"). The original proposal's October 21 start is superseded; later dates remain unconfirmed. Use the [complete readiness guide](01_Instructor/Class_Preparation/W01_Readiness_Guide.md) and its four-page PDF; the linked 16-page class packet contains exact copy quantities.
 - Start with scaffolded real Python in SPIKE App 3. Students edit a small `student_recipe` in a complete supplied program. This is not drag-and-drop Python, desktop Python, Pybricks, or the older `from spike import PrimeHub` API. A mentor-tested Word Blocks fallback can preserve the learning goal.
-- Weeks cover signals and sequence, delivery and calibration, dance and loops, the cone rematch, distance and dark-marker sensing, the geared lift and function return values, dictionary-controlled robot plotting, and the showcase.
-- Week 7 teams program and build in parallel for two 15-minute rotations, then plot with the team's adapter. Save a tested drawing and the setup for Week 8.
+- Weeks cover signals and sequence, delivery and calibration, dance and loops, the cone rematch, distance and dark-marker sensing, the geared lift and function return values, dictionary-controlled gyro aiming, and the showcase.
+- Week 7 teams program and build in parallel for two 15-minute rotations, then aim using the team's sight. Save the tested route and measured heading for Week 8.
 - Keep both official practice driving bases assembled. Use the same base throughout the course; students build removable attachments or course models every week.
 
 ## Hardware and programming decisions
@@ -116,7 +116,7 @@ Alex explicitly requested GitHub sync after all project changes, Markdown copies
 
 1. Prepare and rehearse Week 2 delivery and its cargo-tray build on both kits. Use the existing checklist and notes, with optional stretches from the remaining-sessions plan.
 2. Record actual kit issues or acceptance results as reported. First-session success does not establish later sensor calibration, full inventory or unreported EV3 behavior.
-3. Rehearse the later sensor lessons in advance. For Week 7, check fit of the preassembled pivot and calibrate the absolute pen angles and measured wheel travel on both kits. The programs start in read mode.
+3. Rehearse the later sensor lessons in advance. For Week 7, check fit of the passive sight and calibrate yaw signs and wheel-only turn on both kits. The programs start in read mode.
 4. Confirm later class dates and mentor assignments locally. Enrollment, age group, available mentors and four laptops are settled. Preserve the successful hour and three-role rotations.
 
 Do not repeat settled design questions or redesign the course merely because this is a new chat. If the user gives a different immediate task, follow it and preserve these decisions unless explicitly changed.

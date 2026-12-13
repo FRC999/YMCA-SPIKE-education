@@ -6,7 +6,7 @@ For Session 6, print one [20-page classroom crane packet](../../02_Student/Print
 
 For Session 2, use the [complete teaching-file and packing checklist](W02_delivery_Checklist.md). Print one [14-page class packet](../../02_Student/Printouts/W02_Class_Print_Packet.pdf), single-sided, plus the optional [two-page checklist](W02_delivery_Checklist.pdf). Reuse role cards and hub guides.
 
-For Week 7, print the [23-page plotter packet](../../02_Student/Printouts/W07_Class_Print_Packet.pdf) and use the [build and calibration guide](W07_plotter_Build_Guide.md) for both kits.
+For Week 7, print the [23-page gyro packet](../../02_Student/Printouts/W07_Class_Print_Packet.pdf) and use the [build and calibration guide](W07_gyro_Build_Guide.md) for both kits.
 
 For Week 8, print the [33-page showcase packet](../../02_Student/Printouts/W08_Class_Print_Packet.pdf). Skip pages 2–9 if both Week 7 mats are already assembled.
 
@@ -24,5 +24,5 @@ Print worksheets single-sided at actual size on US Letter. PDF files open on Git
 | 4 | [Cone challenge rematch](W04_cone_rematch_Guide.md) | [Setup checklist](W04_cone_rematch_Setup_Checklist.pdf) · [Class packet](../../02_Student/Printouts/W04_Class_Print_Packet.pdf) | A pusher that delivers and releases cones |
 | 5 | [Stop at the delivery strip](W05_sensor_mission_Guide.md) | [Setup checklist](W05_sensor_mission_Setup_Checklist.pdf) · [Class packet](../../02_Student/Printouts/W05_Class_Print_Packet.pdf) | A tipping tray with an optional automatic release |
 | 6 | [Classroom crane checklist](W06_lift_Checklist.md) | [Setup checklist](W06_lift_Checklist.pdf) · [Class packet](../../02_Student/Printouts/W06_Class_Print_Packet.pdf) | A platform that unloads when it touches down |
-| 7 | [Robot plotter](W07_plotter_Checklist.md) | [Checklist](W07_plotter_Checklist.pdf) · [Class packet](../../02_Student/Printouts/W07_Class_Print_Packet.pdf) | A two-tool holder |
-| 8 | [Robot showcase](W08_showcase_Checklist.md) | [Checklist](W08_showcase_Checklist.pdf) · [Plotter showcase packet](../../02_Student/Printouts/W08_Class_Print_Packet.pdf) | A working exhibit for the showcase |
+| 7 | [Aim at the beacon](W07_gyro_Checklist.md) | [Checklist](W07_gyro_Checklist.pdf) · [Class packet](../../02_Student/Printouts/W07_Class_Print_Packet.pdf) | A removable aiming sight |
+| 8 | [Robot showcase](W08_showcase_Checklist.md) | [Checklist](W08_showcase_Checklist.pdf) · [Gyro showcase packet](../../02_Student/Printouts/W08_Class_Print_Packet.pdf) | A working exhibit for the showcase |

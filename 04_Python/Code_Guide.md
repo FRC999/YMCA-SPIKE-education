@@ -27,7 +27,7 @@ Support code limits drive to 0–1080 wheel degrees, pivots to -360–360 wheel 
 
 ## Offline checks and local rehearsal
 
-For Week 7 use the [plotter starter](W07_plotter_starter.py), [mentor reference](W07_plotter.py) and [build and calibration guide](../01_Instructor/Class_Preparation/W07_plotter_Build_Guide.md). Copy the verified settings per kit before class.
+For Week 7 use the [gyro starter](W07_gyro_starter.py), [mentor reference](W07_gyro.py) and [build and calibration guide](../01_Instructor/Class_Preparation/W07_gyro_Build_Guide.md). Copy the verified settings per kit before class.
 
 The package checks Python syntax, loop counts, sensor threshold boundaries, invalid distance readings, movement limits, and stopping on a simulated sensor exception with mock modules. These checks do not emulate motors, sensor noise, battery state, firmware, mounting, geometry, or real floor behavior. Complete the hardware acceptance record in the instructor guide.
 
@@ -102,12 +102,12 @@ Open the [student starter](W06_crane_starter.py) and paste the whole file into a
 
 In `route`, test the supplied `seek_marker` helper with and without the black line while the winch stays idle. Then fill in `student_delivery`. Use the helper’s returned reason to decide whether to call the lowering helper. Start with the platform at carrying height and `LIFT_MM = 0`. Mentors can use the [complete program](W06_crane.py) to demonstrate and the [crane guide](../01_Instructor/Class_Preparation/W06_Crane_Guide.md) to set the tested travel limits.
 
-### Week 7 Robot plotter
+### Week 7 Aim at the beacon
 
-Use the command list for the shape and the dictionary lookup for the action. Select `patterns["sample"]` first. In `draw_pattern`, store `pen_down` under `"draw"` and `pen_up` under `"gap"`. Look up each function by key, await its call and drive. Finish with pen UP. Once the sample passes, try the SOS key or add a named sequence.
+With the kit aligned to HOME, the supplied helper zeros yaw once. Positive classroom headings point right. In student_plan, map station names to headings. In aim_route, loop through the names, look up each target and await turn_to(target). Heading is relative to HOME. The provided mentor code measures yaw after short wheel moves and stops within tolerance. Compare with the fixed-wheel mode using the mat.
 
-### Week 8 Plotter showcase
+### Week 8 Gyro showcase
 
-Reopen each team's saved plotter project on the same kit with the same calibrated holder and tool depth. Predict the marks, draw, compare with the saved example and reset. [Mentor checklist](../01_Instructor/Class_Preparation/W08_showcase_Checklist.md).
+Reopen each tested route on its original SparkBot. Check the sight, reset at HOME and predict the physical aim for each station key. [Mentor checklist](../01_Instructor/Class_Preparation/W08_showcase_Checklist.md).
 
 Sources: official SPIKE App Python help, LEGO Cart Control, and the Tufts CEEO SPIKE 3 documentation archive. See the research source list for links. The short programs and helper layer are original teaching materials.

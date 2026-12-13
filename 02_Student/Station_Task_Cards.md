@@ -8,5 +8,5 @@ Print four cards for the current week, one per team. Teams build and hand-test a
 - Week 4: [A low centered pusher that releases the cone on a turn](Printouts/W04_Cone_Rematch.pdf) (team card on page 2) · [Build picture](Printouts/W03_Centered_LEGO_Pusher.png)
 - Week 5: [A tipping tray that unloads a cube](Printouts/W05_Sensor_Mission.pdf)
 - Week 6: [Sketch two ways to unload](Printouts/W06_crane_Build_Card.md) · [Build card PDF](Printouts/W06_lift_Build_Card.pdf) · [Programming starter](../04_Python/W06_crane_starter.py) · [Test sheet](Printouts/W06_lift_Team_Sheet.pdf)
-- Week 7: [A holder for a marker and pencil](Printouts/W07_plotter_Build_Card.md) · [Print PDF](Printouts/W07_plotter_Build_Card.pdf)
+- Week 7: [A removable aiming sight](Printouts/W07_gyro_Build_Card.md) · [Print PDF](Printouts/W07_gyro_Build_Card.pdf)
 - Week 8: [A working exhibit for the showcase](Printouts/W08_showcase_Build_Card.md) · [Print PDF](Printouts/W08_showcase_Build_Card.pdf)

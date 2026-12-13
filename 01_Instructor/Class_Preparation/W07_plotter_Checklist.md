@@ -1,9 +1,0 @@
-# Week 7 mentor checklist
-
-Print the [23-page packet](../../02_Student/Printouts/W07_Class_Print_Packet.pdf) once, US Letter, Actual Size (100%), single-sided. Page 1 checklist, 2–5 build and calibration guide, 6–9 Kit A mat, 10–13 Kit B mat, 14–18 team sheets, 19–22 build cards, 23 attendance. Bring additional blank Letter paper for trial drawings.
-
-- Trim each 18 × 24 cm tile to its solid border. Face the arrow away from you. Lay A-left/A-right at the near edge and B-left/B-right beyond them. Match the ticks, butt the cuts and tape from behind. Verify the printed 5 cm gauge. Tape each 36 × 48 cm mat flat to smooth sacrificial backing. Keep at least 30 cm of level clear floor around it. Tape a fresh Letter sheet into the outline on each mat. Mark PEN START in the center of the overlay, 25 mm from its near edge, level with the TIP ticks. Square the robot.
-- Before class, assemble both powered pivots, two reference holders, four team bags and two loose 5L proxies. Use the same slim washable marker on both robots. Include an HB/#2 pencil and V-shim stock per team.
-- Check A left, B right, E marker motor. Follow the [build guide](W07_plotter_Build_Guide.md) to record UP, DOWN, forward sign and three 360° readings per kit. Confirm the stationary pen check and two passing samples on both robots. Copy the verified settings to the [student starter](../../04_Python/W07_plotter_starter.py). Keep the [mentor program](../../04_Python/W07_plotter.py) separate.
-- Run concurrent 15-minute stations from minutes 10–25 and 25–40. T1/T3 program first, T2/T4 build first. Everyone swaps at 25. Combined robot slots run 40–45 for T1/T3 and 45–50 for T2/T4.
-- Stop before swapping holders. Check a marker sample first. Try the pencil on scrap if time allows. Save each team's project, drawing, kit ID, and reference tool and depth for Week 8.

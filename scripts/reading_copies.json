@@ -131,9 +131,9 @@
     },
     {
       "output": "00_Start_Here/Program_Proposal_and_Resources.pdf",
-      "sha256": "9fa9f8de05882f607b821333e478f06cb19739d7890c4253e65efedca36840f5",
+      "sha256": "b0b273bf8f368ea5e820df7cec1863470d6128aa3c0f47c740a4b6e0810453f9",
       "sources": {
-        "00_Start_Here/Program_Proposal_and_Resources.docx": "4e1aecbd2596d7305dd9c7681f6a11bbb05d4d2c732427c0aebfdb13742243dc"
+        "00_Start_Here/Program_Proposal_and_Resources.docx": "a88bd4e1bb4d4e7f41e98e516ee8f04b29c95de3cf38b94c4c924cede195acd7"
       }
     },
     {
@@ -164,9 +164,9 @@
     },
     {
       "output": "01_Instructor/Instructor_and_Mentor_Guide.pdf",
-      "sha256": "89d682ede03a76107958e3a19a39e44f8788e05718a9083be921402763b7ad0e",
+      "sha256": "7933f8a39c40d2964f373b95cab33bec70cf49a774bd84c4455f21e7cf8f0511",
       "sources": {
-        "01_Instructor/Instructor_and_Mentor_Guide.docx": "7d38b0245434e615f34628b7b4b7a7f823c8b49144178834ac53abc81add2fbf",
+        "01_Instructor/Instructor_and_Mentor_Guide.docx": "95b21de6456050b9aff7e3afa107d80d09574fbb6494cf793d65079d6333cd2a",
         "04_Python/W06_crane_starter.py": "f001815028b90bbe0a5132d7058a3e8e848cb70b9f216bcf45f61d2daf22dc11"
       }
     },
@@ -181,7 +181,7 @@
       "output": "02_Student/Printouts/Final_Check.pdf",
       "sha256": "8ce80ac54d20f947737193de35b69a2a3acca891ba4f26a378ec4351d803a7ec",
       "sources": {
-        "02_Student/Student_Workbook.docx": "6012ac672db9cb5ce1f8fa93b4e08cef08805e0cecfd59de6a79325e5ee7eb7b"
+        "02_Student/Student_Workbook.docx": "439bd2ee6c40491de41cef93729918eb97eb58f305408ab8170112e0053f00c0"
       }
     },
     {
@@ -202,7 +202,7 @@
       "output": "02_Student/Printouts/W01_signal_Team_Sheet.pdf",
       "sha256": "ac009db1d090ade93c5ab5c03fd2c51d2c6cea1193b93f1020eac1d4c813df71",
       "sources": {
-        "02_Student/Student_Workbook.docx": "6012ac672db9cb5ce1f8fa93b4e08cef08805e0cecfd59de6a79325e5ee7eb7b"
+        "02_Student/Student_Workbook.docx": "439bd2ee6c40491de41cef93729918eb97eb58f305408ab8170112e0053f00c0"
       }
     },
     {
@@ -216,7 +216,7 @@
       "output": "02_Student/Printouts/W02_delivery_Team_Sheet.pdf",
       "sha256": "15a0b5cadf327e901404b3cfd2b5fd54579ab8e8f13e158e56f567123bdf0b99",
       "sources": {
-        "02_Student/Student_Workbook.docx": "6012ac672db9cb5ce1f8fa93b4e08cef08805e0cecfd59de6a79325e5ee7eb7b"
+        "02_Student/Student_Workbook.docx": "439bd2ee6c40491de41cef93729918eb97eb58f305408ab8170112e0053f00c0"
       }
     },
     {
@@ -231,14 +231,14 @@
       "output": "02_Student/Printouts/W03_dance_Team_Sheet.pdf",
       "sha256": "0444c4cac8e97cf916021550fb741c5b19af82f725bf496a3db90a063db11c4b",
       "sources": {
-        "02_Student/Student_Workbook.docx": "6012ac672db9cb5ce1f8fa93b4e08cef08805e0cecfd59de6a79325e5ee7eb7b"
+        "02_Student/Student_Workbook.docx": "439bd2ee6c40491de41cef93729918eb97eb58f305408ab8170112e0053f00c0"
       }
     },
     {
       "output": "02_Student/Student_Workbook.pdf",
-      "sha256": "c37572f03f16af3568f03877cd78db5ba464bbdef0719c534b684ebc708dfba9",
+      "sha256": "921594f941c0f5ec5655cc370342747307c95790ba06f96b90c9d78b5ff4daec",
       "sources": {
-        "02_Student/Student_Workbook.docx": "6012ac672db9cb5ce1f8fa93b4e08cef08805e0cecfd59de6a79325e5ee7eb7b",
+        "02_Student/Student_Workbook.docx": "439bd2ee6c40491de41cef93729918eb97eb58f305408ab8170112e0053f00c0",
         "04_Python/W06_crane_starter.py": "f001815028b90bbe0a5132d7058a3e8e848cb70b9f216bcf45f61d2daf22dc11"
       }
     },
@@ -251,10 +251,10 @@
     },
     {
       "output": "03_Presentations/00_Program_Proposal.pdf",
-      "sha256": "d21d847387454f58ba04bdb57b8b658c1ce7daeefcceb85d2bac4f7d4b21fc55",
+      "sha256": "ec85406de73f5b43e574a7ecd53f488d06d9c8cec25bf84a49905e1b6c51e6b4",
       "sources": {
-        "03_Presentations/00_Program_Proposal.pptx": "fb39723dd1a25bb8381f82f5dd9354c008d9826488cdc4284e585dc9bf150a30",
-        "00_Start_Here/Program_Proposal_and_Resources.docx": "4e1aecbd2596d7305dd9c7681f6a11bbb05d4d2c732427c0aebfdb13742243dc"
+        "03_Presentations/00_Program_Proposal.pptx": "20bb04a0fa42366d761e1a29db01152d30b2942a433505512120960f9f059077",
+        "00_Start_Here/Program_Proposal_and_Resources.docx": "a88bd4e1bb4d4e7f41e98e516ee8f04b29c95de3cf38b94c4c924cede195acd7"
       }
     },
     {
@@ -434,127 +434,127 @@
       }
     },
     {
-      "output": "02_Student/Printouts/W07_plotter_Build_Guide.pdf",
-      "sha256": "1ea1d6578e80d60ad12134083c69f421e65b7adfda8a1d69022062ac7a5e3714",
+      "output": "02_Student/Printouts/W07_gyro_Build_Guide.pdf",
+      "sha256": "eecd7e4d8e960a2dc07f8aa59d8535503c7b804f69472a02c9cdabac1dfb456f",
       "sources": {
-        "01_Instructor/Class_Preparation/W07_plotter_Build_Guide.md": "6e91920630f1aa44f154e8926b5ab6c368af144d7f040d0047db0311e3ed27b4",
-        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779"
+        "01_Instructor/Class_Preparation/W07_gyro_Build_Guide.md": "4f1f63512ce10762410dd9f0bb7159c3743683756a183fe33b45ea946eed445b",
+        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80"
       }
     },
     {
-      "output": "02_Student/Printouts/W07_plotter_Mat.pdf",
-      "sha256": "4e6e29f36bcbc2d80fe9e311e75d5b2195d7af8235a1b19ad48563e2996c1238",
+      "output": "02_Student/Printouts/W07_gyro_Angle_Mat.pdf",
+      "sha256": "7263dfc3e5acb35245227e6c9f9ffe2135de40ca2b4de22a557e17bbcbd14996",
       "sources": {
-        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779"
+        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80"
       }
     },
     {
-      "output": "01_Instructor/Class_Preparation/W07_plotter_Checklist.pdf",
-      "sha256": "51f59e7e538594e4d0da0cb434e300087ad03f3714cbf189f1d760e8bdda1f83",
+      "output": "01_Instructor/Class_Preparation/W07_gyro_Checklist.pdf",
+      "sha256": "c451ba6ec69dc17121204fd67fea312be427d1a87c19eea884b129d9362b5dc2",
       "sources": {
-        "01_Instructor/Class_Preparation/W07_plotter_Checklist.md": "0c6305098db32621e07507659bfcad60b53cfb7b1d1b866ade0449970a646016",
-        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779"
+        "01_Instructor/Class_Preparation/W07_gyro_Checklist.md": "9e0cbff03e1305ba0021218081cabd67104e119cf5ba0834027751f258ee2cbb",
+        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80"
       }
     },
     {
-      "output": "02_Student/Printouts/W07_plotter_Build_Card.pdf",
-      "sha256": "afc8387b2d737f08530b9a976923188888138e307177c332edc9cdfcc6607233",
+      "output": "02_Student/Printouts/W07_gyro_Build_Card.pdf",
+      "sha256": "2a5786d69654e9e18f9d0e2a4551f8ef743f41275f5ea947bc1eb7f7b8feb677",
       "sources": {
-        "02_Student/Printouts/W07_plotter_Build_Card.md": "6d35ba1419c80722c1907434b753ea3c59a2a5c8304cb82cfdfd8e2c505a2495",
-        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779"
+        "02_Student/Printouts/W07_gyro_Build_Card.md": "8acf1b696eaaf4bde643aa68a61856a659272fc9bdb090f774042493c5ebb656",
+        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80"
       }
     },
     {
-      "output": "02_Student/Printouts/W07_plotter_Team_Sheet.pdf",
-      "sha256": "093b27a088f1fa317595f097078053da35ba5c8d5077f1fcfa557f534d0a98b6",
+      "output": "02_Student/Printouts/W07_gyro_Team_Sheet.pdf",
+      "sha256": "5e0bfb6966c48fd1e3be6004c6db9b33b42559444259131278b12e5578019ddb",
       "sources": {
-        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779"
+        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80"
       }
     },
     {
       "output": "02_Student/Printouts/W07_Class_Print_Packet.pdf",
-      "sha256": "4f1c59e5d8d1eb9c9f38c1ff6c5ebd6723511070ef939f112e1ef50212c6b067",
+      "sha256": "0cf2549331a09b8dd98190ba08655debfa57a74121b05bafb510ed035754638f",
       "sources": {
-        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779",
+        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80",
         "scripts/build_w04_w05_print_packets.py": "a21e93417740d76f21daf000980de3ce4385d2f03075643b4698732bc8c19def",
-        "01_Instructor/Class_Preparation/W07_plotter_Checklist.pdf": "51f59e7e538594e4d0da0cb434e300087ad03f3714cbf189f1d760e8bdda1f83",
-        "02_Student/Printouts/W07_plotter_Team_Sheet.pdf": "093b27a088f1fa317595f097078053da35ba5c8d5077f1fcfa557f534d0a98b6",
-        "02_Student/Printouts/W07_plotter_Build_Card.pdf": "afc8387b2d737f08530b9a976923188888138e307177c332edc9cdfcc6607233",
-        "02_Student/Printouts/W07_plotter_Mat.pdf": "4e6e29f36bcbc2d80fe9e311e75d5b2195d7af8235a1b19ad48563e2996c1238",
+        "01_Instructor/Class_Preparation/W07_gyro_Checklist.pdf": "c451ba6ec69dc17121204fd67fea312be427d1a87c19eea884b129d9362b5dc2",
+        "02_Student/Printouts/W07_gyro_Team_Sheet.pdf": "5e0bfb6966c48fd1e3be6004c6db9b33b42559444259131278b12e5578019ddb",
+        "02_Student/Printouts/W07_gyro_Build_Card.pdf": "2a5786d69654e9e18f9d0e2a4551f8ef743f41275f5ea947bc1eb7f7b8feb677",
+        "02_Student/Printouts/W07_gyro_Angle_Mat.pdf": "7263dfc3e5acb35245227e6c9f9ffe2135de40ca2b4de22a557e17bbcbd14996",
         "02_Student/Printouts/Attendance.pdf": "dfe10f350f50bdeb05d82f212b51053e8d56fc9a738e866b2e4f348ba2189594",
-        "02_Student/Printouts/W07_plotter_Build_Guide.pdf": "1ea1d6578e80d60ad12134083c69f421e65b7adfda8a1d69022062ac7a5e3714"
+        "02_Student/Printouts/W07_gyro_Build_Guide.pdf": "eecd7e4d8e960a2dc07f8aa59d8535503c7b804f69472a02c9cdabac1dfb456f"
       }
     },
     {
-      "output": "03_Presentations/W07_plotter.pptx",
-      "sha256": "67c837ac38d46e086403c5c03bafdab23b6d5d22a37fce185d8a1e8c93243e2a",
+      "output": "03_Presentations/W07_gyro.pptx",
+      "sha256": "05ccf6e71e32158158fad13eb52573b02f4873902c16523ae3b053576d836093",
       "sources": {
-        "01_Instructor/Speaker_Notes/W07_plotter_Speaker_Notes.docx": "b36205d1b7d8d06f4e5b8e4ce7c17d9d4e42563d0565c515564bd401dd76af3c",
-        "02_Student/Printouts/W07_Class_Print_Packet.pdf": "4f1c59e5d8d1eb9c9f38c1ff6c5ebd6723511070ef939f112e1ef50212c6b067",
-        "02_Student/Printouts/W07_plotter_Mat.pdf": "4e6e29f36bcbc2d80fe9e311e75d5b2195d7af8235a1b19ad48563e2996c1238",
-        "04_Python/W07_plotter.py": "b444dddf69661bbf44670a89bc7b0a58d7e67b04d96f62dea31a4928b0993571",
-        "04_Python/W07_plotter_starter.py": "3b8e7b4dd25d225ee158b935c8d19a5a536a58808c290caff23c8830116d16fb",
-        "02_Student/Printouts/W07_plotter_Build_Guide.pdf": "1ea1d6578e80d60ad12134083c69f421e65b7adfda8a1d69022062ac7a5e3714"
+        "01_Instructor/Speaker_Notes/W07_gyro_Speaker_Notes.docx": "0c81ad5d6ce2945c146660874d7b0c14a88b8f5d0c1fbc92533c7e15865eb6fa",
+        "02_Student/Printouts/W07_Class_Print_Packet.pdf": "0cf2549331a09b8dd98190ba08655debfa57a74121b05bafb510ed035754638f",
+        "02_Student/Printouts/W07_gyro_Angle_Mat.pdf": "7263dfc3e5acb35245227e6c9f9ffe2135de40ca2b4de22a557e17bbcbd14996",
+        "04_Python/W07_gyro.py": "666a8be5f1ad2ac3b604ce1bf866b7d370ac647888d5502ac5664359cdd765f5",
+        "04_Python/W07_gyro_starter.py": "55dc022f58baca99aa3ceb6aefbca8f188c4ad6239f36008c15f1c79d0b00776",
+        "02_Student/Printouts/W07_gyro_Build_Guide.pdf": "eecd7e4d8e960a2dc07f8aa59d8535503c7b804f69472a02c9cdabac1dfb456f"
       }
     },
     {
-      "output": "03_Presentations/W07_plotter.pdf",
-      "sha256": "f8f1d3ed8e289287ae916007931e51c2fec761ba347ce00936cb10ee989d9be0",
+      "output": "03_Presentations/W07_gyro.pdf",
+      "sha256": "5e6e4e24357a9a2f5bf458225d5ab72a58e612a9ccee5905a5b53d5f2a9507c2",
       "sources": {
-        "03_Presentations/W07_plotter.pptx": "67c837ac38d46e086403c5c03bafdab23b6d5d22a37fce185d8a1e8c93243e2a"
+        "03_Presentations/W07_gyro.pptx": "05ccf6e71e32158158fad13eb52573b02f4873902c16523ae3b053576d836093"
       }
     },
     {
       "output": "01_Instructor/Class_Preparation/W08_showcase_Checklist.pdf",
-      "sha256": "57e4ab85d3504085e09bc3dcbff14b42d1b5dc9733aaaeb537d654e1b2a42ccf",
+      "sha256": "cc45b9e2971ffce512c701f467516f87100e853b35305b7fb516136cc56ba19a",
       "sources": {
-        "01_Instructor/Class_Preparation/W08_showcase_Checklist.md": "ca4419d2703f9a52139f7230f42c21ff7e9f379ec10d0e91a5a0c39e691c2493",
-        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779"
+        "01_Instructor/Class_Preparation/W08_showcase_Checklist.md": "a6b72c6bac73404aa3780f92f62d4af7de3f244164064e597c18f7771f9244e9",
+        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80"
       }
     },
     {
       "output": "02_Student/Printouts/W08_showcase_Build_Card.pdf",
-      "sha256": "09f4c04d57080ebb619f1ebe83802b6119e977bda5c2ae75e3a8d03b98c81428",
+      "sha256": "e0c84be2b2c5342e3a8dfcf31f777de9de2a720f743413a90e4e71974f4b74b4",
       "sources": {
-        "02_Student/Printouts/W08_showcase_Build_Card.md": "c1fca64dd3f1aec79f1881d5b41b2173d5ed9c3fdb89d135d5e0ae57da58c719",
-        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779"
+        "02_Student/Printouts/W08_showcase_Build_Card.md": "fbb68802bbf0f1d8d6a9173ca4be167d914605f845a79754a146e7567fc1a102",
+        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80"
       }
     },
     {
       "output": "02_Student/Printouts/W08_showcase_Team_Sheet.pdf",
-      "sha256": "0402039f2755b66dd8e7493839edeefa9f825686af901acf72aa64bc372757d2",
+      "sha256": "959c78e569b48fe2f97fb97dd4df4c7c91ae88910bf62f4cffd7b5a5f207875d",
       "sources": {
-        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779"
+        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80"
       }
     },
     {
       "output": "02_Student/Printouts/W08_Class_Print_Packet.pdf",
-      "sha256": "d8cf328622ed3c5865e11f305009fb0ade499d39cf9fd458a33fe68470899724",
+      "sha256": "69a4c76e34c6d5c98e889bd1960cf94ec0b9bf077b31756bbc1f2a95da54303c",
       "sources": {
-        "scripts/build_w07_w08_plotter_prints.py": "e9e1b2217170348e2f89d03e9c0dae9fa1d2b2e85acba7a237f2f6bd29463779",
+        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80",
         "scripts/build_w04_w05_print_packets.py": "a21e93417740d76f21daf000980de3ce4385d2f03075643b4698732bc8c19def",
-        "01_Instructor/Class_Preparation/W08_showcase_Checklist.pdf": "57e4ab85d3504085e09bc3dcbff14b42d1b5dc9733aaaeb537d654e1b2a42ccf",
-        "02_Student/Printouts/W08_showcase_Team_Sheet.pdf": "0402039f2755b66dd8e7493839edeefa9f825686af901acf72aa64bc372757d2",
-        "02_Student/Printouts/W08_showcase_Build_Card.pdf": "09f4c04d57080ebb619f1ebe83802b6119e977bda5c2ae75e3a8d03b98c81428",
-        "02_Student/Printouts/W07_plotter_Mat.pdf": "4e6e29f36bcbc2d80fe9e311e75d5b2195d7af8235a1b19ad48563e2996c1238",
+        "01_Instructor/Class_Preparation/W08_showcase_Checklist.pdf": "cc45b9e2971ffce512c701f467516f87100e853b35305b7fb516136cc56ba19a",
+        "02_Student/Printouts/W08_showcase_Team_Sheet.pdf": "959c78e569b48fe2f97fb97dd4df4c7c91ae88910bf62f4cffd7b5a5f207875d",
+        "02_Student/Printouts/W08_showcase_Build_Card.pdf": "e0c84be2b2c5342e3a8dfcf31f777de9de2a720f743413a90e4e71974f4b74b4",
+        "02_Student/Printouts/W07_gyro_Angle_Mat.pdf": "7263dfc3e5acb35245227e6c9f9ffe2135de40ca2b4de22a557e17bbcbd14996",
         "02_Student/Printouts/Attendance.pdf": "dfe10f350f50bdeb05d82f212b51053e8d56fc9a738e866b2e4f348ba2189594",
         "02_Student/Printouts/Final_Check.pdf": "8ce80ac54d20f947737193de35b69a2a3acca891ba4f26a378ec4351d803a7ec"
       }
     },
     {
       "output": "03_Presentations/W08_showcase.pptx",
-      "sha256": "16f626475a6549ae4dab98b23147b90cd4aad3f773b9ce27714fbfdbbf51fa44",
+      "sha256": "973af0e52fdbb3e37064f247f0aee9aaca39a8f7b1f20e9a1efeaa20605d8fe6",
       "sources": {
-        "01_Instructor/Speaker_Notes/W08_showcase_Speaker_Notes.docx": "a0d4c380ea57dea4a685a38c5b3a2386d650319502bfe8cf85b2312dc36dfbd7",
-        "02_Student/Printouts/W08_Class_Print_Packet.pdf": "d8cf328622ed3c5865e11f305009fb0ade499d39cf9fd458a33fe68470899724",
-        "02_Student/Printouts/W07_plotter_Mat.pdf": "4e6e29f36bcbc2d80fe9e311e75d5b2195d7af8235a1b19ad48563e2996c1238"
+        "01_Instructor/Speaker_Notes/W08_showcase_Speaker_Notes.docx": "176d02c3988ed69672f0c218f3f9ed04fab1c4dd83ca51d1cbaa47578c3f9018",
+        "02_Student/Printouts/W08_Class_Print_Packet.pdf": "69a4c76e34c6d5c98e889bd1960cf94ec0b9bf077b31756bbc1f2a95da54303c",
+        "02_Student/Printouts/W07_gyro_Angle_Mat.pdf": "7263dfc3e5acb35245227e6c9f9ffe2135de40ca2b4de22a557e17bbcbd14996"
       }
     },
     {
       "output": "03_Presentations/W08_showcase.pdf",
-      "sha256": "a5d5d0b0bcfb55e838f205ea4ff78214fdf157797fd7cea568706221547a54fe",
+      "sha256": "c14d47cbb172f059a82755bbb1f0174ef504009e4fb096c8cc2f8d229cfb44b3",
       "sources": {
-        "03_Presentations/W08_showcase.pptx": "16f626475a6549ae4dab98b23147b90cd4aad3f773b9ce27714fbfdbbf51fa44"
+        "03_Presentations/W08_showcase.pptx": "973af0e52fdbb3e37064f247f0aee9aaca39a8f7b1f20e9a1efeaa20605d8fe6"
       }
     }
   ]

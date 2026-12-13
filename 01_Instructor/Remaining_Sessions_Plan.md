@@ -2,7 +2,7 @@
 
 Alex reported that the October 27 first session went very well, the children stayed engaged, the group seemed more advanced than expected, and the activities fitted the hour. Keep the eight-session sequence and successful rotation schedule. Offer more reasoning and code ownership as teams become ready; do not make longer programs the measure of progress.
 
-After Week 3, teach the cone rematch in Week 4 and the wall demonstration and floor-marker activity in Week 5. In Week 6, use gear ratios and a Python function to lift a cube while driving. Teach named drawing patterns and command dictionaries with the plotter in Week 7. Showcase the saved drawings in Week 8.
+After Week 3, teach the cone rematch in Week 4 and the wall demonstration and floor-marker activity in Week 5. In Week 6, use gear ratios and a Python function to lift a cube while driving. Teach dictionary lookups and gyro feedback in Week 7. Showcase the saved heading routes in Week 8.
 
 ## The remaining sequence
 
@@ -15,8 +15,8 @@ Each linked notes document supplies the teaching script, questions, expected rea
 | [4 Cone rematch](Speaker_Notes/W04_cone_rematch_Speaker_Notes.md) | Diagnose a miss and tune one drive or turn value in the Week 3 loop | Test a low centered pusher and get one cone home | Add the diagonal second approach, then the third cone |
 | [5 Delivery strip](Speaker_Notes/W05_marker_Speaker_Notes.md) | Watch a distance demo, measure reflection and run a 25 cm baseline | Build a tipping tray, fit it during the retest and unload a cube after the robot stops | Add a side lever and shallow ramp to unload the cube automatically at the strip |
 | [6 Classroom crane](Class_Preparation/W06_Crane_Guide.md) | Use the student starter to predict the motor angle and write the black-line decision. | Sketch two touchdown releases, build one and hand-test it. | Run the completed student program with and without the strip. Lower after a confirmed stop. |
-| [7 Plotter](Speaker_Notes/W07_plotter_Speaker_Notes.md) | Look up a named command sequence and map draw and gap to functions | Build a removable marker holder and a V-shim for HB pencil | Draw SOS, name a new pattern or compare a pencil run on scrap |
-| [8 Showcase](Speaker_Notes/W08_showcase_Speaker_Notes.md) | Reopen a saved plotter project and explain a dictionary choice and result | Refit the tested tool and show the holder and saved drawing | Explain what you would test next |
+| [7 Gyro aiming](Speaker_Notes/W07_gyro_Speaker_Notes.md) | Look up named headings and compare gyro feedback with wheel rotation | Build and align a two-pin sight | Add a station and predict the next turn |
+| [8 Showcase](Speaker_Notes/W08_showcase_Speaker_Notes.md) | Reopen a saved heading route and explain a key and a result | Show how the sight measures direction | Explain one next experiment |
 
 ## Use readiness to choose the stretch
 
@@ -33,18 +33,18 @@ Week 8 keeps its separate schedule: 0–7 individual final check; 7–12 briefin
 ## Instructor practice before each session
 
 1. The lead opens that week's checklist and assigns two robot mentors, two build mentors and any floaters. Each mentor reads the separate notes; robot mentors practice using Presenter View or read the Markdown alongside the PDF slides.
-2. Rehearse the complete program on **both actual bases** with that week's floor, attachments and sensor positions. Check the correct hub and A/B motor wiring. Record outcomes in [SESSION_PREP.md](../SESSION_PREP.md). First-session success is not evidence that later sensors or plotter settings have passed.
+2. Rehearse the complete program on **both actual bases** with that week's floor, attachments and sensor positions. Check the correct hub and A/B motor wiring. Record outcomes in [SESSION_PREP.md](../SESSION_PREP.md). First-session success is not evidence that later sensors or gyro settings have passed.
 3. Build two mentor samples and four equal team packs. Complete the build card with the allocated parts, then hand-test the sample and check a quick swap onto the stopped base. Use card/tape if spare LEGO is insufficient; never borrow structural parts from a teaching base.
 4. Do a 15-minute teach-back after hardware preparation: 4 minutes for the demo/code explanation, 6 for one mini robot/build rotation, 3 for a likely failure and recovery, 2 for saving and resetting. A second mentor acts as a learner and asks a question. This supplements, rather than replaces, the physical rehearsal.
 5. Practice one misconception: wheel degrees versus centimeters (2), indentation (3), wheel rotation versus robot heading (4), sensor reading versus program decision (5), function name versus actual payload success (6), dictionary key versus value (7), or explaining a failed demo honestly (8).
 6. Download the slides, complete program and references; print the checklist quantities. Save four separate team programs. Use team IDs and keep completed child records outside the public repository.
 
-## Robot plotter and showcase
+## Gyro aiming and showcase
 
-Use the [Week 7 packet](../02_Student/Printouts/W07_Class_Print_Packet.pdf), [build and calibration guide](Class_Preparation/W07_plotter_Build_Guide.md), [starter](../04_Python/W07_plotter_starter.py), and [mentor code](../04_Python/W07_plotter.py). Use the marker to qualify both kits before class. Make the pencil adapter as a build task, with a live pencil run as a stretch. Both kits drive on A/B and use E for the tool. Keep the large motor sideways.
+Use the [Week 7 print packet](../02_Student/Printouts/W07_Class_Print_Packet.pdf), [build and calibration guide](Class_Preparation/W07_gyro_Build_Guide.md), [starter](../04_Python/W07_gyro_starter.py) and [mentor code](../04_Python/W07_gyro.py). Each base uses the two A/B wheel motors and built-in gyro. Fit and test a passive sight, calibrate each kit separately and compare a fixed-wheel turn with a gyro turn on the angle mat.
 
-Use the [Week 8 packet](../02_Student/Printouts/W08_Class_Print_Packet.pdf) and reuse both Week 7 mats. Open each team's saved project with its own calibration, holder and tool. The four-minute slot gives 45 seconds to explain, 75 seconds to draw and report, one minute to answer a question and one minute to reset. Use a saved drawing when the live run is unavailable.
+Use the [Week 8 packet](../02_Student/Printouts/W08_Class_Print_Packet.pdf). Reopen the saved route on its original kit and use the sight and mat. Keep the four-minute showcase schedule. A saved reading and hand-trace are the fallback when motion is unavailable.
 
 ## What is prepared and what still needs rehearsal
 
-The repository has complete sets for sessions 2–8. Check embedded-note agreement with `python scripts/check_lesson_materials.py`. Keep actual dates, sensor and plotter results and room fit open until confirmed on site.
+The repository has complete sets for sessions 2–8. Check embedded-note agreement with `python scripts/check_lesson_materials.py`. Keep actual dates, sensor and gyro results and room fit open until confirmed on site.

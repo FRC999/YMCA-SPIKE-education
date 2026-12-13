@@ -9,13 +9,13 @@ from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
 from build_w06_crane_starter import MENTOR, STARTER, starter_text
-import build_w07_plotter_starter as plotter
+import build_w07_gyro_starter as gyro
 
 ROOT = Path(__file__).resolve().parents[1]
 W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
 A = '{http://schemas.openxmlformats.org/drawingml/2006/main}'
 LESSONS = ['W01_signal', 'W02_delivery', 'W03_dance', 'W04_cone_rematch',
-           'W05_marker', 'W06_lift', 'W07_plotter', 'W08_showcase']
+           'W05_marker', 'W06_lift', 'W07_gyro', 'W08_showcase']
 
 
 def norm(text):
@@ -53,11 +53,11 @@ def check():
                           '02_Student/Printouts/W08_Class_Print_Packet.pdf']
             else:
                 files.append(f'02_Student/Printouts/{name}_Team_Sheet.pdf')
-            if name == 'W07_plotter':
-                files += ['04_Python/W07_plotter_starter.py',
-                          '01_Instructor/Class_Preparation/W07_plotter_Build_Guide.md',
-                          '02_Student/Printouts/W07_plotter_Build_Guide.pdf',
-                          '02_Student/Printouts/W07_plotter_Mat.pdf',
+            if name == 'W07_gyro':
+                files += ['04_Python/W07_gyro_starter.py',
+                          '01_Instructor/Class_Preparation/W07_gyro_Build_Guide.md',
+                          '02_Student/Printouts/W07_gyro_Build_Guide.pdf',
+                          '02_Student/Printouts/W07_gyro_Angle_Mat.pdf',
                           '02_Student/Printouts/W07_Class_Print_Packet.pdf']
             if name == 'W06_lift':
                 files += ['02_Student/Printouts/W06_Lift_Full_Size_Field.pdf',
@@ -73,8 +73,8 @@ def check():
                 ast.parse((ROOT/file).read_text(encoding='utf-8-sig'))
         if name == 'W06_lift' and STARTER.read_text(encoding='utf-8') != starter_text(MENTOR.read_text(encoding='utf-8')):
             errors.append('Week 6 starter is out of sync. Run python scripts/build_w06_crane_starter.py.')
-        if name == 'W07_plotter' and plotter.STARTER.read_text(encoding='utf-8') != plotter.starter_text(plotter.MENTOR.read_text(encoding='utf-8')):
-            errors.append('Week 7 starter is out of sync. Run python scripts/build_w07_plotter_starter.py.')
+        if name == 'W07_gyro' and gyro.STARTER.read_text(encoding='utf-8') != gyro.starter_text(gyro.MENTOR.read_text(encoding='utf-8')):
+            errors.append('Week 7 starter is out of sync. Run python scripts/build_w07_gyro_starter.py.')
         with ZipFile(ROOT/f'01_Instructor/Speaker_Notes/{name}_Speaker_Notes.docx') as z:
             body = ET.fromstring(z.read('word/document.xml'))
             paragraphs = [''.join((t.text or '') if t.tag == W+'t' else
