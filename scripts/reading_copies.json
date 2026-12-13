@@ -556,6 +556,15 @@
       "sources": {
         "03_Presentations/W08_showcase.pptx": "973af0e52fdbb3e37064f247f0aee9aaca39a8f7b1f20e9a1efeaa20605d8fe6"
       }
+    },
+    {
+      "output": "01_Instructor/Class_Preparation/W07_gyro_Code_Guide.pdf",
+      "sha256": "565bc980fdb76356b0368589a9c6bf070feeaab44b09d7721ecfa120241a10ad",
+      "sources": {
+        "01_Instructor/Class_Preparation/W07_gyro_Code_Guide.md": "ad1f467990b1a531fecad8163da8ad802b90b12dd6cfd5224b1de7534c52558b",
+        "04_Python/W07_gyro.py": "666a8be5f1ad2ac3b604ce1bf866b7d370ac647888d5502ac5664359cdd765f5",
+        "04_Python/W07_gyro_starter.py": "55dc022f58baca99aa3ceb6aefbca8f188c4ad6239f36008c15f1c79d0b00776"
+      }
     }
   ]
 }

@@ -27,7 +27,7 @@ Support code limits drive to 0–1080 wheel degrees, pivots to -360–360 wheel 
 
 ## Offline checks and local rehearsal
 
-For Week 7 use the [gyro starter](W07_gyro_starter.py), [mentor reference](W07_gyro.py) and [build and calibration guide](../01_Instructor/Class_Preparation/W07_gyro_Build_Guide.md). Copy the verified settings per kit before class.
+For Week 7 use the [gyro starter](W07_gyro_starter.py), [mentor reference](W07_gyro.py) and [build and calibration guide](../01_Instructor/Class_Preparation/W07_gyro_Build_Guide.md). Copy the verified settings per kit before class. See the [instructor code guide](../01_Instructor/Class_Preparation/W07_gyro_Code_Guide.md) for each setting and the calibration sequence.
 
 The package checks Python syntax, loop counts, sensor threshold boundaries, invalid distance readings, movement limits, and stopping on a simulated sensor exception with mock modules. These checks do not emulate motors, sensor noise, battery state, firmware, mounting, geometry, or real floor behavior. Complete the hardware acceptance record in the instructor guide.
 

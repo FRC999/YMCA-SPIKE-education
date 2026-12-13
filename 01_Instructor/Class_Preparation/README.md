@@ -6,7 +6,7 @@ For Session 6, print one [20-page classroom crane packet](../../02_Student/Print
 
 For Session 2, use the [complete teaching-file and packing checklist](W02_delivery_Checklist.md). Print one [14-page class packet](../../02_Student/Printouts/W02_Class_Print_Packet.pdf), single-sided, plus the optional [two-page checklist](W02_delivery_Checklist.pdf). Reuse role cards and hub guides.
 
-For Week 7, print the [23-page gyro packet](../../02_Student/Printouts/W07_Class_Print_Packet.pdf) and use the [build and calibration guide](W07_gyro_Build_Guide.md) for both kits.
+For Week 7, print the [23-page gyro packet](../../02_Student/Printouts/W07_Class_Print_Packet.pdf) and use the [build and calibration guide](W07_gyro_Build_Guide.md) for both kits. The [instructor code guide](W07_gyro_Code_Guide.md) explains the settings and troubleshooting. [Print PDF](W07_gyro_Code_Guide.pdf).
 
 For Week 8, print the [33-page showcase packet](../../02_Student/Printouts/W08_Class_Print_Packet.pdf). Skip pages 2–9 if both Week 7 mats are already assembled.
 
