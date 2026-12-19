@@ -48,10 +48,11 @@ This Markdown file is the preparation record. Follow the [browser editing and cl
 - [x] Prepared the [class packet](02_Student/Printouts/W07_Class_Print_Packet.pdf), [slides](03_Presentations/W07_gyro.pptx), [notes](01_Instructor/Speaker_Notes/W07_gyro_Speaker_Notes.md) and mentor and student projects.
 - [ ] Fit the passive reference sights to both A/B bases. Use the [build and calibration guide](01_Instructor/Class_Preparation/W07_gyro_Build_Guide.md) to record yaw and wheel signs, calibrate the 90° wheel turn, and verify the gyro and route on the real mats.
 
-## Week 8 gyro showcase preparation
+## Week 8 Color Discovery Race preparation
 
-- [x] Prepared the [showcase packet](02_Student/Printouts/W08_Class_Print_Packet.pdf), [slides](03_Presentations/W08_showcase.pptx), and [notes](01_Instructor/Speaker_Notes/W08_showcase_Speaker_Notes.md).
-- [ ] Confirm access to the saved team routes and measured results. Rehearse each saved route on its original kit with the matching sight.
+- [x] Alex reported that Week 7 went well. The last session now uses two teams of six.
+- [x] Prepared the [class packet](02_Student/Printouts/W08_Class_Print_Packet.pdf), [slides](03_Presentations/W08_color_race.pptx), [notes](01_Instructor/Speaker_Notes/W08_color_race_Speaker_Notes.md), [starter](04_Python/W08_color_race_starter.py) and [mentor program](04_Python/W08_color_race.py).
+- [ ] Rehearse both kits on both color fields and verify sensor mounting, printed color IDs, wheel travel cutoff and missing-black stop. Record settings and unplug the motor and sensor leads before class.
 
 ## Current status and decisions
 

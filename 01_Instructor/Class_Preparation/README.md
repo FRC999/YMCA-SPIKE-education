@@ -8,7 +8,7 @@ For Session 2, use the [complete teaching-file and packing checklist](W02_delive
 
 For Week 7, print the [23-page gyro packet](../../02_Student/Printouts/W07_Class_Print_Packet.pdf) and use the [build and calibration guide](W07_gyro_Build_Guide.md) for both kits. The [instructor code guide](W07_gyro_Code_Guide.md) explains the settings and troubleshooting. [Print PDF](W07_gyro_Code_Guide.pdf).
 
-For Week 8, print the [33-page showcase packet](../../02_Student/Printouts/W08_Class_Print_Packet.pdf). Skip pages 2–9 if both Week 7 mats are already assembled.
+For Week 8 print the [29-page color race packet](../../02_Student/Printouts/W08_Class_Print_Packet.pdf) and use the [instructor guide](W08_color_race_Guide.md) to rehearse the color-sensor mounting and both fields.
 
 For the first session on October 27, use the [complete readiness guide](W01_Readiness_Guide.md) ([four-page PDF](W01_Readiness_Guide.pdf)): batteries, charging, software setup, exact print list, packing and arrival checks. The [16-page class packet](../../02_Student/Printouts/W01_Class_Print_Packet.pdf) already includes the required quantities; print ONE copy, single-sided.
 
@@ -25,4 +25,4 @@ Print worksheets single-sided at actual size on US Letter. PDF files open on Git
 | 5 | [Stop at the delivery strip](W05_sensor_mission_Guide.md) | [Setup checklist](W05_sensor_mission_Setup_Checklist.pdf) · [Class packet](../../02_Student/Printouts/W05_Class_Print_Packet.pdf) | A tipping tray with an optional automatic release |
 | 6 | [Classroom crane checklist](W06_lift_Checklist.md) | [Setup checklist](W06_lift_Checklist.pdf) · [Class packet](../../02_Student/Printouts/W06_Class_Print_Packet.pdf) | A platform that unloads when it touches down |
 | 7 | [Aim at the beacon](W07_gyro_Checklist.md) | [Checklist](W07_gyro_Checklist.pdf) · [Class packet](../../02_Student/Printouts/W07_Class_Print_Packet.pdf) | A removable aiming sight |
-| 8 | [Robot showcase](W08_showcase_Checklist.md) | [Checklist](W08_showcase_Checklist.pdf) · [Gyro showcase packet](../../02_Student/Printouts/W08_Class_Print_Packet.pdf) | A working exhibit for the showcase |
+| 8 | [Color Discovery Race](W08_color_race_Checklist.md) | [Checklist](W08_color_race_Checklist.pdf) · [Packet](../../02_Student/Printouts/W08_Class_Print_Packet.pdf) | Sensor mount and wiring |

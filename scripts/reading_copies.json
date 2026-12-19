@@ -131,9 +131,9 @@
     },
     {
       "output": "00_Start_Here/Program_Proposal_and_Resources.pdf",
-      "sha256": "b0b273bf8f368ea5e820df7cec1863470d6128aa3c0f47c740a4b6e0810453f9",
+      "sha256": "849746f28fa68f507938c1af8dbabf23c46fd3b90f19e4a24a90c673b26ff123",
       "sources": {
-        "00_Start_Here/Program_Proposal_and_Resources.docx": "a88bd4e1bb4d4e7f41e98e516ee8f04b29c95de3cf38b94c4c924cede195acd7"
+        "00_Start_Here/Program_Proposal_and_Resources.docx": "c0ce630b5ba544b3e024f00eeee096da14a47f2ecf1d13ada5c66ff4fa1d222d"
       }
     },
     {
@@ -164,9 +164,9 @@
     },
     {
       "output": "01_Instructor/Instructor_and_Mentor_Guide.pdf",
-      "sha256": "7933f8a39c40d2964f373b95cab33bec70cf49a774bd84c4455f21e7cf8f0511",
+      "sha256": "591be2372e095c0d5a62c48554af37712e6139e10eb55dee40320c9634a5fb3e",
       "sources": {
-        "01_Instructor/Instructor_and_Mentor_Guide.docx": "95b21de6456050b9aff7e3afa107d80d09574fbb6494cf793d65079d6333cd2a",
+        "01_Instructor/Instructor_and_Mentor_Guide.docx": "f13e759b4b30834e0e49fa9cc65754a17ad2aff498db6ff97dfa945cc0ece3ae",
         "04_Python/W06_crane_starter.py": "f001815028b90bbe0a5132d7058a3e8e848cb70b9f216bcf45f61d2daf22dc11"
       }
     },
@@ -179,16 +179,16 @@
     },
     {
       "output": "02_Student/Printouts/Final_Check.pdf",
-      "sha256": "8ce80ac54d20f947737193de35b69a2a3acca891ba4f26a378ec4351d803a7ec",
+      "sha256": "e8360532f18cb49dbde27dad5c9826f2a82fda9a4caeb1a4f25a7974f4c248cf",
       "sources": {
-        "02_Student/Student_Workbook.docx": "439bd2ee6c40491de41cef93729918eb97eb58f305408ab8170112e0053f00c0"
+        "02_Student/Student_Workbook.docx": "54be815a835a47fb09dd5becffbb6e9820c5d6eb99c094281d186c91ec3e0e07"
       }
     },
     {
       "output": "02_Student/Printouts/Role_Cards.pdf",
       "sha256": "646363c5a279711fd4552bceced6dbbc2566e8b98ca18064decaee54314ba9f1",
       "sources": {
-        "01_Instructor/Grouping_and_Roles.md": "8be4c1319107f5589240b4bf95358b7f1d166c1844f23732671fe685665d799e"
+        "01_Instructor/Grouping_and_Roles.md": "8f70e0d1ca35b2e8746f68560254954fbd3c0226d8fa8a027544ceb8d23c6956"
       }
     },
     {
@@ -202,7 +202,7 @@
       "output": "02_Student/Printouts/W01_signal_Team_Sheet.pdf",
       "sha256": "ac009db1d090ade93c5ab5c03fd2c51d2c6cea1193b93f1020eac1d4c813df71",
       "sources": {
-        "02_Student/Student_Workbook.docx": "439bd2ee6c40491de41cef93729918eb97eb58f305408ab8170112e0053f00c0"
+        "02_Student/Student_Workbook.docx": "54be815a835a47fb09dd5becffbb6e9820c5d6eb99c094281d186c91ec3e0e07"
       }
     },
     {
@@ -216,7 +216,7 @@
       "output": "02_Student/Printouts/W02_delivery_Team_Sheet.pdf",
       "sha256": "15a0b5cadf327e901404b3cfd2b5fd54579ab8e8f13e158e56f567123bdf0b99",
       "sources": {
-        "02_Student/Student_Workbook.docx": "439bd2ee6c40491de41cef93729918eb97eb58f305408ab8170112e0053f00c0"
+        "02_Student/Student_Workbook.docx": "54be815a835a47fb09dd5becffbb6e9820c5d6eb99c094281d186c91ec3e0e07"
       }
     },
     {
@@ -231,14 +231,14 @@
       "output": "02_Student/Printouts/W03_dance_Team_Sheet.pdf",
       "sha256": "0444c4cac8e97cf916021550fb741c5b19af82f725bf496a3db90a063db11c4b",
       "sources": {
-        "02_Student/Student_Workbook.docx": "439bd2ee6c40491de41cef93729918eb97eb58f305408ab8170112e0053f00c0"
+        "02_Student/Student_Workbook.docx": "54be815a835a47fb09dd5becffbb6e9820c5d6eb99c094281d186c91ec3e0e07"
       }
     },
     {
       "output": "02_Student/Student_Workbook.pdf",
-      "sha256": "921594f941c0f5ec5655cc370342747307c95790ba06f96b90c9d78b5ff4daec",
+      "sha256": "3d7259dcb269dce725baa25734bed69b14ca7bdee9ad64b25dc52ba3385348c7",
       "sources": {
-        "02_Student/Student_Workbook.docx": "439bd2ee6c40491de41cef93729918eb97eb58f305408ab8170112e0053f00c0",
+        "02_Student/Student_Workbook.docx": "54be815a835a47fb09dd5becffbb6e9820c5d6eb99c094281d186c91ec3e0e07",
         "04_Python/W06_crane_starter.py": "f001815028b90bbe0a5132d7058a3e8e848cb70b9f216bcf45f61d2daf22dc11"
       }
     },
@@ -251,10 +251,10 @@
     },
     {
       "output": "03_Presentations/00_Program_Proposal.pdf",
-      "sha256": "ec85406de73f5b43e574a7ecd53f488d06d9c8cec25bf84a49905e1b6c51e6b4",
+      "sha256": "fca7d5d6ba45f79b2800bb271ef502814fa414c06150a9ada8f2457cb24461a0",
       "sources": {
-        "03_Presentations/00_Program_Proposal.pptx": "20bb04a0fa42366d761e1a29db01152d30b2942a433505512120960f9f059077",
-        "00_Start_Here/Program_Proposal_and_Resources.docx": "a88bd4e1bb4d4e7f41e98e516ee8f04b29c95de3cf38b94c4c924cede195acd7"
+        "03_Presentations/00_Program_Proposal.pptx": "f0575d0227eac5d5d16b056d354f917ab5f87197c0cdf9f75a86542c60b0ee18",
+        "00_Start_Here/Program_Proposal_and_Resources.docx": "c0ce630b5ba544b3e024f00eeee096da14a47f2ecf1d13ada5c66ff4fa1d222d"
       }
     },
     {
@@ -438,22 +438,22 @@
       "sha256": "eecd7e4d8e960a2dc07f8aa59d8535503c7b804f69472a02c9cdabac1dfb456f",
       "sources": {
         "01_Instructor/Class_Preparation/W07_gyro_Build_Guide.md": "4f1f63512ce10762410dd9f0bb7159c3743683756a183fe33b45ea946eed445b",
-        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80"
+        "scripts/build_w07_gyro_prints.py": "91bc6b56251f880537b2730238b37a1d7d9e60a66486955eb022c9c1052393d1"
       }
     },
     {
       "output": "02_Student/Printouts/W07_gyro_Angle_Mat.pdf",
       "sha256": "7263dfc3e5acb35245227e6c9f9ffe2135de40ca2b4de22a557e17bbcbd14996",
       "sources": {
-        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80"
+        "scripts/build_w07_gyro_prints.py": "91bc6b56251f880537b2730238b37a1d7d9e60a66486955eb022c9c1052393d1"
       }
     },
     {
       "output": "01_Instructor/Class_Preparation/W07_gyro_Checklist.pdf",
-      "sha256": "c451ba6ec69dc17121204fd67fea312be427d1a87c19eea884b129d9362b5dc2",
+      "sha256": "bbf4f5b982dfc40a8f2960d5eda21947e17694b175cb03ae58b4e87997a1a7bc",
       "sources": {
-        "01_Instructor/Class_Preparation/W07_gyro_Checklist.md": "9e0cbff03e1305ba0021218081cabd67104e119cf5ba0834027751f258ee2cbb",
-        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80"
+        "01_Instructor/Class_Preparation/W07_gyro_Checklist.md": "7658f3b4374636c29b18951fbc110d7560338bd8b6edf59601c044aa5282498c",
+        "scripts/build_w07_gyro_prints.py": "91bc6b56251f880537b2730238b37a1d7d9e60a66486955eb022c9c1052393d1"
       }
     },
     {
@@ -461,36 +461,36 @@
       "sha256": "2a5786d69654e9e18f9d0e2a4551f8ef743f41275f5ea947bc1eb7f7b8feb677",
       "sources": {
         "02_Student/Printouts/W07_gyro_Build_Card.md": "8acf1b696eaaf4bde643aa68a61856a659272fc9bdb090f774042493c5ebb656",
-        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80"
+        "scripts/build_w07_gyro_prints.py": "91bc6b56251f880537b2730238b37a1d7d9e60a66486955eb022c9c1052393d1"
       }
     },
     {
       "output": "02_Student/Printouts/W07_gyro_Team_Sheet.pdf",
-      "sha256": "5e0bfb6966c48fd1e3be6004c6db9b33b42559444259131278b12e5578019ddb",
+      "sha256": "2818905ed3c387c603cc8de8f0a52eed46e7c0c19ec297c3745c0dbade44d054",
       "sources": {
-        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80"
+        "scripts/build_w07_gyro_prints.py": "91bc6b56251f880537b2730238b37a1d7d9e60a66486955eb022c9c1052393d1"
       }
     },
     {
       "output": "02_Student/Printouts/W07_Class_Print_Packet.pdf",
-      "sha256": "0cf2549331a09b8dd98190ba08655debfa57a74121b05bafb510ed035754638f",
+      "sha256": "d437d6ccd84ed70eb1bfbb38ce31f371bca37550fab40d85ac0334a09f2f0eec",
       "sources": {
-        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80",
         "scripts/build_w04_w05_print_packets.py": "a21e93417740d76f21daf000980de3ce4385d2f03075643b4698732bc8c19def",
-        "01_Instructor/Class_Preparation/W07_gyro_Checklist.pdf": "c451ba6ec69dc17121204fd67fea312be427d1a87c19eea884b129d9362b5dc2",
-        "02_Student/Printouts/W07_gyro_Team_Sheet.pdf": "5e0bfb6966c48fd1e3be6004c6db9b33b42559444259131278b12e5578019ddb",
+        "01_Instructor/Class_Preparation/W07_gyro_Checklist.pdf": "bbf4f5b982dfc40a8f2960d5eda21947e17694b175cb03ae58b4e87997a1a7bc",
+        "02_Student/Printouts/W07_gyro_Team_Sheet.pdf": "2818905ed3c387c603cc8de8f0a52eed46e7c0c19ec297c3745c0dbade44d054",
         "02_Student/Printouts/W07_gyro_Build_Card.pdf": "2a5786d69654e9e18f9d0e2a4551f8ef743f41275f5ea947bc1eb7f7b8feb677",
         "02_Student/Printouts/W07_gyro_Angle_Mat.pdf": "7263dfc3e5acb35245227e6c9f9ffe2135de40ca2b4de22a557e17bbcbd14996",
         "02_Student/Printouts/Attendance.pdf": "dfe10f350f50bdeb05d82f212b51053e8d56fc9a738e866b2e4f348ba2189594",
-        "02_Student/Printouts/W07_gyro_Build_Guide.pdf": "eecd7e4d8e960a2dc07f8aa59d8535503c7b804f69472a02c9cdabac1dfb456f"
+        "02_Student/Printouts/W07_gyro_Build_Guide.pdf": "eecd7e4d8e960a2dc07f8aa59d8535503c7b804f69472a02c9cdabac1dfb456f",
+        "scripts/build_w07_gyro_prints.py": "91bc6b56251f880537b2730238b37a1d7d9e60a66486955eb022c9c1052393d1"
       }
     },
     {
       "output": "03_Presentations/W07_gyro.pptx",
-      "sha256": "05ccf6e71e32158158fad13eb52573b02f4873902c16523ae3b053576d836093",
+      "sha256": "18534a9a9ad1247e51be306ddc3e68ab75ff9adceeb1ec0728d0b0e6d8df881d",
       "sources": {
-        "01_Instructor/Speaker_Notes/W07_gyro_Speaker_Notes.docx": "0c81ad5d6ce2945c146660874d7b0c14a88b8f5d0c1fbc92533c7e15865eb6fa",
-        "02_Student/Printouts/W07_Class_Print_Packet.pdf": "0cf2549331a09b8dd98190ba08655debfa57a74121b05bafb510ed035754638f",
+        "01_Instructor/Speaker_Notes/W07_gyro_Speaker_Notes.docx": "86fc7e19ce4931feed7e44118f88007b83dd8e076cd43b2f3e609269806761a4",
+        "02_Student/Printouts/W07_Class_Print_Packet.pdf": "d437d6ccd84ed70eb1bfbb38ce31f371bca37550fab40d85ac0334a09f2f0eec",
         "02_Student/Printouts/W07_gyro_Angle_Mat.pdf": "7263dfc3e5acb35245227e6c9f9ffe2135de40ca2b4de22a557e17bbcbd14996",
         "04_Python/W07_gyro.py": "666a8be5f1ad2ac3b604ce1bf866b7d370ac647888d5502ac5664359cdd765f5",
         "04_Python/W07_gyro_starter.py": "55dc022f58baca99aa3ceb6aefbca8f188c4ad6239f36008c15f1c79d0b00776",
@@ -499,71 +499,114 @@
     },
     {
       "output": "03_Presentations/W07_gyro.pdf",
-      "sha256": "5e6e4e24357a9a2f5bf458225d5ab72a58e612a9ccee5905a5b53d5f2a9507c2",
+      "sha256": "a752418e0f6dc7100c14bf6b45003713152ee71916a427f4c1975054ac2c1b04",
       "sources": {
-        "03_Presentations/W07_gyro.pptx": "05ccf6e71e32158158fad13eb52573b02f4873902c16523ae3b053576d836093"
-      }
-    },
-    {
-      "output": "01_Instructor/Class_Preparation/W08_showcase_Checklist.pdf",
-      "sha256": "cc45b9e2971ffce512c701f467516f87100e853b35305b7fb516136cc56ba19a",
-      "sources": {
-        "01_Instructor/Class_Preparation/W08_showcase_Checklist.md": "a6b72c6bac73404aa3780f92f62d4af7de3f244164064e597c18f7771f9244e9",
-        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80"
-      }
-    },
-    {
-      "output": "02_Student/Printouts/W08_showcase_Build_Card.pdf",
-      "sha256": "e0c84be2b2c5342e3a8dfcf31f777de9de2a720f743413a90e4e71974f4b74b4",
-      "sources": {
-        "02_Student/Printouts/W08_showcase_Build_Card.md": "fbb68802bbf0f1d8d6a9173ca4be167d914605f845a79754a146e7567fc1a102",
-        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80"
-      }
-    },
-    {
-      "output": "02_Student/Printouts/W08_showcase_Team_Sheet.pdf",
-      "sha256": "959c78e569b48fe2f97fb97dd4df4c7c91ae88910bf62f4cffd7b5a5f207875d",
-      "sources": {
-        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80"
-      }
-    },
-    {
-      "output": "02_Student/Printouts/W08_Class_Print_Packet.pdf",
-      "sha256": "69a4c76e34c6d5c98e889bd1960cf94ec0b9bf077b31756bbc1f2a95da54303c",
-      "sources": {
-        "scripts/build_w07_w08_gyro_prints.py": "90ada3dd9b3a1f97ff9c2ca074c6180b029e7bc4a7758d572b3599441343dd80",
-        "scripts/build_w04_w05_print_packets.py": "a21e93417740d76f21daf000980de3ce4385d2f03075643b4698732bc8c19def",
-        "01_Instructor/Class_Preparation/W08_showcase_Checklist.pdf": "cc45b9e2971ffce512c701f467516f87100e853b35305b7fb516136cc56ba19a",
-        "02_Student/Printouts/W08_showcase_Team_Sheet.pdf": "959c78e569b48fe2f97fb97dd4df4c7c91ae88910bf62f4cffd7b5a5f207875d",
-        "02_Student/Printouts/W08_showcase_Build_Card.pdf": "e0c84be2b2c5342e3a8dfcf31f777de9de2a720f743413a90e4e71974f4b74b4",
-        "02_Student/Printouts/W07_gyro_Angle_Mat.pdf": "7263dfc3e5acb35245227e6c9f9ffe2135de40ca2b4de22a557e17bbcbd14996",
-        "02_Student/Printouts/Attendance.pdf": "dfe10f350f50bdeb05d82f212b51053e8d56fc9a738e866b2e4f348ba2189594",
-        "02_Student/Printouts/Final_Check.pdf": "8ce80ac54d20f947737193de35b69a2a3acca891ba4f26a378ec4351d803a7ec"
-      }
-    },
-    {
-      "output": "03_Presentations/W08_showcase.pptx",
-      "sha256": "973af0e52fdbb3e37064f247f0aee9aaca39a8f7b1f20e9a1efeaa20605d8fe6",
-      "sources": {
-        "01_Instructor/Speaker_Notes/W08_showcase_Speaker_Notes.docx": "176d02c3988ed69672f0c218f3f9ed04fab1c4dd83ca51d1cbaa47578c3f9018",
-        "02_Student/Printouts/W08_Class_Print_Packet.pdf": "69a4c76e34c6d5c98e889bd1960cf94ec0b9bf077b31756bbc1f2a95da54303c",
-        "02_Student/Printouts/W07_gyro_Angle_Mat.pdf": "7263dfc3e5acb35245227e6c9f9ffe2135de40ca2b4de22a557e17bbcbd14996"
-      }
-    },
-    {
-      "output": "03_Presentations/W08_showcase.pdf",
-      "sha256": "c14d47cbb172f059a82755bbb1f0174ef504009e4fb096c8cc2f8d229cfb44b3",
-      "sources": {
-        "03_Presentations/W08_showcase.pptx": "973af0e52fdbb3e37064f247f0aee9aaca39a8f7b1f20e9a1efeaa20605d8fe6"
+        "03_Presentations/W07_gyro.pptx": "18534a9a9ad1247e51be306ddc3e68ab75ff9adceeb1ec0728d0b0e6d8df881d"
       }
     },
     {
       "output": "01_Instructor/Class_Preparation/W07_gyro_Code_Guide.pdf",
-      "sha256": "565bc980fdb76356b0368589a9c6bf070feeaab44b09d7721ecfa120241a10ad",
+      "sha256": "b0108b87b207dd3a6a5deeaa095ad0a90c53f2702ff6ba716b45fbfb3296ec99",
       "sources": {
-        "01_Instructor/Class_Preparation/W07_gyro_Code_Guide.md": "ad1f467990b1a531fecad8163da8ad802b90b12dd6cfd5224b1de7534c52558b",
+        "01_Instructor/Class_Preparation/W07_gyro_Code_Guide.md": "fbb9967a19eacfc2ae004125bb5f8df408cbda494e7f896e8d796e3ad675c8f3",
         "04_Python/W07_gyro.py": "666a8be5f1ad2ac3b604ce1bf866b7d370ac647888d5502ac5664359cdd765f5",
         "04_Python/W07_gyro_starter.py": "55dc022f58baca99aa3ceb6aefbca8f188c4ad6239f36008c15f1c79d0b00776"
+      }
+    },
+    {
+      "output": "02_Student/Printouts/W08_Color_Race_Field_A.pdf",
+      "sha256": "e770829f06549f859e9fd9fa533bcbeac21a272b77e223fcfac89f3a30e5d308",
+      "sources": {
+        "scripts/build_w08_color_race_prints.py": "0c852c0e304c28ca167a2c7ac15899ce0a0abe991e1ac2fb1092ef0895e99d05",
+        "scripts/build_w07_gyro_prints.py": "91bc6b56251f880537b2730238b37a1d7d9e60a66486955eb022c9c1052393d1"
+      }
+    },
+    {
+      "output": "02_Student/Printouts/W08_Color_Race_Field_B.pdf",
+      "sha256": "5d47da0a185b59f7073d9624c310a3a6da3357ab6d71a93bdeba46f318e16791",
+      "sources": {
+        "scripts/build_w08_color_race_prints.py": "0c852c0e304c28ca167a2c7ac15899ce0a0abe991e1ac2fb1092ef0895e99d05",
+        "scripts/build_w07_gyro_prints.py": "91bc6b56251f880537b2730238b37a1d7d9e60a66486955eb022c9c1052393d1"
+      }
+    },
+    {
+      "output": "02_Student/Printouts/W08_color_race_Team_Sheet.pdf",
+      "sha256": "8303337086ba82101ccdeec27fa441a7e3026282804f802b371d6d1681784f91",
+      "sources": {
+        "02_Student/Printouts/W08_color_race_Team_Sheet.md": "e8aedac6f60eedb0a7fa90dbe69dce7e0c5fc21d9c089d918b5578a9dedda31b",
+        "scripts/build_w08_color_race_prints.py": "0c852c0e304c28ca167a2c7ac15899ce0a0abe991e1ac2fb1092ef0895e99d05",
+        "scripts/build_w07_gyro_prints.py": "91bc6b56251f880537b2730238b37a1d7d9e60a66486955eb022c9c1052393d1"
+      }
+    },
+    {
+      "output": "02_Student/Printouts/W08_color_race_Build_Card.pdf",
+      "sha256": "d9605e543105cdd0f77f5a0de148ec77e29504541dfbd35990318c57072b21ef",
+      "sources": {
+        "02_Student/Printouts/W08_color_race_Build_Card.md": "c80c604c7903f2046cb4640d81dfc7a09f620f5d4d3f54304e5ffd2f950eb785",
+        "scripts/build_w08_color_race_prints.py": "0c852c0e304c28ca167a2c7ac15899ce0a0abe991e1ac2fb1092ef0895e99d05",
+        "scripts/build_w07_gyro_prints.py": "91bc6b56251f880537b2730238b37a1d7d9e60a66486955eb022c9c1052393d1"
+      }
+    },
+    {
+      "output": "01_Instructor/Class_Preparation/W08_color_race_Checklist.pdf",
+      "sha256": "b7d7fdefe9ef9d7b2291a7c50e0ac2250c5460b8b9d714dfa0e448ceed582bae",
+      "sources": {
+        "01_Instructor/Class_Preparation/W08_color_race_Checklist.md": "c04d1a0699ef4d2845fc1d06b1a09bbce1419aabb8c2dbee1731df587ef9f140",
+        "scripts/build_w08_color_race_prints.py": "0c852c0e304c28ca167a2c7ac15899ce0a0abe991e1ac2fb1092ef0895e99d05",
+        "scripts/build_w07_gyro_prints.py": "91bc6b56251f880537b2730238b37a1d7d9e60a66486955eb022c9c1052393d1"
+      }
+    },
+    {
+      "output": "02_Student/Printouts/W08_color_race_Guide.pdf",
+      "sha256": "7ee73e44dbfa6631e5cc92c5a2d84a393dbc42c9f54c4b9a1e1421f7bd51753f",
+      "sources": {
+        "01_Instructor/Class_Preparation/W08_color_race_Guide.md": "16b32ce213393f938bccfd107b10ecd2e450d083b62b4e720d99d7e0c72b8e46",
+        "scripts/build_w08_color_race_prints.py": "0c852c0e304c28ca167a2c7ac15899ce0a0abe991e1ac2fb1092ef0895e99d05",
+        "scripts/build_w07_gyro_prints.py": "91bc6b56251f880537b2730238b37a1d7d9e60a66486955eb022c9c1052393d1",
+        "04_Python/W08_color_race.py": "00da40f44d9875d3357b94d3886f85b7970b55710d4a44f295efd52a95167b30",
+        "04_Python/W08_color_race_starter.py": "44834286963c653cdb85147a7239c1f743832f4d3b89412bee834181a34c5921"
+      }
+    },
+    {
+      "output": "02_Student/Printouts/W08_color_race_Results.pdf",
+      "sha256": "97bbcacade440b5fbe17d112d7ae31f06e5055b6c8bd0a6fd93f8799dfed361f",
+      "sources": {
+        "scripts/build_w08_color_race_prints.py": "0c852c0e304c28ca167a2c7ac15899ce0a0abe991e1ac2fb1092ef0895e99d05",
+        "scripts/build_w07_gyro_prints.py": "91bc6b56251f880537b2730238b37a1d7d9e60a66486955eb022c9c1052393d1"
+      }
+    },
+    {
+      "output": "02_Student/Printouts/W08_Class_Print_Packet.pdf",
+      "sha256": "64815a1e489b66b4d7bccd8e6738f1455211eb9b6660e412adeea4dbb2f6cadc",
+      "sources": {
+        "scripts/build_w08_color_race_prints.py": "0c852c0e304c28ca167a2c7ac15899ce0a0abe991e1ac2fb1092ef0895e99d05",
+        "scripts/build_w07_gyro_prints.py": "91bc6b56251f880537b2730238b37a1d7d9e60a66486955eb022c9c1052393d1",
+        "scripts/build_w04_w05_print_packets.py": "a21e93417740d76f21daf000980de3ce4385d2f03075643b4698732bc8c19def",
+        "01_Instructor/Class_Preparation/W08_color_race_Checklist.pdf": "b7d7fdefe9ef9d7b2291a7c50e0ac2250c5460b8b9d714dfa0e448ceed582bae",
+        "02_Student/Printouts/W08_color_race_Guide.pdf": "7ee73e44dbfa6631e5cc92c5a2d84a393dbc42c9f54c4b9a1e1421f7bd51753f",
+        "02_Student/Printouts/W08_Color_Race_Field_A.pdf": "e770829f06549f859e9fd9fa533bcbeac21a272b77e223fcfac89f3a30e5d308",
+        "02_Student/Printouts/W08_Color_Race_Field_B.pdf": "5d47da0a185b59f7073d9624c310a3a6da3357ab6d71a93bdeba46f318e16791",
+        "02_Student/Printouts/W08_color_race_Team_Sheet.pdf": "8303337086ba82101ccdeec27fa441a7e3026282804f802b371d6d1681784f91",
+        "02_Student/Printouts/W08_color_race_Build_Card.pdf": "d9605e543105cdd0f77f5a0de148ec77e29504541dfbd35990318c57072b21ef",
+        "02_Student/Printouts/W08_color_race_Results.pdf": "97bbcacade440b5fbe17d112d7ae31f06e5055b6c8bd0a6fd93f8799dfed361f",
+        "02_Student/Printouts/Attendance.pdf": "dfe10f350f50bdeb05d82f212b51053e8d56fc9a738e866b2e4f348ba2189594"
+      }
+    },
+    {
+      "output": "03_Presentations/W08_color_race.pptx",
+      "sha256": "374a7a4a8108beb55380bee4c8605413455735fa41443331a3a4be85f60f8e0f",
+      "sources": {
+        "01_Instructor/Speaker_Notes/W08_color_race_Speaker_Notes.docx": "631e836c08e62803729040ba79035b97912759f2fd544625c96c1a384cc87c8a",
+        "02_Student/Printouts/W08_Class_Print_Packet.pdf": "64815a1e489b66b4d7bccd8e6738f1455211eb9b6660e412adeea4dbb2f6cadc",
+        "04_Python/W08_color_race.py": "00da40f44d9875d3357b94d3886f85b7970b55710d4a44f295efd52a95167b30",
+        "04_Python/W08_color_race_starter.py": "44834286963c653cdb85147a7239c1f743832f4d3b89412bee834181a34c5921"
+      }
+    },
+    {
+      "output": "03_Presentations/W08_color_race.pdf",
+      "sha256": "e9c96218dbee19beefe8d8be379fb332ce22c2e5ed288e5c2a09b934a8033874",
+      "sources": {
+        "03_Presentations/W08_color_race.pptx": "374a7a4a8108beb55380bee4c8605413455735fa41443331a3a4be85f60f8e0f"
       }
     }
   ]

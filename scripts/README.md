@@ -17,4 +17,6 @@ For the Week 6 SPIKE projects, run `python scripts/build_w06_crane_starter.py` a
 ## Weeks 7 and 8
 
 Run `python scripts/build_w07_gyro_starter.py` after editing the [mentor project](../04_Python/W07_gyro.py).
-Run `python scripts/build_w07_w08_gyro_prints.py` for the [gyro guide](../02_Student/Printouts/W07_gyro_Build_Guide.pdf), [mat](../02_Student/Printouts/W07_gyro_Angle_Mat.pdf), [Week 7 packet](../02_Student/Printouts/W07_Class_Print_Packet.pdf) and [Week 8 packet](../02_Student/Printouts/W08_Class_Print_Packet.pdf).
+Run `python scripts/build_w07_gyro_prints.py` for the [gyro guide](../02_Student/Printouts/W07_gyro_Build_Guide.pdf), [mat](../02_Student/Printouts/W07_gyro_Angle_Mat.pdf) and [Week 7 packet](../02_Student/Printouts/W07_Class_Print_Packet.pdf).
+
+Run `python scripts/build_w08_color_race_starter.py` after editing [Week 8 mentor code](../04_Python/W08_color_race.py). Run `python scripts/build_w08_color_race_prints.py` for [field A](../02_Student/Printouts/W08_Color_Race_Field_A.pdf), [field B](../02_Student/Printouts/W08_Color_Race_Field_B.pdf) and the [Week 8 packet](../02_Student/Printouts/W08_Class_Print_Packet.pdf).

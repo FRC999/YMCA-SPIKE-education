@@ -10,12 +10,13 @@ from zipfile import ZipFile
 
 from build_w06_crane_starter import MENTOR, STARTER, starter_text
 import build_w07_gyro_starter as gyro
+import build_w08_color_race_starter as race
 
 ROOT = Path(__file__).resolve().parents[1]
 W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
 A = '{http://schemas.openxmlformats.org/drawingml/2006/main}'
 LESSONS = ['W01_signal', 'W02_delivery', 'W03_dance', 'W04_cone_rematch',
-           'W05_marker', 'W06_lift', 'W07_gyro', 'W08_showcase']
+           'W05_marker', 'W06_lift', 'W07_gyro', 'W08_color_race']
 
 
 def norm(text):
@@ -28,9 +29,8 @@ def check():
         files = [f'03_Presentations/{name}.{ext}' for ext in ('pptx', 'pdf')]
         files += [f'01_Instructor/Speaker_Notes/{name}_Speaker_Notes.{ext}'
                   for ext in ('docx', 'md')]
-        if name != 'W08_showcase':
-            program = 'W06_crane' if name == 'W06_lift' else name
-            files.append(f'04_Python/{program}.py')
+        program = 'W06_crane' if name == 'W06_lift' else name
+        files.append(f'04_Python/{program}.py')
         if name == 'W04_cone_rematch':
             files += ['02_Student/Printouts/W04_Cone_Rematch.pdf',
                       '02_Student/Printouts/W04_Cone_Rematch_Full_Size_Field.pdf',
@@ -48,9 +48,15 @@ def check():
                       f'02_Student/Printouts/{name}_Build_Card.pdf']
             files += [f'01_Instructor/Class_Preparation/{name}_Checklist.{ext}'
                       for ext in ('md', 'pdf')]
-            if name == 'W08_showcase':
-                files += ['02_Student/Printouts/W08_showcase_Team_Sheet.pdf',
-                          '02_Student/Printouts/W08_Class_Print_Packet.pdf']
+            if name == 'W08_color_race':
+                files += ['02_Student/Printouts/W08_color_race_Team_Sheet.pdf',
+                          '02_Student/Printouts/W08_Class_Print_Packet.pdf',
+                          '04_Python/W08_color_race_starter.py',
+                          '02_Student/Printouts/W08_Color_Race_Field_A.pdf',
+                          '02_Student/Printouts/W08_Color_Race_Field_B.pdf',
+                          '02_Student/Printouts/W08_color_race_Guide.pdf',
+                          '01_Instructor/Class_Preparation/W08_color_race_Guide.md',
+                          '02_Student/Printouts/W08_color_race_Results.pdf']
             else:
                 files.append(f'02_Student/Printouts/{name}_Team_Sheet.pdf')
             if name == 'W07_gyro':
@@ -75,6 +81,8 @@ def check():
             errors.append('Week 6 starter is out of sync. Run python scripts/build_w06_crane_starter.py.')
         if name == 'W07_gyro' and gyro.STARTER.read_text(encoding='utf-8') != gyro.starter_text(gyro.MENTOR.read_text(encoding='utf-8')):
             errors.append('Week 7 starter is out of sync. Run python scripts/build_w07_gyro_starter.py.')
+        if name == 'W08_color_race' and race.STARTER.read_text(encoding='utf-8') != race.starter_text(race.MENTOR.read_text(encoding='utf-8')):
+            errors.append('Week 8 starter is out of sync. Run python scripts/build_w08_color_race_starter.py.')
         with ZipFile(ROOT/f'01_Instructor/Speaker_Notes/{name}_Speaker_Notes.docx') as z:
             body = ET.fromstring(z.read('word/document.xml'))
             paragraphs = [''.join((t.text or '') if t.tag == W+'t' else

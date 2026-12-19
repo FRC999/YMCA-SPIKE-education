@@ -9,4 +9,4 @@ Print four cards for the current week, one per team. Teams build and hand-test a
 - Week 5: [A tipping tray that unloads a cube](Printouts/W05_Sensor_Mission.pdf)
 - Week 6: [Sketch two ways to unload](Printouts/W06_crane_Build_Card.md) · [Build card PDF](Printouts/W06_lift_Build_Card.pdf) · [Programming starter](../04_Python/W06_crane_starter.py) · [Test sheet](Printouts/W06_lift_Team_Sheet.pdf)
 - Week 7: [A removable aiming sight](Printouts/W07_gyro_Build_Card.md) · [Print PDF](Printouts/W07_gyro_Build_Card.pdf)
-- Week 8: [A working exhibit for the showcase](Printouts/W08_showcase_Build_Card.md) · [Print PDF](Printouts/W08_showcase_Build_Card.pdf)
+- Week 8: [Sensor mounting and wiring](Printouts/W08_color_race_Build_Card.md) · [Print PDF](Printouts/W08_color_race_Build_Card.pdf)

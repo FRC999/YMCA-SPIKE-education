@@ -15,7 +15,7 @@ Open a PDF to read the slides directly on GitHub. Download the PPTX for an edita
 | Week 5 Stop at the delivery strip | [PDF](W05_marker.pdf) | [PowerPoint](W05_marker.pptx) |
 | Week 6 Lift and unload a cube | [PDF](W06_lift.pdf) | [PowerPoint](W06_lift.pptx) |
 | Week 7 Aim at the beacon | [PDF](W07_gyro.pdf) | [PowerPoint](W07_gyro.pptx) |
-| Week 8 Robot showcase | [PDF](W08_showcase.pdf) | [PowerPoint](W08_showcase.pptx) |
+| Week 8 Color Discovery Race | [PDF](W08_color_race.pdf) | [PowerPoint](W08_color_race.pptx) |
 
 Use the [Week 7 packet](../02_Student/Printouts/W07_Class_Print_Packet.pdf) to prepare the two basic SparkBots. Slide 2 compares wheel turns and gyro feedback and slide 3 covers dictionaries. [Week 7 notes](../01_Instructor/Speaker_Notes/W07_gyro_Speaker_Notes.md) are embedded.
 
@@ -23,6 +23,6 @@ Week 5 slides 4–5 show the station swap, tipping tray and optional automatic u
 
 Week 6 slides 2 and 3 teach the 3:1 calculation for 10 cm and 1 m. Slide 4 asks teams to sketch two releases. Slides 5 and 6 show what students write in `student_delivery` and how to test with and without the strip. The [Week 6 class packet](../02_Student/Printouts/W06_Class_Print_Packet.pdf) includes both lanes, strips and test sheets.
 
-Week 8 restores the saved heading route, rehearses the measured aim and uses the four-minute schedule on slide 4. [Packet](../02_Student/Printouts/W08_Class_Print_Packet.pdf) · [Speaker notes](../01_Instructor/Speaker_Notes/W08_showcase_Speaker_Notes.md).
+Week 8 introduces sets, student port configuration, sensor calibration and two race rounds. [Packet](../02_Student/Printouts/W08_Class_Print_Packet.pdf) · [Speaker notes](../01_Instructor/Speaker_Notes/W08_color_race_Speaker_Notes.md).
 
 Week 2 has 15 slides: brief recap, motor illustration, wheel degrees, rolling/circumference and both conversion directions; code/prediction is slide 9. Slides 11–12 detail programming and the cart build. Slide 14 is an optional combined book-parking challenge inside the existing retest time. Week 3 has seven slides: slide 5 gives the build and actual mounting steps, and slide 6 tests the attached pusher during the dance moves and turns. Other weekly decks have six slides. [Speaker notes](../01_Instructor/Speaker_Notes/README.md) and [print-and-bring checklists](../01_Instructor/Class_Preparation/README.md).

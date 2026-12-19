@@ -1,6 +1,6 @@
 # Groups and jobs for 12 children
 
-Use four teams of three for grades 5–6. Two teams work with the robots while two teams work at separate, supervised building tables. **A navigator is a job on a robot team, not the building station.** Children change jobs; nobody spends the whole session watching or writing.
+Use four teams of three for grades 5–6 in Weeks 1–7. Combine the two groups on each kit into one team of six for the final race. Two teams work with the robots while two teams work at separate, supervised building tables. **A navigator is a job on a robot team, not the building station.** Children change jobs; nobody spends the whole session watching or writing.
 
 ## Team assignments
 
@@ -71,9 +71,9 @@ Bring all four available laptops. Keep two connected to the robots. Use the othe
 
 Place building tables away from the driving lanes and facing their own materials. Each has its own parts, example, timer and mentor. Give a visible finish test and a small extension. If children stop doing anything useful for two minutes, shorten the directions, offer two design choices or introduce the hand test. Do not solve disengagement by assigning more writing.
 
-## Showcase exception
+## Week 8 capstone exception
 
-Week 8 uses its own schedule: 0–7 individual final check; 7–12 briefing and prediction; 12–24 two six-minute robot rehearsals per pod while the other team finishes its exhibit; 24–28 setup; 28–44 four four-minute demonstrations; 44–50 celebrate designs and evidence; 50–54 reflection; 54–60 cleanup. During a six-minute rehearsal, each child drives for one two-minute phase. Each child also has a speaking or showing part in the demonstration.
+Week 8 uses two teams of six for the full hour. T1/T2 form Team 1 on Kit A and T3/T4 form Team 2 on Kit B. Within each team, assign a mechanical pair, a wiring pair and a programming pair. At 5–25 build and code together, 25–40 integrate and test, 40–45 tune, 45–55 run two official rounds with a field swap, and 55–60 share results and pack. Each child contributes to integration and explains one real choice.
 
 ## One-minute mentor check after class
 

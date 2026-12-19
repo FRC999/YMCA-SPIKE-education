@@ -16,11 +16,11 @@ December 6: Alex assembled the classroom crane with a 12T motor gear, black 36T 
 
 The [Week 6 packet](02_Student/Printouts/W06_Class_Print_Packet.pdf) and [slides](03_Presentations/W06_lift.pptx) use `W06_crane.py` for mentor rehearsal and demonstration. At 3:1, the nominal 5.6 mm barrel predicts 6,139 motor degrees for 10 cm and 61,388 for 1 m. Teams test `route`, complete `student_delivery` in the [student starter](04_Python/W06_crane_starter.py), and test `deliver` empty with the strip present and removed before trying their build with a foam cube. Full-length motion remains to be checked on the actual crane.
 
-## Week 7 gyro aiming and Week 8 showcase
+## Week 7 gyro aiming and Week 8 Color Discovery Race
 
-Alex approved using the basic SparkBots for named headings and gyro feedback, with two concurrent 15-minute rotations. Students build a passive two-pin aiming sight and write a station dictionary and route loop. The [Week 7 packet](02_Student/Printouts/W07_Class_Print_Packet.pdf) provides two mats. The [build guide](01_Instructor/Class_Preparation/W07_gyro_Build_Guide.md) records the required hardware rehearsal. Physical fit and turn results are pending.
+Alex approved using the basic SparkBots for named headings and gyro feedback, with two concurrent 15-minute rotations. Students build a passive two-pin aiming sight and write a station dictionary and route loop. The [Week 7 packet](02_Student/Printouts/W07_Class_Print_Packet.pdf) provides two mats. The [build guide](01_Instructor/Class_Preparation/W07_gyro_Build_Guide.md) records the required hardware rehearsal. Alex reported that Week 7 went well. Individual calibration values and results were not supplied.
 
-Week 8 reuses both mats, the saved programs, sights and earlier heading records. The [showcase packet](02_Student/Printouts/W08_Class_Print_Packet.pdf) includes replacement mats and the four-minute schedule.
+Alex approved a capstone for two teams of six using disconnected motor leads and a loose color sensor on each basic SparkBot. Teams build, wire and complete the ports and set-based color logic. The [29-page race packet](02_Student/Printouts/W08_Class_Print_Packet.pdf) includes two different 24 × 160 cm fields. Each team runs both. Hardware fit and race rehearsal are pending.
 
 ## Current Week 3 attachment revision
 
@@ -49,11 +49,11 @@ The curriculum was originally prepared as a proposal and Alex reported it accept
 ## Accepted course design
 
 - Eight weekly sessions, one hour each, using two existing SPIKE Prime kits.
-- Confirmed October 25: 12 children in four teams of three, two teams per kit, 4–6 student instructors and an adult lead. Four laptops are available; bring two for robot control and two for build references. Dates and local assignments remain open.
+- Confirmed October 25: 12 children in four teams of three in Weeks 1–7 and two teams of six in Week 8, 4–6 student instructors and an adult lead. Four laptops are available; bring two for robot control and two for build references. Dates and local assignments remain open.
 - Alex confirmed the first class is October 27, 2026 ("today"). The original proposal's October 21 start is superseded; later dates remain unconfirmed. Use the [complete readiness guide](01_Instructor/Class_Preparation/W01_Readiness_Guide.md) and its four-page PDF; the linked 16-page class packet contains exact copy quantities.
 - Start with scaffolded real Python in SPIKE App 3. Students edit a small `student_recipe` in a complete supplied program. This is not drag-and-drop Python, desktop Python, Pybricks, or the older `from spike import PrimeHub` API. A mentor-tested Word Blocks fallback can preserve the learning goal.
-- Weeks cover signals and sequence, delivery and calibration, dance and loops, the cone rematch, distance and dark-marker sensing, the geared lift and function return values, dictionary-controlled gyro aiming, and the showcase.
-- Week 7 teams program and build in parallel for two 15-minute rotations, then aim using the team's sight. Save the tested route and measured heading for Week 8.
+- Weeks cover signals and sequence, delivery and calibration, dance and loops, the cone rematch, distance and dark-marker sensing, the geared lift and function return values, dictionary-controlled gyro aiming, and the final color race with sets.
+- Week 7 teams program and build in parallel for two 15-minute rotations, then aim using the team's sight. Save the tested route and measured heading as evidence.
 - Keep both official practice driving bases assembled. Use the same base throughout the course; students build removable attachments or course models every week.
 
 ## Hardware and programming decisions
@@ -80,13 +80,13 @@ Both SPIKE bases should be assembled and tested before children arrive. The offi
 
 Use `03_Presentations/W01_signal.pptx` as the Week 1 deck with embedded notes and `01_Instructor/Speaker_Notes/W01_signal_Speaker_Notes.md` as its browser-readable companion. Read the slide PDF directly on GitHub.
 
-The hour is 0–5 welcome and introductions; 5–10 demonstration (about three minutes EV3 and two SPIKE); 10–14 combined code/prediction; 14–26 first robot/build rotation; 26–38 switch; 38–44 T1/T3 retest; 44–50 T2/T4 retest; 50–54 reflection; 54–60 save/reset. Rotate three jobs every four minutes in the initial turns and every two in retests. There is no opening quiz, ability rating or repeated prior-experience survey. Mentors notice support needs during coached activities. Week 8 has its own showcase schedule.
+The hour is 0–5 welcome and introductions; 5–10 demonstration (about three minutes EV3 and two SPIKE); 10–14 combined code/prediction; 14–26 first robot/build rotation; 26–38 switch; 38–44 T1/T3 retest; 44–50 T2/T4 retest; 50–54 reflection; 54–60 save/reset. Rotate three jobs every four minutes in the initial turns and every two in retests. There is no opening quiz, ability rating or repeated prior-experience survey. Mentors notice support needs during coached activities. Week 8 has its own capstone schedule.
 
 The slide prompt “move the last line to the top” differs from the paper task “swap first and last.” Keep the intended operation clear. For the original signal/pause/drive recipe, the former gives drive/signal/pause; the latter gives drive/pause/signal.
 
 ## Separate class notes and prep checklist
 
-All eight classes now have separate detailed DOCX and generated Markdown speaker notes in [01_Instructor/Speaker_Notes](01_Instructor/Speaker_Notes/README.md), with one preparation page and one page per slide. Notes follow 15 slides for Week 2, seven for Week 3 and six for the other core lessons, with revised teams, roles and build activities. Week 8 has its own assessment/rehearsal/showcase schedule. Future edits must keep affected documents, slides, programs and reading copies aligned.
+All eight classes now have separate detailed DOCX and generated Markdown speaker notes in [01_Instructor/Speaker_Notes](01_Instructor/Speaker_Notes/README.md), with one preparation page and one page per slide. Notes follow 15 slides for Week 2, seven for Week 3 and six for the other core lessons, with revised teams, roles and build activities. Week 8 has its own capstone schedule. Future edits must keep affected documents, slides, programs and reading copies aligned.
 
 Alex initially requested clickable prep checkmarks. On October 25 he clarified a preference for Markdown and questioned the need for local HTML or cloning on teaching PCs. The local HTML checkbox editor and duplicate HTML references were retired. [SESSION_PREP.md](SESSION_PREP.md) remains the sole preparation record, with every existing checkbox and result preserved. Authorized collaborators can edit `[ ]`/`[x]` directly on GitHub; [instructions](CHECKLIST_INSTRUCTIONS.md) explain the workflow. Teaching PCs read GitHub and download the needed class files; cloning is optional for curriculum maintenance with Codex.
 

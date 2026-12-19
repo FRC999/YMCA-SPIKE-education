@@ -87,6 +87,6 @@ Center the drive axle on the mat pivot, face HOME and keep the robot still as ea
 
 The gyro helper stops if a short move changes the heading more than 2° in the opposite direction, if a heading beyond 115° would require another correction, or if the move limit is exhausted while outside tolerance. After a fault, start a fresh run from HOME. It also brakes when the program exits a powered run.
 
-**For Week 8.** Reopen the saved route with its assigned kit and sight. Keep the class target values in the dictionary and preserve the tested kit settings. Rehearse from HOME on the actual mat. Bring the earlier measured result for the team to explain.
+**Save the evidence.** Keep the class target values in the dictionary, the tested kit settings, and the measured heading results.
 
 [SPIKE App 3 motion sensor reference](https://tuftsceeo.github.io/SPIKEPythonDocs/SPIKE3.html#motion_sensor)

@@ -1,4 +1,4 @@
-"""Export both print-once gyro packets and their Letter components."""
+"""Export Week 7 print-once gyro packet and their Letter components."""
 from html import escape
 from math import cos, radians, sin
 from pathlib import Path
@@ -236,17 +236,7 @@ def team_sheet(path, week):
             "The key __________________ maps to this heading __________________________",
             "Predict how far the chassis turns from beacon (45°) to tower (90°) _____________",
             "One extra station we'd try _________________________________________________",
-            "Save your tested project and record. Label the sight for Week 8.",
-        ]
-    else:
-        prompts += [
-            "Saved station order _______________________________________________________",
-            "Predict each heading ______________________________________________________",
-            "Observed mat headings ____________________________________________________",
-            "Rehearsal result ___________________   Live result ___________________________",
-            "Who explains the route? _____________   Who explains the code? ______________",
-            "Who explains the sight? ______________   Next test __________________________",
-            "0:00-0:45 explain / 0:45-2:00 run and report / 2:00-3:00 question / 3:00-4:00 reset.",
+            "Save your tested project and heading record.",
         ]
     for prompt in prompts:
         y = wrap(c,y,escape(prompt))
@@ -255,15 +245,16 @@ def team_sheet(path, week):
     c.save()
 
 
-def make_packet(week):
-    stem = "W07_gyro" if week == 7 else "W08_showcase"
+def make_packet():
+    week = 7
+    stem = "W07_gyro"
     checklist = PREP / f"{stem}_Checklist.pdf"
     team = PRINTS / f"{stem}_Team_Sheet.pdf"
     card = PRINTS / f"{stem}_Build_Card.pdf"
     from_markdown(checklist, checklist.with_suffix(".md"), week, "Mentor checklist",
-                  "Aim at the beacon setup" if week == 7 else "Gyro showcase setup")
+                  "Aim at the beacon setup")
     from_markdown(card, card.with_suffix(".md"), week, "Build card",
-                  "Two pins, one sight line" if week == 7 else "Show how you aimed",
+                  "Two pins, one sight line",
                   diagram=sight_diagram if week == 7 else None)
     team_sheet(team, week)
     plan = [Section("Mentor checklist", checklist)]
@@ -272,9 +263,6 @@ def make_packet(week):
     plan.extend([Section(f"Kit {kit} mat tiles", MAT, 1, 4) for kit in ("A", "B")])
     plan += [Section("Team sheets, four plus spare", team, copies=5),
              Section("Cards, one per team", card, copies=4)]
-    if week == 8:
-        plan.append(Section("Final checks, twelve plus two spares",
-                            PRINTS / "Final_Check.pdf", copies=14))
     plan.append(Section("Attendance", PRINTS / "Attendance.pdf"))
     writer = PdfWriter()
     writer.add_metadata({"/Title": f"Week {week} Gyro Print Packet"})
@@ -293,5 +281,4 @@ def make_packet(week):
 if __name__ == "__main__":
     build_guide()
     make_mat()
-    make_packet(7)
-    make_packet(8)
+    make_packet()

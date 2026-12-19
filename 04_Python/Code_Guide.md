@@ -106,8 +106,8 @@ In `route`, test the supplied `seek_marker` helper with and without the black li
 
 With the kit aligned to HOME, the supplied helper zeros yaw once. Positive classroom headings point right. In student_plan, map station names to headings. In aim_route, loop through the names, look up each target and await turn_to(target). Heading is relative to HOME. The provided mentor code measures yaw after short wheel moves and stops within tolerance. Compare with the fixed-wheel mode using the mat.
 
-### Week 8 Gyro showcase
+### Week 8 Color Discovery Race
 
-Reopen each tested route on its original SparkBot. Check the sight, reset at HOME and predict the physical aim for each station key. [Mentor checklist](../01_Instructor/Class_Preparation/W08_showcase_Checklist.md).
+Use the [student starter](W08_color_race_starter.py) to enter the three connected ports and complete make_collection and observe_color. The set stores unique color IDs and COLOR_NAMES gives their names. Black returns True to stop the supplied scan loop. Use logic, check, jog, measure and race modes in order. [Instructor guide](../01_Instructor/Class_Preparation/W08_color_race_Guide.md) · [Mentor reference](W08_color_race.py).
 
 Sources: official SPIKE App Python help, LEGO Cart Control, and the Tufts CEEO SPIKE 3 documentation archive. See the research source list for links. The short programs and helper layer are original teaching materials.
